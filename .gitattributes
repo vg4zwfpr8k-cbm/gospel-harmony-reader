@@ -1,0 +1,6 @@
+# Store and check out every file byte for byte (no line-ending conversion): source texts and their
+# checksums must stay exactly as downloaded on every clone.
+* -text
+# The git hook is run by sh and must keep LF line endings.
+scripts/hooks/* text eol=lf
+*.sh text eol=lf

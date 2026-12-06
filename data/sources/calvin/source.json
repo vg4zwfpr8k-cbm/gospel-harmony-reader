@@ -1,0 +1,53 @@
+[
+  {
+    "file": "calcom31.txt",
+    "work": "Commentary on a Harmony of the Evangelists, Matthew, Mark, and Luke, volume 1",
+    "translator": "William Pringle",
+    "editor": "n/a",
+    "edition": "Calvin Translation Society, Edinburgh; CCEL plain-text edition",
+    "year": "1845",
+    "url": "https://ccel.org/ccel/calvin/calcom31/cache/calcom31.txt",
+    "pageUrl": "https://ccel.org/ccel/calvin/calcom31",
+    "downloadedDate": "2026-12-06",
+    "format": "text/plain",
+    "bytes": 1474235,
+    "sha256": "7221890ca339bcf269fa1971de72b269dc32fe1cbfc61319363ed4b9e707ede0",
+    "originalDownload": "C:/GospelHarmony/downloads/calvin/calcom31.txt",
+    "licenseStatement": "Rights: Public Domain (header of the CCEL plain-text file, https://ccel.org/ccel/calvin/calcom31/cache/calcom31.txt)",
+    "structureNotes": "Plain text (CCEL cache .txt, UTF-8, 3 space indent). No Book/Chapter hierarchy: the work is organised by pericope. Each pericope starts after a line of underscores with an upper-case heading line \"LUKE 1:5-13\" (one or more, for parallel passages, e.g. \"MATTHEW 11:1-6\" then \"LUKE 7:18-23\"), then the same heading in mixed case, then the quoted Gospel text (not to be used as commentary), then Calvin's commentary paragraphs, which often open with \"Matthew 11:1.\" style verse labels. Footnotes: markers \"[n]\" with notes at the end of the pericope before the next underscore rule (volume 1 also has translator preface notes). The file ends with a numbered list of CCEL hyperlinks (not content). Header lines 1-~60 hold title/rights."
+  },
+  {
+    "file": "calcom32.txt",
+    "work": "Commentary on a Harmony of the Evangelists, Matthew, Mark, and Luke, volume 2",
+    "translator": "William Pringle",
+    "editor": "n/a",
+    "edition": "Calvin Translation Society, Edinburgh; CCEL plain-text edition",
+    "year": "1846",
+    "url": "https://ccel.org/ccel/calvin/calcom32/cache/calcom32.txt",
+    "pageUrl": "https://ccel.org/ccel/calvin/calcom32",
+    "downloadedDate": "2026-12-06",
+    "format": "text/plain",
+    "bytes": 1360809,
+    "sha256": "cd8578ad7860981dd06cd8c040eefac15faf452d856c86c839eef94254af87d0",
+    "originalDownload": "C:/GospelHarmony/downloads/calvin/calcom32.txt",
+    "licenseStatement": "Rights: Public Domain (header of the CCEL plain-text file, https://ccel.org/ccel/calvin/calcom32/cache/calcom32.txt)",
+    "structureNotes": "Plain text (CCEL cache .txt, UTF-8, 3 space indent). No Book/Chapter hierarchy: the work is organised by pericope. Each pericope starts after a line of underscores with an upper-case heading line \"LUKE 1:5-13\" (one or more, for parallel passages, e.g. \"MATTHEW 11:1-6\" then \"LUKE 7:18-23\"), then the same heading in mixed case, then the quoted Gospel text (not to be used as commentary), then Calvin's commentary paragraphs, which often open with \"Matthew 11:1.\" style verse labels. Footnotes: markers \"[n]\" with notes at the end of the pericope before the next underscore rule (volume 1 also has translator preface notes). The file ends with a numbered list of CCEL hyperlinks (not content). Header lines 1-~60 hold title/rights."
+  },
+  {
+    "file": "calcom33.txt",
+    "work": "Commentary on a Harmony of the Evangelists, Matthew, Mark, and Luke, volume 3",
+    "translator": "William Pringle",
+    "editor": "n/a",
+    "edition": "Calvin Translation Society, Edinburgh; CCEL plain-text edition",
+    "year": "1846",
+    "url": "https://ccel.org/ccel/calvin/calcom33/cache/calcom33.txt",
+    "pageUrl": "https://ccel.org/ccel/calvin/calcom33",
+    "downloadedDate": "2026-12-06",
+    "format": "text/plain",
+    "bytes": 1101922,
+    "sha256": "776221529bfbca653362ec98ff73d6807a70268db9e2b7ea91de40fc37c37496",
+    "originalDownload": "C:/GospelHarmony/downloads/calvin/calcom33.txt",
+    "licenseStatement": "Rights: Public Domain (header of the CCEL plain-text file, https://ccel.org/ccel/calvin/calcom33/cache/calcom33.txt)",
+    "structureNotes": "Plain text (CCEL cache .txt, UTF-8, 3 space indent). No Book/Chapter hierarchy: the work is organised by pericope. Each pericope starts after a line of underscores with an upper-case heading line \"LUKE 1:5-13\" (one or more, for parallel passages, e.g. \"MATTHEW 11:1-6\" then \"LUKE 7:18-23\"), then the same heading in mixed case, then the quoted Gospel text (not to be used as commentary), then Calvin's commentary paragraphs, which often open with \"Matthew 11:1.\" style verse labels. Footnotes: markers \"[n]\" with notes at the end of the pericope before the next underscore rule (volume 1 also has translator preface notes). The file ends with a numbered list of CCEL hyperlinks (not content). Header lines 1-~60 hold title/rights."
+  }
+]

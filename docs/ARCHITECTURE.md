@@ -1,0 +1,235 @@
+# Gospel Harmony Reader — architecture contract (v1)
+
+This file is the contract every module and script follows. Change it before changing an interface.
+
+## 0. Non-negotiable rules
+
+1. **Never type, recall, paraphrase or generate Scripture text** — not in code, data, notes, tests, fixtures, examples or comments. Tests use references and compare against text read from the source at test time. Fixtures that need "verse-like" strings use obviously fake text such as `"[fixture text 1:1]"`.
+2. Scripture is displayed exactly as the source returns it: no find/replace, no quote/dash/spacing changes, no trimming of words, no case changes.
+3. Plain HTML/CSS/JS, ES modules, no frameworks, no build step to run. Node (v24) or PowerShell for scripts. **No Python.**
+4. No third-party code at runtime (no CDN, analytics, trackers, fonts). One exception, allowed by the brief and required by API.Bible: its FUMS tracker `https://pkg.api.bible/fumsV3.min.js`, loaded only when API.Bible text is shown. It cannot carry an integrity hash (pkg.api.bible sends no CORS headers) and runs in the app origin (it could read the stored keys); this is listed for the owner's decision in HANDOFF.md. The manual beacon is the fallback. Dev tools only in `devDependencies`, exact versions.
+5. CSP (meta tag in `index.html`):
+   `default-src 'self'; script-src 'self' https://pkg.api.bible; style-src 'self'; img-src 'self' data:; connect-src 'self' https://api.esv.org https://rest.api.bible https://fums.api.bible; font-src 'self'; manifest-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-src 'none'`
+   (YouTube is added to `frame-src` only when an approved video is embedded.) Consequences: no inline `<script>`, no inline event handlers, no `style="..."` attributes in HTML, no `setAttribute('style', …)`. Setting `el.style.prop = value` from JS is allowed.
+6. All text from APIs, JSON and CSV is inserted with `textContent` / DOM construction (`js/dom.js` helper). The only HTML ever inserted is API passage HTML that has passed `js/sanitize.js`.
+7. No AI-drafted sentence reaches readers without human approval: drafts carry `status: 'needs-review'` and `draft: true` and are hidden by the review gate. The gate governs what the app *shows*: unapproved drafts are still in the public repo and in the shipped data files (readable in the source or DevTools), so nothing that must stay private may be written into them.
+8. ESV text must never be sent to any AI system (Crossway digital permissions). Key-dependent tests print pass/fail only, never verse text.
+
+## 1. Files
+
+```
+index.html  styles.css  config.js  harmony-data.js  translations.js  resources.js  notes.js
+manifest.webmanifest  sw.js  robots.txt  icons/
+i18n/en.json  i18n/ca.json  i18n/es.json
+js/
+  app.js            bootstrap: config → i18n → invite gate → setup wizard → router → shell
+  dom.js            el(tag, attrs, ...children) helper (textContent only), clear(node), $, $$
+  state.js          settings / progress / notes / keys / usage persistence + JSON export/import
+  i18n.js           load language, t(key, vars), applyDir(), fallback to en
+  router.js         hash routes (see §6)
+  refs.js           reference parsing/validation (shared with Node scripts)  [exists]
+  harmony.js        event queries, filters, search
+  review.js         review gate (statusOf, isPublished, readerNote, reviewPreviewEnabled)
+  sha256.js         pure-JS SHA-256 (works without crypto.subtle, e.g. LAN http)
+  invite.js         invite-code normalise / hash / verify / re-check
+  sanitize.js       allowlist HTML sanitizer for API passages (keeps every text node)
+  qr.js             QR encoder → SVG string (own code, byte mode, ECC M)
+  texts/index.js    getPassage() facade over the three sources
+  texts/bundled.js  bundled JSON loader
+  texts/esv.js      Crossway ESV API client
+  texts/apibible.js API.Bible client (+ FUMS beacon)
+  texts/cache.js    verse-counted LRU cache
+  ui/shell.js       header, menus, footer (copyright/links), layout switching
+  ui/reader.js      event reader, four layouts, phone modes, synced scroll
+  ui/timeline.js    horizontal band (wide) + vertical path (phones)
+  ui/list.js        table of contents, search, filters
+  ui/map.js         original SVG map
+  ui/passion.js     Passion Week day grid
+  ui/compare.js     one passage in up to three translations
+  ui/study.js       group study mode
+  ui/usernotes.js   personal notes + highlights
+  ui/setup.js       first-launch wizard (also the Setup guide page)
+  ui/settings.js    settings page
+  ui/gate.js        invite-code screen
+  ui/pages.js       Our view of Scripture, Resources, About/credits/copyright
+data/
+  versification.js       generated, verses per chapter       [exists]
+  review-log.csv         export of the Resource Review Log Sheet (source of truth for translations/resources)
+  notes-review.csv       statuses for notes and data items (source of truth for those)
+  review-status.js       GENERATED by scripts/review-sync.js from the two CSVs
+  invite-codes.json      salted hashes only
+  sources.json           provenance of every bundled/downloaded source
+  sources/               raw source files (Robertson OCR, Augustine, Calvin, Bible source files, versification)
+  texts/<translationId>/<gospel>.json   bundled texts (generated by scripts/build-texts.js)
+scripts/  tests/unit/  tests/e2e/  docs/
+```
+
+## 2. Data schemas
+
+### 2.1 harmony-data.js
+```js
+export const HARMONY_SOURCE = { author, title, publisher, year: 1922, archiveItem, url };
+export const PERIODS = [ { id, order, title: {en, ca, es} } ];   // exactly these ids, in order:
+// 'birth' (birth and childhood), 'preparation', 'early-judean', 'galilean',
+// 'later-judean-perean', 'passion-week', 'death-burial', 'resurrection'
+export const REGIONS = [ { id, name: {en, ca, es} } ];
+// ids: 'galilee','samaria','judea','perea','decapolis','phoenicia','caesarea-philippi','other','none'
+export const PLACES = [ { id, name: {en, ca, es}, region, lat, lon } ];   // for the map
+export const PASSION_DAYS = [ { id, order, title: {en, ca, es} } ];
+// ids: 'sun1','mon','tue','wed','thu','fri','sat','sun2' (all marked approximate in the UI)
+export const EVENTS = [ {
+  id: 'e001',                 // stable, never renumbered (moves keep the id)
+  number: 1,                  // display order 1..n
+  robertsonSection: '1',      // string as printed ('128a')
+  robertsonTitle: '…',        // Robertson's title as printed (public domain)
+  title: { en, ca, es },      // reader-facing title (ca/es flagged for native review)
+  period: 'birth', subPeriod: { en, ca, es },   // subPeriod = Robertson's Part title
+  region: 'judea', placeId: 'bethlehem' | null,
+  passionDay: null | 'sun1' | …,
+  dateLabel: { en, ca, es },  // approximate, e.g. "c. 5 BC"
+  refs: { matt: ['1:1-17'], mark: [], luke: [], john: [] },   // exactly-once coverage
+  robertsonRefs: { … } | undefined,   // Robertson's printed refs when they differ from refs
+  otherRefs: ['Acts 1:18-19'],        // non-Gospel parallels Robertson prints
+  disputed: false, disputedNote: { en, ca, es } | null,       // names alternate placements
+  mergedSequence: null | { draft: true, segments: [ { gospel: 'mark', range: '6:30-31' }, … ] },
+  uniqueDetails: null | { draft: true, items: [ { gospel: 'mark', range: '6:39', detail: { en } } ] },
+} ];
+```
+`mergedSequence` and `uniqueDetails` status comes from `data/notes-review.csv` keys `merged:<eventId>` and `unique:<eventId>`.
+
+### 2.2 translations.js
+```js
+export const TRANSLATIONS = [ {
+  id: 'esv', name: 'English Standard Version', abbr: 'ESV', language: 'en', dir: 'ltr',
+  source: 'esv-api' | 'api-bible' | 'bundled' | 'licence-pending',
+  reviewKey: 'log:ESV (Crossway)',        // row in review-log.csv (Resource column)
+  status: 'approved' | …,                  // synced from the log by scripts/review-sync.js
+  notice: '…exact notice text…', noticeUrl, noticeRetrieved: '2026-12-06',
+  apiBibleMatch: /^(NASB)/ (api-bible only: abbreviation pattern), path: 'data/texts/bsb/' (bundled only),
+  available: true | false, unavailableReason: { en } }
+];
+```
+### 2.3 resources.js
+`export const RESOURCES = [ { id, title, type, language, url, eventTags: ['e072'] | ['all'], reviewKey, status, note, sourceChecked, reviewer, date } ]` — status/note/sourceChecked/reviewer/date synced from the log.
+
+### 2.4 notes.js
+```js
+export const NOTES = [ { id: 'note:e072', eventId: 'e072', draft: true, status,   // status synced from notes-review.csv
+  differenceTypes: ['wording' | 'order' | 'emphasis' | 'detail'],
+  summary: { en },                  // shown labelled "Summary", never as a quote
+  quotes: [ { source: 'augustine' | 'calvin', text: '…verbatim…', locator: 'Book II, Chapter 46, §96',
+              edition: '…', url: '…', file: 'data/sources/augustine/harmony_of_the_gospels.txt' } ],
+  links: ['resource-id'] } ];
+```
+### 2.5 Review statuses
+Values: `approved | approved-with-note | needs-review | on-hold | not-included`. Sheet labels map: "Approved"→approved, "Approved with note"→approved-with-note, "Needs review"→needs-review, "On hold"→on-hold, "Not included"→not-included. Only approved and approved-with-note are shown; approved-with-note shows the log's "Cautions / notes" text as the reader note. Unknown key → needs-review (hidden).
+`data/notes-review.csv` columns: `key,type,eventId,status,note,reviewer,date` (keys `note:e072`, `merged:e072`, `unique:e072`).
+`data/review-status.js` (generated): `export const REVIEW_LOG = { 'ESV (Crossway)': { status, note, sourceChecked, reviewer, date } }; export const ITEM_REVIEW = { 'note:e072': { status, note, reviewer, date } };`
+Review preview: on hosts `localhost`, `127.0.0.1`, `[::1]` or private LAN IPs only, the URL query `?review=1` shows items awaiting review with a visible "Awaiting review — draft" banner. Never on any other host.
+
+### 2.6 Bundled text JSON — `data/texts/<translationId>/<gospel>.json`
+```json
+{ "translation": "bsb", "gospel": "matt", "source": { "file": "data/sources/bsb/MAT.usfm", "sha256": "…" },
+  "verses": { "1:1": { "t": "…", "h": "heading before this verse", "p": true, "f": ["footnote text"] } },
+  "absent": [ { "ref": "17:21", "reason": "…" } ] }
+```
+`t` = the verse's words exactly as in the source with only USFM markup removed; `"\n"` marks a source poetry/paragraph line break inside a verse. `h`, `p`, `f` optional.
+
+### 2.7 Invite codes — `data/invite-codes.json`
+`{ "version": 1, "algorithm": "sha256-hex(salt + ':' + code)", "codes": [ { "id": "c0001", "salt": "<32 hex>", "hash": "<64 hex>" } ] }`
+Code format `GHR-XXXX-XXXX`, alphabet `ABCDEFGHJKLMNPQRSTUVWXYZ23456789`. Normalise input: trim, uppercase, remove spaces; accept missing dashes. Never store plain codes or names in the repo.
+
+## 3. Module interfaces (implemented by the "modules" build, consumed by the UI build)
+
+```js
+// dom.js
+export function el(tag, attrs = {}, ...children)   // attrs: class, id, aria-*, data-*, href, type, etc.; children: strings (textContent) or nodes; on: {click: fn}
+export function clear(node); export const $ = (sel, root=document) => …; export const $$ = …;
+// state.js  (localStorage keys: ghr.settings, ghr.progress, ghr.notes, ghr.keys, ghr.usage, ghr.invite, ghr.device)
+export function getSettings(); export function setSetting(name, value); export function onSettingsChange(fn);
+export const DEFAULT_SETTINGS = { lang: 'auto', theme: 'classic', dark: 'auto', textScale: 1, verseNumbers: true,
+  headings: true, footnotes: true, phoneMode: 'stacked', hideEmpty: false, primaryTranslation: 'bsb',
+  compareTranslations: [], studyMode: false, sidebarOpen: true, showUnique: true, continuous: false };
+export function getProgress(); export function markRead(eventId, read=true); export function getLastEvent(); export function setLastEvent(id);
+export function getUserNotes(); export function saveUserNote(eventId, {text, highlights}); 
+export function getKeys(); export function setKey(service, value); export function removeKey(service);   // services: 'esv', 'apiBible'
+export function exportUserData() /* → object {app, version, exported, settings, progress, notes} (no keys, no invite) */; export function importUserData(obj);
+// i18n.js
+export async function initI18n(lang); export function t(key, vars); export function currentLang(); export function applyDir();
+// review.js
+export function statusOf(reviewKey); export function isPublished(reviewKey); export function readerNote(reviewKey); export function reviewPreviewEnabled(location);
+export function visible(reviewKey, location) // published, or preview enabled
+// sha256.js
+export function sha256Hex(string)   // UTF-8 input, lowercase hex output
+// invite.js
+export function normalizeCode(input); export function isWellFormed(code);
+export function hashCode(salt, code); export function findCode(codesJson, code) /* → id | null */;
+export async function verifyStored(fetchImpl) /* → 'valid' | 'revoked' | 'offline' | 'none' */
+// sanitize.js
+export function sanitizePassageHtml(html, doc = document) // → DocumentFragment; allowlist tags p, span, b, i, em, strong, sup, sub, br, h2-h4, small, a (href stripped unless https), div; drops attributes except class (allowlisted prefixes) and lang/dir; unknown elements are unwrapped (children kept), script/style/iframe/object removed with their content only if they contain no text node of the passage
+export function visibleWords(nodeOrHtml) // → array of whitespace-separated words of textContent (for fidelity tests)
+// qr.js
+export function qrSvg(text, {ecc:'M', margin:4, scale:4}) // → SVG markup string (own code)
+// texts/index.js
+export async function getPassage({ translationId, gospel, ranges, options: { verseNumbers, headings, footnotes } })
+//  → { ok: true, translationId, abbr, label, gospel, ranges, kind: 'bundled', verses: [ { key, t, h?, p?, f? } ], absent: [] , notice?, link? }
+//  → { ok: true, …, kind: 'html', fragments: [ { range, fragment: DocumentFragment, canonical } ], notice, link }
+//  → { ok: false, code: 'missing-key'|'bad-key'|'quota'|'rate'|'offline'|'network'|'server'|'mismatch'|'not-found'|'unavailable', messageKey: 'error.<code>', detail }
+// texts/esv.js
+export async function esvPassage(key, gospel, ranges, opts); export async function esvTestKey(key) // → {ok, messageKey}
+export function esvUsage() // → {minute, hour, day, limits:{minute:60,hour:1000,day:5000}}
+// texts/apibible.js
+export async function abListBibles(key); export async function abPassage(key, bibleId, gospel, range, opts); export async function abTestKey(key);
+export function abUsage() // → {month, limit: 5000}
+// texts/cache.js
+export class VerseLRU { constructor(maxVerses = 500, maxAgeMs); get(k); set(k, value, verseCount); clear(); get verses() }
+// ui/map.js
+export function renderMap(container, { places, regions, selectedPlaceId, onSelectPlace })
+// ui/passion.js
+export function renderPassionGrid(container, { events, days, currentEventId, onOpenEvent })
+```
+UI modules export `render…(container, ctx)` functions and are wired by `app.js`/`router.js`.
+
+## 4. Text sources
+
+- **ESV** — `GET https://api.esv.org/v3/passage/html/?q=<toEsvQuery>` with `Authorization: Token <key>`; params `include-passage-references=false&include-short-copyright=true&include-copyright=false&include-audio-link=false&include-chapter-numbers=false&include-verse-numbers=<bool>&include-headings=<bool>&include-footnotes=<bool>&include-footnote-body=<bool>`. One query per Gospel per event (ranges joined with `;`, never more than 500 verses). Canonical check: each `passage_meta[i].canonical` must name the same book and range as requested (compare after normalising dash characters and spaces for comparison only); on mismatch return `code:'mismatch'` and show no text. Keep the returned "(ESV)" mark. Throttle: one request at a time, ≥1100 ms apart; refuse with `rate` before exceeding 60/min, 1,000/h, 5,000/day (counters persisted per key fingerprint in `ghr.usage`). HTTP 401/403 → `bad-key`; 429 → `rate`; offline → `offline`. Cache: `VerseLRU(500)` in memory only.
+- **API.Bible** — base `https://rest.api.bible/v1` (from config). `GET /bibles?include-full-details=true` lists the user's Bibles (only those matching an approved TRANSLATIONS `apiBibleMatch` are selectable; others shown as "not reviewed for this app"). Passage: `GET /bibles/{id}/passages/{toApiBiblePassageId}?content-type=html&include-notes=<footnotes>&include-titles=<headings>&include-chapter-numbers=false&include-verse-numbers=<bool>&include-verse-spans=false`. Canonical check: `data.id` must equal the requested passage id. Show `data.copyright` with the passage and the Bible's abbreviation. FUMS: API.Bible's Terms require FUMS in web apps and its docs reserve the manual beacon for non-browser products, so the official tracker `https://pkg.api.bible/fumsV3.min.js` is loaded on first API.Bible display (the only third-party script; allowed by the owner's brief and the CSP) and `fums('trackView', meta.fumsToken)` is called for every displayed response; if it cannot load, the documented manual beacon `GET https://fums.api.bible/f3?t=…&dId=…&sId=…` is sent instead. Footer shows "Scripture from API.Bible" linking `https://api.bible` whenever an API.Bible text is configured. Usage counter per month vs 5,000. Cache: `VerseLRU(500, 14 days)` in memory only.
+- **Bundled** — `fetch('data/texts/<id>/<gospel>.json')` once, kept in memory; works offline via the service worker.
+- ESV pages: every page that shows ESV text shows a link to `https://www.esv.org` and a link to the copyright page.
+
+## 5. Layout
+
+Breakpoints (CSS + `matchMedia` in JS):
+- **Phone** `< 700px`: one column; reading modes (setting `phoneMode`): `stacked` (default; empty Gospels collapsed to a one-line "Not recorded in Mark"), `tabs` (main account + Gospel tabs; main = the Gospel with the most verses), `swipe` (CSS scroll-snap cards + dots), `merged` (approved mergedSequence; each segment tagged by Gospel, tap tag → that Gospel's full account; falls back to stacked with a notice when not approved). Vertical path timeline.
+- **Tablet portrait** `700–1399px` and portrait: 2×2 grid (Mt/Mk top, Lk/Jn bottom); timeline/list in a drawer.
+- **Tablet landscape / laptop** `700–1399px` and landscape: collapsible sidebar (timeline/list), open by default (`sidebarOpen`), + four columns.
+- **Monitor** `≥ 1400px`: horizontal timeline strip on top, list left, four columns centre, notes panel right ("Why do the accounts differ?", unique details, personal notes, resources for the event).
+- Wide layouts always show four columns; a Gospel without the event shows a "Not recorded in Mark" marker (default) and the hide-empty toggle removes such columns.
+- Synced scrolling across columns (proportional). Text size: A−/A+ control (`textScale`, persisted) plus native pinch / Ctrl ± zoom.
+- Group study mode (`studyMode`): large type, one event per screen, menus hidden, ArrowRight/ArrowDown/PageDown/Space = next, ArrowLeft/ArrowUp/PageUp = previous, Escape = exit (presentation clickers send PageUp/PageDown; TV remotes send arrows).
+- Themes: `classic` (serif, cream paper, default) and `modern` (sans-serif, white); `dark`: auto/light/dark for both. Theme and every preference persist once chosen.
+- Gospel colours (muted print): Matthew `#2c3e6b`, Mark `#9c4a3a`, Luke `#6b7a3a`, John `#6d3f63`; dark-mode tints must keep ≥4.5:1 contrast. Use CSS custom properties `--c-matt` etc. everywhere (badges, column headers, tags, timeline badges).
+- Toggles: verse numbers, headings, footnotes, unique-details highlight, hide empty Gospels, continuous reading.
+- No layout shift when text arrives: reserve height from verse counts before loading.
+- RTL-ready: CSS logical properties only (`margin-inline-start`, `inset-inline-end`, `text-align: start`); `<html dir>` set from the language file's `_meta.dir`.
+
+## 6. Routes (hash)
+
+`#/` (resume last event, else timeline) · `#/event/<id>` · `#/timeline` · `#/list` · `#/map` · `#/passion` · `#/compare/<id>` · `#/resources` · `#/view-of-scripture` · `#/about` · `#/copyright` · `#/setup` · `#/settings`. Query `?review=1` (local hosts only) and `?lang=rtl-test` (local hosts only, loads `tests/fixtures/i18n-rtl.json`).
+Key import link from the QR code: `#/import-keys/<base64url JSON>` — asks for confirmation ("Only import keys from your own device"), stores the keys, then `history.replaceState` removes the fragment.
+
+## 7. Storage and privacy
+
+localStorage only (no cookies, no server). Keys live only in `ghr.keys` and are sent only to their own API host. Export file = settings + progress + personal notes (never keys or invite code). Privacy note on the About page: no analytics; keys stay on the device; API.Bible's FUMS beacon sends an anonymous device id and session id to fums.api.bible when API.Bible text is shown.
+
+## 8. Invite gate
+
+`config.js`: `requireInviteCode: true`. While true: first screen on a new device is "Enter your invite code"; valid code stored in `ghr.invite`; on every online launch the stored code is re-checked against a fresh `data/invite-codes.json` (`cache: 'no-store'`); revoked → cleared and the gate shows "This invite code is no longer active"; offline → keeps working. `scripts/sync-gate.js` (run by the pre-commit hook) makes `index.html`'s `<meta name="robots" content="noindex, nofollow">` (between `<!-- gate:noindex:start -->` / `<!-- gate:noindex:end -->` markers) and `robots.txt` follow the flag: on → meta present + `Disallow: /`; off → meta removed + `Allow: /`. It is a courtesy gate, not security.
+
+## 9. Service worker
+
+`sw.js`: versioned precache of the app shell, i18n, data modules, icons and bundled texts; network-first for `data/invite-codes.json`; never caches `api.esv.org`, `rest.api.bible` or `fums.api.bible`. Registered only on https or localhost. The precache list is checked against the file system by `scripts/verify-all.js`.
+
+## 10. Scripts and tests
+
+`npm run verify` → `node scripts/verify-all.js` runs: check-coverage, verify-references, verify-texts, verify-quotes, review-sync --check, sync-gate --check, repo-scan, unit tests (`node --test tests/unit`). The git pre-commit hook runs it and also refuses a commit that does not stage `HANDOFF.md`. Playwright e2e: `npm run test:e2e` (Edge channel, no browser download; webServer = `scripts/preview.ps1 -Port 8765 -LocalOnly`). Key-dependent tests: `npm run test:keys` (reads keys from environment variables `ESV_KEY`, `APIBIBLE_KEY`; prints pass/fail only).

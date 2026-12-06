@@ -1,0 +1,711 @@
+[
+  {
+    "id": "bsb-official-usfm",
+    "title": "Berean Standard Bible - official USFM (Matthew, Mark, Luke, John)",
+    "kind": "bible-text",
+    "role": "primary",
+    "url": "https://bereanbible.com/bsb_usfm.zip",
+    "downloaded": "2026-12-06",
+    "files": [
+      {
+        "path": "data/sources/bsb/official/MAT.usfm",
+        "sha256": "e1641930a9c692f7c0551e2efa03614d43827d7adeb6802418f4bccdbf2b2eb9",
+        "bytes": 177210
+      },
+      {
+        "path": "data/sources/bsb/official/MRK.usfm",
+        "sha256": "61b292c2c7e1b28c4ffb34fbfb3e76b12a5f0c16fddae5b38bcb9916b21e9d3e",
+        "bytes": 115323
+      },
+      {
+        "path": "data/sources/bsb/official/LUK.usfm",
+        "sha256": "b1606ef3978338d54e700abd92b94fdc69df94e7fb70e8e33b18d4bb235140c1",
+        "bytes": 186102
+      },
+      {
+        "path": "data/sources/bsb/official/JHN.usfm",
+        "sha256": "aeda26a6ce78999291e4dec019173c2a8f7ebbb51076e48822129d06777a3ec3",
+        "bytes": 132645
+      }
+    ],
+    "license": "Public Domain (berean.bible downloads page and terms page, dedicated to the public domain 2023-04-30)",
+    "edition": "bsb_usfm.zip as served 2026-12-06 (HTTP Last-Modified 2026-11-29); no version stated in the files; zip sha256 be31ef23eb38492de9e6e17983b7d46a1a4abe010bd1ff2ad3e338795d21233d"
+  },
+  {
+    "id": "bsb-official-txt",
+    "title": "Berean Standard Bible - official bsb.txt, Gospel lines only",
+    "kind": "bible-text",
+    "role": "second-copy",
+    "url": "https://bereanbible.com/bsb.txt",
+    "downloaded": "2026-12-06",
+    "files": [
+      {
+        "path": "data/sources/bsb/official/bsb-gospels.txt",
+        "sha256": "ce74b8935ab7927b782c16a823b4c1c93c8e68616480b6e65f8ff5e0bbcd4ff2",
+        "bytes": 464369,
+        "extractOf": {
+          "file": "bsb.txt",
+          "bytes": 4331393,
+          "sha256": "2ac3af1de52d4e68261cba91d85c320b7eadc6560e830d99e591767b8ff5ca96"
+        }
+      }
+    ],
+    "license": "Public Domain (bsb.txt header: dedicated to the public domain)",
+    "edition": "bsb.txt as served 2026-12-06 (HTTP Last-Modified 2026-07-31); the 3 header lines and the Matthew, Mark, Luke and John lines copied byte-for-byte. Same publisher as the USFM, so a format check, not an independent digitisation."
+  },
+  {
+    "id": "bsb-ebible-usfm",
+    "title": "Berean Standard Bible - eBible.org USFM (engbsb), Gospels",
+    "kind": "bible-text",
+    "role": "second-copy",
+    "url": "https://ebible.org/Scriptures/engbsb_usfm.zip",
+    "downloaded": "2026-12-06",
+    "files": [
+      {
+        "path": "data/sources/bsb/ebible/70-MATengbsb.usfm",
+        "sha256": "3371ccf5f3818729473a8839de05a97287f23746ac0ab327b71e0e658affc810",
+        "bytes": 588123
+      },
+      {
+        "path": "data/sources/bsb/ebible/71-MRKengbsb.usfm",
+        "sha256": "ea92a04c75b69e932355e8b807a8b003fecdc9eb5e796212fc5e952fbc85669d",
+        "bytes": 366624
+      },
+      {
+        "path": "data/sources/bsb/ebible/72-LUKengbsb.usfm",
+        "sha256": "760e64bc72ca4281de6b3e1ca0a67876ea2fca0fbc03b07276979e6338362c60",
+        "bytes": 625774
+      },
+      {
+        "path": "data/sources/bsb/ebible/73-JHNengbsb.usfm",
+        "sha256": "4af43270cff8cb9b71db0f3a4b6443ad55ce40e00d93f8656181e4f2eca2c585",
+        "bytes": 483590
+      }
+    ],
+    "license": "Public Domain (eBible.org details page and copr.htm in the zip)",
+    "edition": "eBible engbsb, last updated 2026-10-30; zip sha256 75ca91d5a5c69ca4cbdeabdb03ea1a458db20cf3966abe15d86df086acf7fbc4"
+  },
+  {
+    "id": "rv1909-ebible-usfm",
+    "title": "Reina-Valera 1909 - eBible.org USFM (spaRV1909), Gospels",
+    "kind": "bible-text",
+    "role": "primary",
+    "url": "https://ebible.org/Scriptures/spaRV1909_usfm.zip",
+    "downloaded": "2026-12-06",
+    "files": [
+      {
+        "path": "data/sources/rv1909/ebible/70-MATspaRV1909.usfm",
+        "sha256": "0f41e8ab8e5a8090b369570109389bb4606a01d9d6aa78c6ee3232ef0f37dc06",
+        "bytes": 488408
+      },
+      {
+        "path": "data/sources/rv1909/ebible/71-MRKspaRV1909.usfm",
+        "sha256": "2bab57371f0f9a2cc748cbb8d65273e715c4d4ee52b27e74c89f8cad7f5d23ad",
+        "bytes": 300353
+      },
+      {
+        "path": "data/sources/rv1909/ebible/72-LUKspaRV1909.usfm",
+        "sha256": "901f45c5770f6835447284dd1c22f7a4b732bdb25d4e372e5b83bf39a9aee8ce",
+        "bytes": 508635
+      },
+      {
+        "path": "data/sources/rv1909/ebible/73-JHNspaRV1909.usfm",
+        "sha256": "0f1fe8da64822dba2dc56f750a338cc45a90b0f11ec59fe802a670da954cda66",
+        "bytes": 401142
+      }
+    ],
+    "license": "Public Domain (eBible.org details page and copr.htm in the zip)",
+    "edition": "eBible spaRV1909, last updated 2013-12-13 (Castellano 1909); zip sha256 56937c2be9ad278aed91370d6a15a98fe976f275d0cbaa6e26910291d949c7a5"
+  },
+  {
+    "id": "rv1909-biblesupersearch",
+    "title": "Reina-Valera 1909 - Bible SuperSearch API raw chapter files (module rv_1909), Gospels",
+    "kind": "bible-text",
+    "role": "second-copy",
+    "url": "https://api.biblesupersearch.com/api?bible=rv_1909&reference=<Book> <chapter>&data_format=raw",
+    "downloaded": "2026-12-06",
+    "files": [
+      {
+        "path": "data/sources/rv1909/biblesupersearch/01_Matthew_01.json",
+        "sha256": "4500f2acf68722e02c95221f4ac696bb960a7ef2c4eb8338938c40141eac61c5",
+        "bytes": 5580
+      },
+      {
+        "path": "data/sources/rv1909/biblesupersearch/01_Matthew_02.json",
+        "sha256": "24d5df1e6596c1fe60b3f107ef2e937c522bc88f8e43eb9bd3d977085875aa3d",
+        "bytes": 5570
+      },
+      {
+        "path": "data/sources/rv1909/biblesupersearch/01_Matthew_03.json",
+        "sha256": "b6997fe956d1a9e77b981009ba2c25bdc89fddcbb8d16f8b582133d86e5f0fed",
+        "bytes": 3834
+      },
+      {
+        "path": "data/sources/rv1909/biblesupersearch/01_Matthew_04.json",
+        "sha256": "e9a65275543d1ec6a56365275c9144cc600e99368ce946c62dbf3da03679c5da",
+        "bytes": 5159
+      },
+      {
+        "path": "data/sources/rv1909/biblesupersearch/01_Matthew_05.json",
+        "sha256": "6f9b26bea5f5e3eb4147dd92fa89a6cdecce57243e696b5f20ed488b517980d8",
+        "bytes": 10064
+      },
+      {
+        "path": "data/sources/rv1909/biblesupersearch/01_Matthew_06.json",
+        "sha256": "c29fa7e68301107e5727f7b82dc3c9d2d058e5f53f392085ff20eebfd6a966d8",
+        "bytes": 7551
+      },
+      {
+        "path": "data/sources/rv1909/biblesupersearch/01_Matthew_07.json",
+        "sha256": "8222483a6fd8de10fb2283c3ceec96d3b869015c11ae0298f15d65c798167b07",
+        "bytes": 5930
+      },
+      {
+        "path": "data/sources/rv1909/biblesupersearch/01_Matthew_08.json",
+        "sha256": "d2e440845c4ab3131e96aad4731e3e3aace319824b3eb2454078c1f8f2646a10",
+        "bytes": 7138
+      },
+      {
+        "path": "data/sources/rv1909/biblesupersearch/01_Matthew_09.json",
+        "sha256": "c1eadb427f4774a57ab225adf8dcae576154c0f3473583341cdda8a3880f9b7f",
+        "bytes": 8103
+      },
+      {
+        "path": "data/sources/rv1909/biblesupersearch/01_Matthew_10.json",
+        "sha256": "10bf1c02a267c5eb6d947bfe888b82c04dc778d94799a4bcfdfb3b6473a1a362",
+        "bytes": 8751
+      },
+      {
+        "path": "data/sources/rv1909/biblesupersearch/01_Matthew_11.json",
+        "sha256": "fbf227a9c3b7e5f832aa808cab64e295ff4384a1d5ef896c91145e0aef75e9e0",
+        "bytes": 6587
+      },
+      {
+        "path": "data/sources/rv1909/biblesupersearch/01_Matthew_12.json",
+        "sha256": "78ce341985c2e9169bba04e8fc78ac385f3a7415138b0c6e462bb31dd7875e70",
+        "bytes": 10858
+      },
+      {
+        "path": "data/sources/rv1909/biblesupersearch/01_Matthew_13.json",
+        "sha256": "016fee329421bccb224fc5adbf48211f31eb87daf2f5b8c8da4787e770260e64",
+        "bytes": 12457
+      },
+      {
+        "path": "data/sources/rv1909/biblesupersearch/01_Matthew_14.json",
+        "sha256": "1010982f6873c63966b73189b9aae36c33dca7a52a3bdd8b8271daafc3d62d08",
+        "bytes": 7212
+      },
+      {
+        "path": "data/sources/rv1909/biblesupersearch/01_Matthew_15.json",
+        "sha256": "028978873f50d4ad0124bad9102c090067746f8a9e6933cb1ba7630584af8b74",
+        "bytes": 7921
+      },
+      {
+        "path": "data/sources/rv1909/biblesupersearch/01_Matthew_16.json",
+        "sha256": "b214a6408d8b38e38e80ffa6eca2b0f9f8297ac333677924142c292cb39554b3",
+        "bytes": 6444
+      },
+      {
+        "path": "data/sources/rv1909/biblesupersearch/01_Matthew_17.json",
+        "sha256": "6812ab4b174a6f4da9d2533557fbf95deb7e9e1abe5cb16a8393b3a70b45078f",
+        "bytes": 6048
+      },
+      {
+        "path": "data/sources/rv1909/biblesupersearch/01_Matthew_18.json",
+        "sha256": "e13643375c13dfc3612293f2988abe77175adf52d440ebeab5ad31b193d30913",
+        "bytes": 7738
+      },
+      {
+        "path": "data/sources/rv1909/biblesupersearch/01_Matthew_19.json",
+        "sha256": "b1a0a5921ffba3cf79a498e86bd83f91d5710d3b547ffd716bea1ccfe6b38189",
+        "bytes": 6671
+      },
+      {
+        "path": "data/sources/rv1909/biblesupersearch/01_Matthew_20.json",
+        "sha256": "f4a35dc4477257ed630f48b82c7b3acb14f5a3c90f21f4f554a3f9ac0dc2e612",
+        "bytes": 7343
+      },
+      {
+        "path": "data/sources/rv1909/biblesupersearch/01_Matthew_21.json",
+        "sha256": "f5b79d1bed26fdf8f025f02e3fc6f7215e47b3c0e299dfe426e719eb1ac86494",
+        "bytes": 10338
+      },
+      {
+        "path": "data/sources/rv1909/biblesupersearch/01_Matthew_22.json",
+        "sha256": "d7e5231f95a8741874c81fc99087bdb39bbe7b69c1a4852cd487ccd1fb9d3e9a",
+        "bytes": 8791
+      },
+      {
+        "path": "data/sources/rv1909/biblesupersearch/01_Matthew_23.json",
+        "sha256": "fb58a6916d6416d8fe603fbe8839410aea3e845c1905a530cdc575574caa27c4",
+        "bytes": 8562
+      },
+      {
+        "path": "data/sources/rv1909/biblesupersearch/01_Matthew_24.json",
+        "sha256": "a0c297b90f14efa952f531ac9323668a25a56c75f1c79e9964e17f92c46092b6",
+        "bytes": 10312
+      },
+      {
+        "path": "data/sources/rv1909/biblesupersearch/01_Matthew_25.json",
+        "sha256": "81550541bec85642a8da4db58344bb7170970bfc0c39b09d0c4aa8741315c5b9",
+        "bytes": 9623
+      },
+      {
+        "path": "data/sources/rv1909/biblesupersearch/01_Matthew_26.json",
+        "sha256": "1cde154e9100354f303bf87122bbadffdebb175aa6f4d0a869c61894619bb14b",
+        "bytes": 15756
+      },
+      {
+        "path": "data/sources/rv1909/biblesupersearch/01_Matthew_27.json",
+        "sha256": "0f5c38b791d68e239ac2d78c72d40776b0518c30df5946a38e48276c434f80c7",
+        "bytes": 13659
+      },
+      {
+        "path": "data/sources/rv1909/biblesupersearch/01_Matthew_28.json",
+        "sha256": "6f29fa14e398580a7b2e3313c1a4af07d5b7b8672fa8bf9394df7f331d9bacb8",
+        "bytes": 4365
+      },
+      {
+        "path": "data/sources/rv1909/biblesupersearch/02_Mark_01.json",
+        "sha256": "0555e2913e147ad69f6951160a6b8941c245c571d5b0baf0546108b2f4a3005b",
+        "bytes": 9002
+      },
+      {
+        "path": "data/sources/rv1909/biblesupersearch/02_Mark_02.json",
+        "sha256": "7810892b2f8d46046fe61b447c36b23cf59fa307f922cd3cb46d3d18dcff7267",
+        "bytes": 6493
+      },
+      {
+        "path": "data/sources/rv1909/biblesupersearch/02_Mark_03.json",
+        "sha256": "df9fe9f7c10612b6be7e06660d2680ca973e6c4dfa89a991cb942d4a1e01a0d8",
+        "bytes": 6886
+      },
+      {
+        "path": "data/sources/rv1909/biblesupersearch/02_Mark_04.json",
+        "sha256": "4b0589e3b14735a9fd4fa0963bcf757e06865fead5fc23e2c241ee7695323753",
+        "bytes": 8396
+      },
+      {
+        "path": "data/sources/rv1909/biblesupersearch/02_Mark_05.json",
+        "sha256": "ba6c3f2de73e0ab9a7ae74736aebc4b9c2e74ee980d716b87814bc532699f9e2",
+        "bytes": 8888
+      },
+      {
+        "path": "data/sources/rv1909/biblesupersearch/02_Mark_06.json",
+        "sha256": "97b5fa4f3b150e08dc476637e906fd87b63795bf58783b6fe8d03175f27de3b8",
+        "bytes": 11951
+      },
+      {
+        "path": "data/sources/rv1909/biblesupersearch/02_Mark_07.json",
+        "sha256": "80c03d0498fa25dd1aa9b304cc735811807373ca129620f3dd10fc381b9b1672",
+        "bytes": 7758
+      },
+      {
+        "path": "data/sources/rv1909/biblesupersearch/02_Mark_08.json",
+        "sha256": "0606629eac323702a2739f3ec5d1acb8a09220dd5e90ec54c700cc0403fadcc5",
+        "bytes": 8068
+      },
+      {
+        "path": "data/sources/rv1909/biblesupersearch/02_Mark_09.json",
+        "sha256": "867d93d22703d2bfcec3717a5fb92c3af8e8d64caed146b8cff042a2c64f2e3b",
+        "bytes": 10628
+      },
+      {
+        "path": "data/sources/rv1909/biblesupersearch/02_Mark_10.json",
+        "sha256": "998972ed8cf3743dd78077a2de8868b92d852e3eff48c08b38e7e5d872168705",
+        "bytes": 11149
+      },
+      {
+        "path": "data/sources/rv1909/biblesupersearch/02_Mark_11.json",
+        "sha256": "7eab61542ac516bd8cc436db22aa0f1be6c0f70794e244adbe46a30ae09f982d",
+        "bytes": 7200
+      },
+      {
+        "path": "data/sources/rv1909/biblesupersearch/02_Mark_12.json",
+        "sha256": "aa48f12c292bf2d55a9cc5bb4df568eada5a008a4b211684def6e393a13f505e",
+        "bytes": 9895
+      },
+      {
+        "path": "data/sources/rv1909/biblesupersearch/02_Mark_13.json",
+        "sha256": "34719c82085ed206b1f5a20f909f0031d0c24769cfc6ad8848a1a9c4728f8f33",
+        "bytes": 7856
+      },
+      {
+        "path": "data/sources/rv1909/biblesupersearch/02_Mark_14.json",
+        "sha256": "508d2cea5749675dce613c65af107acdb11e002fc82810e247f9a4228b6e933b",
+        "bytes": 15163
+      },
+      {
+        "path": "data/sources/rv1909/biblesupersearch/02_Mark_15.json",
+        "sha256": "98ba8c356dabc731f84833871a60d343267ee74bf923ef10d62ef6eab4a552f0",
+        "bytes": 9470
+      },
+      {
+        "path": "data/sources/rv1909/biblesupersearch/02_Mark_16.json",
+        "sha256": "92957390858089fc6779370609198aed28342aaa8bcc7eb047596148c531432b",
+        "bytes": 4351
+      },
+      {
+        "path": "data/sources/rv1909/biblesupersearch/03_Luke_01.json",
+        "sha256": "1111d206287c1ef52b50961ad8aee61c20eb7e1952bdfdc32c55e843d12c5f9a",
+        "bytes": 15557
+      },
+      {
+        "path": "data/sources/rv1909/biblesupersearch/03_Luke_02.json",
+        "sha256": "6ecbd2421660f594d6936dfea4b66013595357b4a91240e25eb70a64c6322c5c",
+        "bytes": 10737
+      },
+      {
+        "path": "data/sources/rv1909/biblesupersearch/03_Luke_03.json",
+        "sha256": "096acbd1f8bcc2ca91354168ebc29c1f279a7d398f197a0227abaab7c7847b8f",
+        "bytes": 8460
+      },
+      {
+        "path": "data/sources/rv1909/biblesupersearch/03_Luke_04.json",
+        "sha256": "056e5607bcfa52ec3fe46fa0e2fb809c0fb7806f389a6f71209d93e7dd7c0702",
+        "bytes": 9410
+      },
+      {
+        "path": "data/sources/rv1909/biblesupersearch/03_Luke_05.json",
+        "sha256": "2a5e4607903795516e4104b244fcb9f17839a5d27bf51785a43038bd35e43961",
+        "bytes": 8756
+      },
+      {
+        "path": "data/sources/rv1909/biblesupersearch/03_Luke_06.json",
+        "sha256": "6123440e566abbadbad53ea5a99b58c4eebc38c64b8cac2ccbafeecadbf09147",
+        "bytes": 11145
+      },
+      {
+        "path": "data/sources/rv1909/biblesupersearch/03_Luke_07.json",
+        "sha256": "c42480655667b95ad97c0c36b4cc6334da3b4740d7c3ae85cc1f4564320e1bd0",
+        "bytes": 11098
+      },
+      {
+        "path": "data/sources/rv1909/biblesupersearch/03_Luke_08.json",
+        "sha256": "d0354f691fc2c0e68cfcfa4b7fa7d5948470282a84093de4fa3a95d6e7a19b7b",
+        "bytes": 12685
+      },
+      {
+        "path": "data/sources/rv1909/biblesupersearch/03_Luke_09.json",
+        "sha256": "8c421cc87ecc0c060f9420f418024d7efefb9f72a5dd9b16c990127109a446fd",
+        "bytes": 13729
+      },
+      {
+        "path": "data/sources/rv1909/biblesupersearch/03_Luke_10.json",
+        "sha256": "bcfe7d0d600e2d12787796362b6567bf199bb3dd1df31fa9281685f1fadbbf93",
+        "bytes": 9270
+      },
+      {
+        "path": "data/sources/rv1909/biblesupersearch/03_Luke_11.json",
+        "sha256": "c68da0649c8e21a9ae1820b8e98c840a41d99e3d78419fe6e91ced9aa8e83168",
+        "bytes": 12111
+      },
+      {
+        "path": "data/sources/rv1909/biblesupersearch/03_Luke_12.json",
+        "sha256": "8a16b2f36a5e24dbbe8234aeda9b2584ad80c98efb5c20f0b6e7575d3fcc0d76",
+        "bytes": 12804
+      },
+      {
+        "path": "data/sources/rv1909/biblesupersearch/03_Luke_13.json",
+        "sha256": "b42422a211dc588606d61f0b5813fc3fc650528c91acf0d3ed6a33dc44f2f56d",
+        "bytes": 7833
+      },
+      {
+        "path": "data/sources/rv1909/biblesupersearch/03_Luke_14.json",
+        "sha256": "07384f29f0997215d605f6eb6bb757bec9372aecce3df9a69239607caee49e09",
+        "bytes": 7504
+      },
+      {
+        "path": "data/sources/rv1909/biblesupersearch/03_Luke_15.json",
+        "sha256": "f0309fa2e6218ca4feaeed00ff4d65956ff53231b445a55cd0e555dff33e1f0b",
+        "bytes": 6587
+      },
+      {
+        "path": "data/sources/rv1909/biblesupersearch/03_Luke_16.json",
+        "sha256": "fde361d0f4aadb06c63db196655c853f2274aa95a007c67e57770301fd705dc6",
+        "bytes": 7078
+      },
+      {
+        "path": "data/sources/rv1909/biblesupersearch/03_Luke_17.json",
+        "sha256": "f752da56b0e40cea5918e3a7b7253143af0e0daaad96d018a1e7406f4c049db2",
+        "bytes": 7526
+      },
+      {
+        "path": "data/sources/rv1909/biblesupersearch/03_Luke_18.json",
+        "sha256": "4671e3c9ac753115b35d9ec88fd4c42b9987a33d34253845b060159a62860395",
+        "bytes": 8619
+      },
+      {
+        "path": "data/sources/rv1909/biblesupersearch/03_Luke_19.json",
+        "sha256": "0b1eaab33fac217537e764acc6667b4208d1f6d264db6b67285543c2700a63db",
+        "bytes": 9802
+      },
+      {
+        "path": "data/sources/rv1909/biblesupersearch/03_Luke_20.json",
+        "sha256": "eb13da36cb3f53e0e8b06565a088b1298443b430c6e1df6ed6e6ac7a20fd2dd7",
+        "bytes": 9566
+      },
+      {
+        "path": "data/sources/rv1909/biblesupersearch/03_Luke_21.json",
+        "sha256": "9070f43cbe080af880a4b8d7d10cf63414c1b87586f6f6746f85688ebe5b6602",
+        "bytes": 7778
+      },
+      {
+        "path": "data/sources/rv1909/biblesupersearch/03_Luke_22.json",
+        "sha256": "400cb0fa1ee22ddf2158ccd2cbf9173474f879567479aa2655030f12d9b6f851",
+        "bytes": 14046
+      },
+      {
+        "path": "data/sources/rv1909/biblesupersearch/03_Luke_23.json",
+        "sha256": "f55a928d5da9dd3a5077f9b3fd2b04f52cdb95023aecb17d1da7ebeca4a3bc79",
+        "bytes": 11638
+      },
+      {
+        "path": "data/sources/rv1909/biblesupersearch/03_Luke_24.json",
+        "sha256": "96b6f8ded7bdfc79e32ec5410a1c0589b86377e47c965a2e7ae4bd1292579b53",
+        "bytes": 10841
+      },
+      {
+        "path": "data/sources/rv1909/biblesupersearch/04_John_01.json",
+        "sha256": "bc5a6f083a50a4988a07ae37886c04a05cfd5863bf854a106b25a5a654fe978c",
+        "bytes": 10150
+      },
+      {
+        "path": "data/sources/rv1909/biblesupersearch/04_John_02.json",
+        "sha256": "14f997190a5758cda76d34097a50c89b0a825bb071b6728b3e0de5da8076ccdf",
+        "bytes": 5177
+      },
+      {
+        "path": "data/sources/rv1909/biblesupersearch/04_John_03.json",
+        "sha256": "a6fe2b2dc66e144b0e81d0e14c2de627f40ff3e08209a08c7710398641821572",
+        "bytes": 7349
+      },
+      {
+        "path": "data/sources/rv1909/biblesupersearch/04_John_04.json",
+        "sha256": "ffb7750da97a6f0bb10b63995058d917164520ea993fcf708845ca2b7a97073a",
+        "bytes": 10946
+      },
+      {
+        "path": "data/sources/rv1909/biblesupersearch/04_John_05.json",
+        "sha256": "9f045856d4e393e42e9b84501fb177956784d64dbf5aa2f8aa5c416c468ed434",
+        "bytes": 9826
+      },
+      {
+        "path": "data/sources/rv1909/biblesupersearch/04_John_06.json",
+        "sha256": "021d2b972a07d475a90c2246125de196131749e562645887e87db05698b7cee7",
+        "bytes": 14409
+      },
+      {
+        "path": "data/sources/rv1909/biblesupersearch/04_John_07.json",
+        "sha256": "16ad90f63e828cac9c654df625ad8b1f0a6bdf06b076b97fe3db519714b84ca4",
+        "bytes": 10573
+      },
+      {
+        "path": "data/sources/rv1909/biblesupersearch/04_John_08.json",
+        "sha256": "b6fc4a5d54d0573b18cdbc4264328f205031672dd6d264cb4809c65a9e826536",
+        "bytes": 12390
+      },
+      {
+        "path": "data/sources/rv1909/biblesupersearch/04_John_09.json",
+        "sha256": "32d907dab9ee3094e74c6e986e421c6746d2aa84d05f899a3ee1b7c1006f6214",
+        "bytes": 8544
+      },
+      {
+        "path": "data/sources/rv1909/biblesupersearch/04_John_10.json",
+        "sha256": "f1a602457a9c92f0ba1019a4152a273085f22c215b682fd90904719298cd535e",
+        "bytes": 8052
+      },
+      {
+        "path": "data/sources/rv1909/biblesupersearch/04_John_11.json",
+        "sha256": "14087bdb3dc3c014756694d7bd6f95f52be134e4538b394f35bac4cb290795ce",
+        "bytes": 11643
+      },
+      {
+        "path": "data/sources/rv1909/biblesupersearch/04_John_12.json",
+        "sha256": "23be797be894ae15dfd78fe782b603c83f8cc6143c4316aa604885ba5524b459",
+        "bytes": 10732
+      },
+      {
+        "path": "data/sources/rv1909/biblesupersearch/04_John_13.json",
+        "sha256": "59e78fceacb7c7d213aaee58e27bf9aabfabe1ec83e9245d2b09d801a40c0c20",
+        "bytes": 8171
+      },
+      {
+        "path": "data/sources/rv1909/biblesupersearch/04_John_14.json",
+        "sha256": "ebeaaff46de419e7a928c5fc97c0cf7cb42e5e29de3274e6eee1802bbc9e5026",
+        "bytes": 6505
+      },
+      {
+        "path": "data/sources/rv1909/biblesupersearch/04_John_15.json",
+        "sha256": "e6efe7ce2e822529fad082b40ec16f9d4020673c87d3a3277261a0c173109010",
+        "bytes": 5634
+      },
+      {
+        "path": "data/sources/rv1909/biblesupersearch/04_John_16.json",
+        "sha256": "885e6d98b7f98d505cc1cd93c43529eb29b17074ddc8120fb8e759137855ea50",
+        "bytes": 6905
+      },
+      {
+        "path": "data/sources/rv1909/biblesupersearch/04_John_17.json",
+        "sha256": "df2351d6b0b7805619d41140494b5af35d6df0e2300dfe0e0f4a99a6f1d0344d",
+        "bytes": 5479
+      },
+      {
+        "path": "data/sources/rv1909/biblesupersearch/04_John_18.json",
+        "sha256": "98349999c07c6b7dd8d65352b30c3d8f76791440eae32c91dd57ea8941a15235",
+        "bytes": 9198
+      },
+      {
+        "path": "data/sources/rv1909/biblesupersearch/04_John_19.json",
+        "sha256": "afd05e469ff3e958c986193200dd392c084ecff6960efeee7400b394addc3e7d",
+        "bytes": 9643
+      },
+      {
+        "path": "data/sources/rv1909/biblesupersearch/04_John_20.json",
+        "sha256": "3cc6b38cb4d448eaf8c626c31b0c14fdf067f4803831c58259610e1e01bae3b6",
+        "bytes": 7017
+      },
+      {
+        "path": "data/sources/rv1909/biblesupersearch/04_John_21.json",
+        "sha256": "d4078a21f139104db30513604fa820e7e886a6fcf4882a19c050fad5637c02fc",
+        "bytes": 6197
+      }
+    ],
+    "license": "Public Domain (module record: \"This Bible is in the Public Domain.\"); imported from The Unbound Bible",
+    "edition": "Reina Valera (1909) as served by the Bible SuperSearch API on 2026-12-06; one unedited response per chapter"
+  },
+  {
+    "id": "robertson-1922",
+    "title": "A Harmony of the Gospels for Students of the Life of Christ: Based on the Broadus Harmony in the Revised Version",
+    "kind": "harmony",
+    "role": "reference",
+    "url": "https://archive.org/details/harmonyofgospels00robe",
+    "downloaded": "2026-12-06",
+    "files": [
+      {
+        "path": "data/sources/robertson-1922/parse-notes.md",
+        "sha256": "52cce282e2ac1e46659ba982415bf1d3039adacf2ec9c8176803d9303860dd91",
+        "bytes": 12727
+      },
+      {
+        "path": "data/sources/robertson-1922/robertson-1922-ocr.txt",
+        "sha256": "f36a185d57ba4e2b834fb446dfc21e24129407c8634889367d8b606ff777bb88",
+        "bytes": 930984
+      },
+      {
+        "path": "data/sources/robertson-1922/sections.json",
+        "sha256": "32a4161a055d805c826aec55a690755c6a6086f6b0602e16e8eb1264abe3cff8",
+        "bytes": 149995
+      }
+    ],
+    "license": "Public domain (first published 1922 in the United States; archive.org possible-copyright-status NOT_IN_COPYRIGHT)",
+    "edition": "A. T. Robertson, George H. Doran Company, New York 1922; archive.org item harmonyofgospels00robe. Details: data/sources/robertson-1922/source.json"
+  },
+  {
+    "id": "augustine-npnf106_full",
+    "title": "The Harmony of the Gospels (De consensu evangelistarum) (S. D. F. Salmond), npnf106_full.txt",
+    "kind": "commentary",
+    "role": "reference",
+    "url": "https://ccel.org/ccel/schaff/npnf106/cache/npnf106.txt",
+    "downloaded": "2026-12-06",
+    "files": [
+      {
+        "path": "data/sources/augustine/npnf106_full.txt",
+        "sha256": "ce37179876e5e5c9d8e7a6f1f17b8796c4fdf3ffd2815acb82a1c734c57ecd18",
+        "bytes": 3873176
+      }
+    ],
+    "license": "Rights: Public Domain (header of the CCEL plain-text file, https://ccel.org/ccel/schaff/npnf106/cache/npnf106.txt)",
+    "edition": "Nicene and Post-Nicene Fathers, First Series, vol. 6 (St. Augustin: Sermon on the Mount; Harmony of the Gospels; Homilies on the Gospels), CCEL plain-text edition"
+  },
+  {
+    "id": "augustine-harmony_of_the_gospels",
+    "title": "The Harmony of the Gospels (De consensu evangelistarum) (S. D. F. Salmond), harmony_of_the_gospels.txt",
+    "kind": "commentary",
+    "role": "reference",
+    "url": "https://ccel.org/ccel/schaff/npnf106/cache/npnf106.txt",
+    "downloaded": "2026-12-06",
+    "files": [
+      {
+        "path": "data/sources/augustine/harmony_of_the_gospels.txt",
+        "sha256": "7b4c56b3e073d58ada930f51bad421cb78cd11617ac82228edd854d0e0544836",
+        "bytes": 965693
+      }
+    ],
+    "license": "Rights: Public Domain (header of the CCEL plain-text file, https://ccel.org/ccel/schaff/npnf106/cache/npnf106.txt)",
+    "edition": "Nicene and Post-Nicene Fathers, First Series, vol. 6 (St. Augustin: Sermon on the Mount; Harmony of the Gospels; Homilies on the Gospels), CCEL plain-text edition"
+  },
+  {
+    "id": "calvin-calcom31",
+    "title": "Commentary on a Harmony of the Evangelists, Matthew, Mark, and Luke, volume 1 (William Pringle), calcom31.txt",
+    "kind": "commentary",
+    "role": "reference",
+    "url": "https://ccel.org/ccel/calvin/calcom31/cache/calcom31.txt",
+    "downloaded": "2026-12-06",
+    "files": [
+      {
+        "path": "data/sources/calvin/calcom31.txt",
+        "sha256": "7221890ca339bcf269fa1971de72b269dc32fe1cbfc61319363ed4b9e707ede0",
+        "bytes": 1474235
+      }
+    ],
+    "license": "Rights: Public Domain (header of the CCEL plain-text file, https://ccel.org/ccel/calvin/calcom31/cache/calcom31.txt)",
+    "edition": "Calvin Translation Society, Edinburgh; CCEL plain-text edition"
+  },
+  {
+    "id": "calvin-calcom32",
+    "title": "Commentary on a Harmony of the Evangelists, Matthew, Mark, and Luke, volume 2 (William Pringle), calcom32.txt",
+    "kind": "commentary",
+    "role": "reference",
+    "url": "https://ccel.org/ccel/calvin/calcom32/cache/calcom32.txt",
+    "downloaded": "2026-12-06",
+    "files": [
+      {
+        "path": "data/sources/calvin/calcom32.txt",
+        "sha256": "cd8578ad7860981dd06cd8c040eefac15faf452d856c86c839eef94254af87d0",
+        "bytes": 1360809
+      }
+    ],
+    "license": "Rights: Public Domain (header of the CCEL plain-text file, https://ccel.org/ccel/calvin/calcom32/cache/calcom32.txt)",
+    "edition": "Calvin Translation Society, Edinburgh; CCEL plain-text edition"
+  },
+  {
+    "id": "calvin-calcom33",
+    "title": "Commentary on a Harmony of the Evangelists, Matthew, Mark, and Luke, volume 3 (William Pringle), calcom33.txt",
+    "kind": "commentary",
+    "role": "reference",
+    "url": "https://ccel.org/ccel/calvin/calcom33/cache/calcom33.txt",
+    "downloaded": "2026-12-06",
+    "files": [
+      {
+        "path": "data/sources/calvin/calcom33.txt",
+        "sha256": "776221529bfbca653362ec98ff73d6807a70268db9e2b7ea91de40fc37c37496",
+        "bytes": 1101922
+      }
+    ],
+    "license": "Rights: Public Domain (header of the CCEL plain-text file, https://ccel.org/ccel/calvin/calcom33/cache/calcom33.txt)",
+    "edition": "Calvin Translation Society, Edinburgh; CCEL plain-text edition"
+  },
+  {
+    "id": "versification-eng",
+    "title": "Paratext English versification (eng.vrs / eng.json), Gospel verse counts",
+    "kind": "versification",
+    "role": "reference",
+    "url": "https://raw.githubusercontent.com/ubsicap/versification_json/master/examples/eng.json",
+    "downloaded": "2026-12-06",
+    "files": [
+      {
+        "path": "data/sources/versification/eng.json",
+        "sha256": "5162023f8e0604fce96a49d7fb8cea73ef699928846d10d62210bd4882e81338",
+        "bytes": 27681
+      },
+      {
+        "path": "data/sources/versification/eng.vrs",
+        "sha256": "003981c7f43c69b73b60d40a3f35f72e7ee017a686a6fb206f19a1b721157541",
+        "bytes": 18787
+      }
+    ],
+    "license": "MIT License, Copyright (c) 2019 United Bible Societies Institute for Computer Assisted Publishing (ubsicap/versification_json)",
+    "edition": "eng.vrs Version=2.0 (modifications by Reinier de Blois, 13 March 2012); repository commit seen 2020-03-11"
+  }
+]

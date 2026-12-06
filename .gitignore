@@ -1,0 +1,9 @@
+node_modules/
+test-results/
+playwright-report/
+
+# The private invite list (plain codes and names) lives OUTSIDE this repository, in a sibling
+# folder. Git cannot ignore paths outside the repo, so these lines guard against a copy brought inside by accident.
+gospel-harmony-private/
+invite-codes.csv
+*.invite-codes.csv

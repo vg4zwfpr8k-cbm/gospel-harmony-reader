@@ -1,0 +1,42 @@
+{
+  "title": "A Harmony of the Gospels for Students of the Life of Christ",
+  "subtitle": "Based on the Broadus Harmony in the Revised Version",
+  "author": "A. T. Robertson",
+  "publisher": "George H. Doran Company",
+  "place": "New York",
+  "year": 1922,
+  "editionNotes": [
+    "Title page: 'A Harmony of the Gospels for Students of the Life of Christ. Based on the Broadus Harmony in the Revised Version. By A. T. Robertson, M.A., D.D., LL.D., Litt.D., Chair of New Testament Interpretation, Southern Baptist Theological Seminary, Louisville, Kentucky. New York: George H. Doran Company.'",
+    "Title-page verso: 'Copyright, 1922, by George H. Doran Company' (checked on the page image); the OCR of the verso also reads 'Printed in the United States of America'.",
+    "This is the first (1922) Doran edition. The copy scanned is Princeton Theological Seminary Library's; its title page carries the library's accession stamp dated Oct 23 1922.",
+    "Archive.org metadata: date 1922; publisher 'New York : George H. Doran Co.'; 305 p. ; 22 cm; possible-copyright-status NOT_IN_COPYRIGHT; scanned 2009 by the Internet Archive (scanning centre nyc), 364 page images.",
+    "Title page, verso and the Analytical Outline pages (xiii-xxxi) were checked against the archive.org page images, not only the OCR."
+  ],
+  "archiveItemId": "harmonyofgospels00robe",
+  "itemUrl": "https://archive.org/details/harmonyofgospels00robe",
+  "ocrTextUrl": "https://archive.org/download/harmonyofgospels00robe/harmonyofgospels00robe_djvu.txt",
+  "pdfUrl": "https://archive.org/download/harmonyofgospels00robe/harmonyofgospels00robe.pdf",
+  "metadataUrl": "https://archive.org/metadata/harmonyofgospels00robe",
+  "downloadedDate": "2026-12-06",
+  "files": {
+    "harmonyofgospels00robe_djvu.txt": {
+      "bytes": 930984,
+      "sha256": "f36a185d57ba4e2b834fb446dfc21e24129407c8634889367d8b606ff777bb88",
+      "copiedTo": "robertson-1922-ocr.txt (identical bytes)",
+      "matchesArchiveMd5": "973d54a02f49d4806695984189bf05eb"
+    },
+    "harmonyofgospels00robe_metadata.json": {
+      "bytes": 70159,
+      "sha256": "30015fcc681a7fc342b2da928b2c086621d00f8748b56fa02b641afe8550b2b5"
+    },
+    "harmonyofgospels00robe.pdf": {
+      "bytes": 23007434,
+      "sha256": "da32bb8360d0576b43f80dbfdd9fe34ff836c2040944c28cac4a402600cb6446",
+      "matchesArchiveMd5": "8e5c94ac62f0b3fcae2c7c0f20117cfc"
+    }
+  },
+  "localDownloadFolder": "C:\\GospelHarmony\\downloads\\robertson-1922",
+  "otherCopiesSeen": [
+    "harmonyofgospels00robeuoft (University of Toronto copy, same 1922 Doran title page and copyright line; not used)"
+  ]
+}

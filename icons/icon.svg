@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <title>Gospel Harmony Reader</title>
+  <rect width="512" height="512" rx="96" fill="#f7f1e3"/>
+  <rect x="112" y="140" width="56" height="236" rx="14" fill="#2c3e6b"/>
+  <rect x="190" y="170" width="56" height="206" rx="14" fill="#9c4a3a"/>
+  <rect x="268" y="154" width="56" height="222" rx="14" fill="#6b7a3a"/>
+  <rect x="346" y="124" width="56" height="252" rx="14" fill="#6d3f63"/>
+  <rect x="92" y="392" width="328" height="18" rx="9" fill="#5b3a1e"/>
+</svg>

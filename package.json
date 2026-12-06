@@ -1,0 +1,24 @@
+{
+  "name": "gospel-harmony-reader",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Free, non-commercial Gospel harmony reader (static site).",
+  "license": "UNLICENSED",
+  "scripts": {
+    "build:texts": "node scripts/build-texts.js",
+    "verify:texts": "node scripts/verify-texts.js",
+    "verify": "node scripts/verify-all.js",
+    "test": "node --test \"tests/unit/**/*.test.js\"",
+    "test:e2e": "playwright test",
+    "test:keys": "node --test \"tests/keys/**/*.test.js\"",
+    "preview": "powershell -ExecutionPolicy Bypass -File scripts/preview.ps1",
+    "hooks": "powershell -ExecutionPolicy Bypass -File scripts/install-hooks.ps1"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "4.14.1",
+    "@playwright/test": "1.65.2",
+    "jsdom": "31.0.1",
+    "jsqr": "1.4.0"
+  }
+}

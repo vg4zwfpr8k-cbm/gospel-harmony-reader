@@ -1,0 +1,42 @@
+{
+  "files": [
+    {
+      "work": "The Harmony of the Gospels (De consensu evangelistarum)",
+      "translator": "S. D. F. Salmond",
+      "editor": "M. B. Riddle (volume editor: Philip Schaff)",
+      "edition": "Nicene and Post-Nicene Fathers, First Series, vol. 6 (St. Augustin: Sermon on the Mount; Harmony of the Gospels; Homilies on the Gospels), CCEL plain-text edition",
+      "year": "1888 (CCEL print basis states 1886)",
+      "url": "https://ccel.org/ccel/schaff/npnf106/cache/npnf106.txt",
+      "pageUrl": "https://ccel.org/ccel/schaff/npnf106",
+      "downloadedDate": "2026-12-06",
+      "format": "text/plain",
+      "licenseStatement": "Rights: Public Domain (header of the CCEL plain-text file, https://ccel.org/ccel/schaff/npnf106/cache/npnf106.txt)",
+      "structureNotes": "Plain text (CCEL cache .txt, LF line endings, UTF-8, 3 spaces indent). Harmony begins at the title page \"the harmony of the gospels / translated by the rev. s. d. f. salmond\" and ends before the \"sermons on selected lessons\" title page. Books: line \"   Book I.\" .. \"   Book IV.\" (followed by an argument paragraph, then \"Prologue.\" for II-IV). Chapters: \"   Chapter <Roman>.--<Title>\" (150 in total; titles can wrap onto next line); Book II chapters restart at I, as do III and IV; track the current Book heading. Sections: paragraphs starting \"   <n>. \" (Arabic) with n restarting per chapter. Footnotes are inline markers \"[nnn]\" with the note texts (\"   [nnn] ...\" lines) grouped after the chapter or group of chapters they belong to, separated by underscore rules; exclude them when verifying quotes of the body text. Page rules are lines of underscores. Whole-volume file line numbers: Book I 7378, Book II 9809, Book III 17196, Book IV 21911 (1-based). Note: the CCEL header gives print basis 1886 (Christian Literature Publishing Co., New York; NPNF1 vol. 6, edited by Philip Schaff; the Harmony translated by Salmond, edited by M. B. Riddle).",
+      "file": "npnf106_full.txt",
+      "scope": "whole NPNF1-06 volume, bytes unchanged",
+      "bytes": 3873176,
+      "sha256": "ce37179876e5e5c9d8e7a6f1f17b8796c4fdf3ffd2815acb82a1c734c57ecd18",
+      "originalDownload": "C:/GospelHarmony/downloads/augustine/npnf106.txt"
+    },
+    {
+      "work": "The Harmony of the Gospels (De consensu evangelistarum)",
+      "translator": "S. D. F. Salmond",
+      "editor": "M. B. Riddle (volume editor: Philip Schaff)",
+      "edition": "Nicene and Post-Nicene Fathers, First Series, vol. 6 (St. Augustin: Sermon on the Mount; Harmony of the Gospels; Homilies on the Gospels), CCEL plain-text edition",
+      "year": "1888 (CCEL print basis states 1886)",
+      "url": "https://ccel.org/ccel/schaff/npnf106/cache/npnf106.txt",
+      "pageUrl": "https://ccel.org/ccel/schaff/npnf106",
+      "downloadedDate": "2026-12-06",
+      "format": "text/plain",
+      "licenseStatement": "Rights: Public Domain (header of the CCEL plain-text file, https://ccel.org/ccel/schaff/npnf106/cache/npnf106.txt)",
+      "structureNotes": "Plain text (CCEL cache .txt, LF line endings, UTF-8, 3 spaces indent). Harmony begins at the title page \"the harmony of the gospels / translated by the rev. s. d. f. salmond\" and ends before the \"sermons on selected lessons\" title page. Books: line \"   Book I.\" .. \"   Book IV.\" (followed by an argument paragraph, then \"Prologue.\" for II-IV). Chapters: \"   Chapter <Roman>.--<Title>\" (150 in total; titles can wrap onto next line); Book II chapters restart at I, as do III and IV; track the current Book heading. Sections: paragraphs starting \"   <n>. \" (Arabic) with n restarting per chapter. Footnotes are inline markers \"[nnn]\" with the note texts (\"   [nnn] ...\" lines) grouped after the chapter or group of chapters they belong to, separated by underscore rules; exclude them when verifying quotes of the body text. Page rules are lines of underscores. Whole-volume file line numbers: Book I 7378, Book II 9809, Book III 17196, Book IV 21911 (1-based). Note: the CCEL header gives print basis 1886 (Christian Literature Publishing Co., New York; NPNF1 vol. 6, edited by Philip Schaff; the Harmony translated by Salmond, edited by M. B. Riddle).",
+      "file": "harmony_of_the_gospels.txt",
+      "scope": "byte range of npnf106_full.txt",
+      "byteStart": 410981,
+      "byteEndExclusive": 1376674,
+      "bytes": 965693,
+      "sha256": "7b4c56b3e073d58ada930f51bad421cb78cd11617ac82228edd854d0e0544836",
+      "derivedFrom": "npnf106_full.txt"
+    }
+  ]
+}

@@ -1,0 +1,3094 @@
+{
+  "eventDrafts": {
+    "e147": {
+      "mergedSequence": {
+        "draft": true,
+        "segments": [
+          {
+            "gospel": "matt",
+            "range": "26:21"
+          },
+          {
+            "gospel": "john",
+            "range": "13:21"
+          },
+          {
+            "gospel": "matt",
+            "range": "26:22"
+          },
+          {
+            "gospel": "mark",
+            "range": "14:20"
+          },
+          {
+            "gospel": "matt",
+            "range": "26:24"
+          },
+          {
+            "gospel": "luke",
+            "range": "22:23"
+          },
+          {
+            "gospel": "john",
+            "range": "13:23-26"
+          },
+          {
+            "gospel": "matt",
+            "range": "26:25"
+          },
+          {
+            "gospel": "john",
+            "range": "13:27-30"
+          }
+        ]
+      },
+      "uniqueDetails": {
+        "draft": true,
+        "items": [
+          {
+            "gospel": "matt",
+            "range": "26:25",
+            "detail": {
+              "en": "Judas asks the question and receives a reply"
+            }
+          },
+          {
+            "gospel": "mark",
+            "range": "14:20",
+            "detail": {
+              "en": "identifies the betrayer as among the twelve disciples"
+            }
+          },
+          {
+            "gospel": "john",
+            "range": "13:21",
+            "detail": {
+              "en": "notes Jesus was troubled in spirit"
+            }
+          },
+          {
+            "gospel": "john",
+            "range": "13:23-24",
+            "detail": {
+              "en": "places the beloved disciple beside Jesus; Peter signals"
+            }
+          },
+          {
+            "gospel": "john",
+            "range": "13:26",
+            "detail": {
+              "en": "Jesus gives the dipped morsel to Judas"
+            }
+          },
+          {
+            "gospel": "john",
+            "range": "13:27",
+            "detail": {
+              "en": "records Satan entering Judas and the instruction"
+            }
+          },
+          {
+            "gospel": "john",
+            "range": "13:28-29",
+            "detail": {
+              "en": "disciples misunderstand, thinking of money and the feast"
+            }
+          },
+          {
+            "gospel": "john",
+            "range": "13:30",
+            "detail": {
+              "en": "Judas leaves while it is night"
+            }
+          }
+        ]
+      }
+    },
+    "e148": {
+      "mergedSequence": {
+        "draft": true,
+        "segments": [
+          {
+            "gospel": "john",
+            "range": "13:31-36"
+          },
+          {
+            "gospel": "matt",
+            "range": "26:31-32"
+          },
+          {
+            "gospel": "luke",
+            "range": "22:31-32"
+          },
+          {
+            "gospel": "matt",
+            "range": "26:33"
+          },
+          {
+            "gospel": "john",
+            "range": "13:37-38"
+          },
+          {
+            "gospel": "luke",
+            "range": "22:33-34"
+          },
+          {
+            "gospel": "mark",
+            "range": "14:30"
+          },
+          {
+            "gospel": "mark",
+            "range": "14:31"
+          },
+          {
+            "gospel": "luke",
+            "range": "22:35-38"
+          }
+        ]
+      },
+      "uniqueDetails": {
+        "draft": true,
+        "items": [
+          {
+            "gospel": "john",
+            "range": "13:31-35",
+            "detail": {
+              "en": "speaks of glorification and a new commandment"
+            }
+          },
+          {
+            "gospel": "john",
+            "range": "13:36",
+            "detail": {
+              "en": "Peter asks where Jesus is going"
+            }
+          },
+          {
+            "gospel": "luke",
+            "range": "22:31-32",
+            "detail": {
+              "en": "Satan's request and Jesus' prayer for Simon"
+            }
+          },
+          {
+            "gospel": "luke",
+            "range": "22:33-34",
+            "detail": {
+              "en": "Peter pledges loyalty to jail; denial foretold for today"
+            }
+          },
+          {
+            "gospel": "luke",
+            "range": "22:35-38",
+            "detail": {
+              "en": "discussion of purse, bag and swords"
+            }
+          },
+          {
+            "gospel": "mark",
+            "range": "14:30",
+            "detail": {
+              "en": "specifies the rooster crowing twice"
+            }
+          },
+          {
+            "gospel": "john",
+            "range": "13:38",
+            "detail": {
+              "en": "Jesus questions whether Peter will lay down his life"
+            }
+          }
+        ]
+      }
+    },
+    "e149": {
+      "mergedSequence": {
+        "draft": true,
+        "segments": [
+          {
+            "gospel": "luke",
+            "range": "22:17"
+          },
+          {
+            "gospel": "matt",
+            "range": "26:26"
+          },
+          {
+            "gospel": "luke",
+            "range": "22:19"
+          },
+          {
+            "gospel": "matt",
+            "range": "26:27-28"
+          },
+          {
+            "gospel": "mark",
+            "range": "14:23"
+          },
+          {
+            "gospel": "luke",
+            "range": "22:20"
+          },
+          {
+            "gospel": "matt",
+            "range": "26:29"
+          }
+        ]
+      },
+      "uniqueDetails": {
+        "draft": true,
+        "items": [
+          {
+            "gospel": "luke",
+            "range": "22:17",
+            "detail": {
+              "en": "first cup passed to be shared"
+            }
+          },
+          {
+            "gospel": "luke",
+            "range": "22:19",
+            "detail": {
+              "en": "adds body given on their behalf and a memorial command"
+            }
+          },
+          {
+            "gospel": "luke",
+            "range": "22:20",
+            "detail": {
+              "en": "cup after supper called the new covenant"
+            }
+          },
+          {
+            "gospel": "mark",
+            "range": "14:23",
+            "detail": {
+              "en": "notes that all drank from the cup"
+            }
+          },
+          {
+            "gospel": "matt",
+            "range": "26:27",
+            "detail": {
+              "en": "command that all drink from the cup"
+            }
+          },
+          {
+            "gospel": "matt",
+            "range": "26:28",
+            "detail": {
+              "en": "adds forgiveness of sins"
+            }
+          }
+        ]
+      }
+    },
+    "e153": {
+      "mergedSequence": {
+        "draft": true,
+        "segments": [
+          {
+            "gospel": "matt",
+            "range": "26:30"
+          },
+          {
+            "gospel": "luke",
+            "range": "22:39"
+          },
+          {
+            "gospel": "john",
+            "range": "18:1"
+          },
+          {
+            "gospel": "matt",
+            "range": "26:36"
+          },
+          {
+            "gospel": "mark",
+            "range": "14:33"
+          },
+          {
+            "gospel": "matt",
+            "range": "26:38"
+          },
+          {
+            "gospel": "luke",
+            "range": "22:40-41"
+          },
+          {
+            "gospel": "matt",
+            "range": "26:39"
+          },
+          {
+            "gospel": "mark",
+            "range": "14:36"
+          },
+          {
+            "gospel": "luke",
+            "range": "22:43-44"
+          },
+          {
+            "gospel": "mark",
+            "range": "14:37"
+          },
+          {
+            "gospel": "luke",
+            "range": "22:45-46"
+          },
+          {
+            "gospel": "matt",
+            "range": "26:41"
+          },
+          {
+            "gospel": "matt",
+            "range": "26:42"
+          },
+          {
+            "gospel": "mark",
+            "range": "14:40"
+          },
+          {
+            "gospel": "matt",
+            "range": "26:44"
+          },
+          {
+            "gospel": "mark",
+            "range": "14:41"
+          },
+          {
+            "gospel": "matt",
+            "range": "26:46"
+          }
+        ]
+      },
+      "uniqueDetails": {
+        "draft": true,
+        "items": [
+          {
+            "gospel": "luke",
+            "range": "22:39",
+            "detail": {
+              "en": "notes it was Jesus' habit to go there"
+            }
+          },
+          {
+            "gospel": "john",
+            "range": "18:1",
+            "detail": {
+              "en": "names the Kidron Valley and a garden"
+            }
+          },
+          {
+            "gospel": "luke",
+            "range": "22:41",
+            "detail": {
+              "en": "gives the distance Jesus withdrew"
+            }
+          },
+          {
+            "gospel": "mark",
+            "range": "14:36",
+            "detail": {
+              "en": "records the Aramaic word for Father"
+            }
+          },
+          {
+            "gospel": "luke",
+            "range": "22:43-44",
+            "detail": {
+              "en": "angel strengthens Him; sweat like blood"
+            }
+          },
+          {
+            "gospel": "luke",
+            "range": "22:45",
+            "detail": {
+              "en": "attributes the disciples' sleep to sorrow"
+            }
+          },
+          {
+            "gospel": "mark",
+            "range": "14:40",
+            "detail": {
+              "en": "disciples had no answer for Jesus"
+            }
+          },
+          {
+            "gospel": "matt",
+            "range": "26:42",
+            "detail": {
+              "en": "gives the wording of the second prayer"
+            }
+          }
+        ]
+      }
+    },
+    "e154": {
+      "mergedSequence": {
+        "draft": true,
+        "segments": [
+          {
+            "gospel": "matt",
+            "range": "26:47"
+          },
+          {
+            "gospel": "john",
+            "range": "18:2-3"
+          },
+          {
+            "gospel": "mark",
+            "range": "14:44"
+          },
+          {
+            "gospel": "matt",
+            "range": "26:49"
+          },
+          {
+            "gospel": "luke",
+            "range": "22:48"
+          },
+          {
+            "gospel": "john",
+            "range": "18:4-9"
+          },
+          {
+            "gospel": "matt",
+            "range": "26:50"
+          },
+          {
+            "gospel": "luke",
+            "range": "22:49"
+          },
+          {
+            "gospel": "john",
+            "range": "18:10"
+          },
+          {
+            "gospel": "luke",
+            "range": "22:51"
+          },
+          {
+            "gospel": "matt",
+            "range": "26:52-54"
+          },
+          {
+            "gospel": "john",
+            "range": "18:11-12"
+          },
+          {
+            "gospel": "luke",
+            "range": "22:52-53"
+          },
+          {
+            "gospel": "matt",
+            "range": "26:55-56"
+          },
+          {
+            "gospel": "mark",
+            "range": "14:51-52"
+          }
+        ]
+      },
+      "uniqueDetails": {
+        "draft": true,
+        "items": [
+          {
+            "gospel": "john",
+            "range": "18:2-3",
+            "detail": {
+              "en": "Jesus often met there; Judas leads soldiers"
+            }
+          },
+          {
+            "gospel": "mark",
+            "range": "14:44",
+            "detail": {
+              "en": "adds an instruction to guard the prisoner"
+            }
+          },
+          {
+            "gospel": "luke",
+            "range": "22:48",
+            "detail": {
+              "en": "Jesus questions Judas about the kiss"
+            }
+          },
+          {
+            "gospel": "john",
+            "range": "18:4-9",
+            "detail": {
+              "en": "Jesus identifies Himself; the crowd falls back"
+            }
+          },
+          {
+            "gospel": "matt",
+            "range": "26:50",
+            "detail": {
+              "en": "Jesus addresses Judas as friend"
+            }
+          },
+          {
+            "gospel": "luke",
+            "range": "22:49",
+            "detail": {
+              "en": "disciples ask about using swords"
+            }
+          },
+          {
+            "gospel": "john",
+            "range": "18:10",
+            "detail": {
+              "en": "names Peter and the servant Malchus"
+            }
+          },
+          {
+            "gospel": "luke",
+            "range": "22:51",
+            "detail": {
+              "en": "Jesus heals the servant's ear"
+            }
+          },
+          {
+            "gospel": "matt",
+            "range": "26:52-54",
+            "detail": {
+              "en": "mentions angelic legions at His disposal"
+            }
+          },
+          {
+            "gospel": "john",
+            "range": "18:11-12",
+            "detail": {
+              "en": "cup of the Father; commander has Him bound"
+            }
+          },
+          {
+            "gospel": "luke",
+            "range": "22:53",
+            "detail": {
+              "en": "names the dominion of darkness"
+            }
+          },
+          {
+            "gospel": "mark",
+            "range": "14:51-52",
+            "detail": {
+              "en": "a young man loses his linen cloth"
+            }
+          }
+        ]
+      }
+    },
+    "e156": {
+      "mergedSequence": {
+        "draft": true,
+        "segments": [
+          {
+            "gospel": "luke",
+            "range": "22:54"
+          },
+          {
+            "gospel": "john",
+            "range": "18:24"
+          },
+          {
+            "gospel": "matt",
+            "range": "26:57"
+          },
+          {
+            "gospel": "matt",
+            "range": "26:59-61"
+          },
+          {
+            "gospel": "mark",
+            "range": "14:56"
+          },
+          {
+            "gospel": "mark",
+            "range": "14:58-59"
+          },
+          {
+            "gospel": "mark",
+            "range": "14:60-61"
+          },
+          {
+            "gospel": "matt",
+            "range": "26:63-64"
+          },
+          {
+            "gospel": "mark",
+            "range": "14:62"
+          },
+          {
+            "gospel": "matt",
+            "range": "26:65-66"
+          },
+          {
+            "gospel": "luke",
+            "range": "22:63"
+          },
+          {
+            "gospel": "matt",
+            "range": "26:67-68"
+          },
+          {
+            "gospel": "mark",
+            "range": "14:65"
+          },
+          {
+            "gospel": "luke",
+            "range": "22:65"
+          }
+        ]
+      },
+      "uniqueDetails": {
+        "draft": true,
+        "items": [
+          {
+            "gospel": "john",
+            "range": "18:24",
+            "detail": {
+              "en": "Annas passes Him, bound, to Caiaphas"
+            }
+          },
+          {
+            "gospel": "matt",
+            "range": "26:57",
+            "detail": {
+              "en": "names Caiaphas; scribes and elders gathered"
+            }
+          },
+          {
+            "gospel": "matt",
+            "range": "26:61",
+            "detail": {
+              "en": "records the two witnesses' claim about the temple"
+            }
+          },
+          {
+            "gospel": "mark",
+            "range": "14:56",
+            "detail": {
+              "en": "testimony of the witnesses was inconsistent"
+            }
+          },
+          {
+            "gospel": "mark",
+            "range": "14:58",
+            "detail": {
+              "en": "testimony contrasts man-made and unmade temples"
+            }
+          },
+          {
+            "gospel": "matt",
+            "range": "26:63",
+            "detail": {
+              "en": "high priest puts Jesus under oath"
+            }
+          },
+          {
+            "gospel": "mark",
+            "range": "14:61",
+            "detail": {
+              "en": "high priest asks using a different title for God"
+            }
+          },
+          {
+            "gospel": "mark",
+            "range": "14:65",
+            "detail": {
+              "en": "officers receive Him with slaps"
+            }
+          },
+          {
+            "gospel": "luke",
+            "range": "22:65",
+            "detail": {
+              "en": "notes many other abusive words"
+            }
+          }
+        ]
+      }
+    },
+    "e157": {
+      "mergedSequence": {
+        "draft": true,
+        "segments": [
+          {
+            "gospel": "john",
+            "range": "18:15-18"
+          },
+          {
+            "gospel": "matt",
+            "range": "26:58"
+          },
+          {
+            "gospel": "mark",
+            "range": "14:54"
+          },
+          {
+            "gospel": "mark",
+            "range": "14:66-68"
+          },
+          {
+            "gospel": "matt",
+            "range": "26:71-72"
+          },
+          {
+            "gospel": "luke",
+            "range": "22:58"
+          },
+          {
+            "gospel": "luke",
+            "range": "22:59"
+          },
+          {
+            "gospel": "matt",
+            "range": "26:73-74"
+          },
+          {
+            "gospel": "john",
+            "range": "18:26"
+          },
+          {
+            "gospel": "mark",
+            "range": "14:72"
+          },
+          {
+            "gospel": "luke",
+            "range": "22:61-62"
+          }
+        ]
+      },
+      "uniqueDetails": {
+        "draft": true,
+        "items": [
+          {
+            "gospel": "john",
+            "range": "18:15-16",
+            "detail": {
+              "en": "a disciple acquainted with the high priest brings Peter inside"
+            }
+          },
+          {
+            "gospel": "john",
+            "range": "18:17-18",
+            "detail": {
+              "en": "doorkeeper asks; servants stand at a charcoal fire"
+            }
+          },
+          {
+            "gospel": "matt",
+            "range": "26:58",
+            "detail": {
+              "en": "says Peter sat down to see what happened"
+            }
+          },
+          {
+            "gospel": "mark",
+            "range": "14:68",
+            "detail": {
+              "en": "Peter goes to the gateway as the rooster crows"
+            }
+          },
+          {
+            "gospel": "luke",
+            "range": "22:59",
+            "detail": {
+              "en": "places the third challenge an hour afterward"
+            }
+          },
+          {
+            "gospel": "matt",
+            "range": "26:73",
+            "detail": {
+              "en": "bystanders point to his accent"
+            }
+          },
+          {
+            "gospel": "john",
+            "range": "18:26",
+            "detail": {
+              "en": "a kinsman of the wounded servant asks about the garden"
+            }
+          },
+          {
+            "gospel": "mark",
+            "range": "14:72",
+            "detail": {
+              "en": "records the second crowing of the rooster"
+            }
+          },
+          {
+            "gospel": "luke",
+            "range": "22:61",
+            "detail": {
+              "en": "the Lord turns and looks at Peter"
+            }
+          }
+        ]
+      }
+    },
+    "e158": {
+      "mergedSequence": {
+        "draft": true,
+        "segments": [
+          {
+            "gospel": "matt",
+            "range": "27:1"
+          },
+          {
+            "gospel": "luke",
+            "range": "22:66-71"
+          },
+          {
+            "gospel": "mark",
+            "range": "15:1"
+          }
+        ]
+      },
+      "uniqueDetails": {
+        "draft": true,
+        "items": [
+          {
+            "gospel": "luke",
+            "range": "22:66",
+            "detail": {
+              "en": "council meets at daybreak and brings Him in"
+            }
+          },
+          {
+            "gospel": "luke",
+            "range": "22:67-70",
+            "detail": {
+              "en": "records the council's questions and Jesus' replies"
+            }
+          },
+          {
+            "gospel": "luke",
+            "range": "22:71",
+            "detail": {
+              "en": "council declares further testimony unnecessary"
+            }
+          },
+          {
+            "gospel": "mark",
+            "range": "15:1",
+            "detail": {
+              "en": "Jesus is bound and handed to Pilate"
+            }
+          }
+        ]
+      }
+    },
+    "e160": {
+      "mergedSequence": {
+        "draft": true,
+        "segments": [
+          {
+            "gospel": "luke",
+            "range": "23:1"
+          },
+          {
+            "gospel": "matt",
+            "range": "27:2"
+          },
+          {
+            "gospel": "john",
+            "range": "18:28-32"
+          },
+          {
+            "gospel": "luke",
+            "range": "23:2"
+          },
+          {
+            "gospel": "mark",
+            "range": "15:2"
+          },
+          {
+            "gospel": "matt",
+            "range": "27:12-14"
+          },
+          {
+            "gospel": "john",
+            "range": "18:33-38"
+          },
+          {
+            "gospel": "luke",
+            "range": "23:5"
+          }
+        ]
+      },
+      "uniqueDetails": {
+        "draft": true,
+        "items": [
+          {
+            "gospel": "john",
+            "range": "18:28",
+            "detail": {
+              "en": "early morning; they avoid defilement before Passover"
+            }
+          },
+          {
+            "gospel": "john",
+            "range": "18:29-32",
+            "detail": {
+              "en": "dialogue about the accusation and the right to execute"
+            }
+          },
+          {
+            "gospel": "luke",
+            "range": "23:2",
+            "detail": {
+              "en": "specifies the charges laid against Him"
+            }
+          },
+          {
+            "gospel": "john",
+            "range": "18:33-37",
+            "detail": {
+              "en": "Jesus speaks with Pilate about His kingdom"
+            }
+          },
+          {
+            "gospel": "john",
+            "range": "18:38",
+            "detail": {
+              "en": "Pilate asks a question about truth"
+            }
+          },
+          {
+            "gospel": "luke",
+            "range": "23:5",
+            "detail": {
+              "en": "accusers cite Galilee as where His teaching began"
+            }
+          }
+        ]
+      }
+    },
+    "e162": {
+      "mergedSequence": {
+        "draft": true,
+        "segments": [
+          {
+            "gospel": "matt",
+            "range": "27:15-16"
+          },
+          {
+            "gospel": "mark",
+            "range": "15:8"
+          },
+          {
+            "gospel": "john",
+            "range": "18:39-40"
+          },
+          {
+            "gospel": "matt",
+            "range": "27:17-20"
+          },
+          {
+            "gospel": "luke",
+            "range": "23:13-16"
+          },
+          {
+            "gospel": "luke",
+            "range": "23:18"
+          },
+          {
+            "gospel": "luke",
+            "range": "23:20"
+          },
+          {
+            "gospel": "mark",
+            "range": "15:12"
+          },
+          {
+            "gospel": "matt",
+            "range": "27:22-23"
+          },
+          {
+            "gospel": "luke",
+            "range": "23:22"
+          },
+          {
+            "gospel": "matt",
+            "range": "27:24-25"
+          },
+          {
+            "gospel": "luke",
+            "range": "23:23-24"
+          },
+          {
+            "gospel": "mark",
+            "range": "15:15"
+          },
+          {
+            "gospel": "john",
+            "range": "19:1-16"
+          }
+        ]
+      },
+      "uniqueDetails": {
+        "draft": true,
+        "items": [
+          {
+            "gospel": "mark",
+            "range": "15:8",
+            "detail": {
+              "en": "crowd petitions Pilate to maintain the practice"
+            }
+          },
+          {
+            "gospel": "matt",
+            "range": "27:19",
+            "detail": {
+              "en": "Pilate's wife sends a message about a dream"
+            }
+          },
+          {
+            "gospel": "luke",
+            "range": "23:14-15",
+            "detail": {
+              "en": "Pilate cites his own and Herod's examination"
+            }
+          },
+          {
+            "gospel": "luke",
+            "range": "23:22",
+            "detail": {
+              "en": "records Pilate's third declaration of innocence"
+            }
+          },
+          {
+            "gospel": "matt",
+            "range": "27:24-25",
+            "detail": {
+              "en": "Pilate washes his hands; people accept responsibility"
+            }
+          },
+          {
+            "gospel": "mark",
+            "range": "15:15",
+            "detail": {
+              "en": "gives Pilate's motive: pleasing the crowd"
+            }
+          },
+          {
+            "gospel": "john",
+            "range": "19:1-3",
+            "detail": {
+              "en": "describes a thorn crown and purple robe"
+            }
+          },
+          {
+            "gospel": "john",
+            "range": "19:4-7",
+            "detail": {
+              "en": "Pilate presents Jesus; the Jews cite their law"
+            }
+          },
+          {
+            "gospel": "john",
+            "range": "19:8-11",
+            "detail": {
+              "en": "Pilate questions Jesus about authority"
+            }
+          },
+          {
+            "gospel": "john",
+            "range": "19:12-15",
+            "detail": {
+              "en": "Caesar argument; the Stone Pavement and sixth hour"
+            }
+          }
+        ]
+      }
+    },
+    "e163": {
+      "mergedSequence": {
+        "draft": true,
+        "segments": [
+          {
+            "gospel": "matt",
+            "range": "27:27-28"
+          },
+          {
+            "gospel": "mark",
+            "range": "15:17"
+          },
+          {
+            "gospel": "matt",
+            "range": "27:29-30"
+          }
+        ]
+      },
+      "uniqueDetails": {
+        "draft": true,
+        "items": [
+          {
+            "gospel": "matt",
+            "range": "27:28",
+            "detail": {
+              "en": "names the robe colour as scarlet"
+            }
+          },
+          {
+            "gospel": "mark",
+            "range": "15:17",
+            "detail": {
+              "en": "names the robe colour as purple"
+            }
+          },
+          {
+            "gospel": "matt",
+            "range": "27:29",
+            "detail": {
+              "en": "adds a staff placed in the right hand"
+            }
+          }
+        ]
+      }
+    },
+    "e164": {
+      "mergedSequence": {
+        "draft": true,
+        "segments": [
+          {
+            "gospel": "matt",
+            "range": "27:31"
+          },
+          {
+            "gospel": "john",
+            "range": "19:17"
+          },
+          {
+            "gospel": "mark",
+            "range": "15:21"
+          },
+          {
+            "gospel": "luke",
+            "range": "23:26-32"
+          },
+          {
+            "gospel": "matt",
+            "range": "27:33-34"
+          },
+          {
+            "gospel": "mark",
+            "range": "15:23"
+          }
+        ]
+      },
+      "uniqueDetails": {
+        "draft": true,
+        "items": [
+          {
+            "gospel": "john",
+            "range": "19:17",
+            "detail": {
+              "en": "says Jesus carried His own cross"
+            }
+          },
+          {
+            "gospel": "mark",
+            "range": "15:21",
+            "detail": {
+              "en": "names Simon's sons, Alexander and Rufus"
+            }
+          },
+          {
+            "gospel": "luke",
+            "range": "23:27",
+            "detail": {
+              "en": "crowd and mourning women follow Him"
+            }
+          },
+          {
+            "gospel": "luke",
+            "range": "23:28-31",
+            "detail": {
+              "en": "Jesus addresses the daughters of Jerusalem"
+            }
+          },
+          {
+            "gospel": "luke",
+            "range": "23:32",
+            "detail": {
+              "en": "two criminals led out with Him"
+            }
+          },
+          {
+            "gospel": "matt",
+            "range": "27:34",
+            "detail": {
+              "en": "wine mixed with gall; He tasted it"
+            }
+          },
+          {
+            "gospel": "mark",
+            "range": "15:23",
+            "detail": {
+              "en": "wine with myrrh offered, not taken"
+            }
+          }
+        ]
+      }
+    },
+    "e165": {
+      "mergedSequence": {
+        "draft": true,
+        "segments": [
+          {
+            "gospel": "john",
+            "range": "19:18"
+          },
+          {
+            "gospel": "mark",
+            "range": "15:25"
+          },
+          {
+            "gospel": "luke",
+            "range": "23:34"
+          },
+          {
+            "gospel": "matt",
+            "range": "27:36-37"
+          },
+          {
+            "gospel": "john",
+            "range": "19:19-24"
+          },
+          {
+            "gospel": "matt",
+            "range": "27:39-43"
+          },
+          {
+            "gospel": "luke",
+            "range": "23:35-37"
+          },
+          {
+            "gospel": "luke",
+            "range": "23:39-43"
+          },
+          {
+            "gospel": "john",
+            "range": "19:25-27"
+          }
+        ]
+      },
+      "uniqueDetails": {
+        "draft": true,
+        "items": [
+          {
+            "gospel": "john",
+            "range": "19:18",
+            "detail": {
+              "en": "Jesus is placed between the two"
+            }
+          },
+          {
+            "gospel": "mark",
+            "range": "15:25",
+            "detail": {
+              "en": "gives the time as the third hour"
+            }
+          },
+          {
+            "gospel": "luke",
+            "range": "23:34",
+            "detail": {
+              "en": "records Jesus' prayer for forgiveness"
+            }
+          },
+          {
+            "gospel": "matt",
+            "range": "27:36",
+            "detail": {
+              "en": "soldiers sit and keep watch over Him"
+            }
+          },
+          {
+            "gospel": "john",
+            "range": "19:20-22",
+            "detail": {
+              "en": "sign in three languages; chief priests object"
+            }
+          },
+          {
+            "gospel": "john",
+            "range": "19:23-24",
+            "detail": {
+              "en": "garments in four parts; a seamless tunic"
+            }
+          },
+          {
+            "gospel": "luke",
+            "range": "23:36",
+            "detail": {
+              "en": "soldiers offer sour wine"
+            }
+          },
+          {
+            "gospel": "luke",
+            "range": "23:39-43",
+            "detail": {
+              "en": "the two criminals' words and the promise of Paradise"
+            }
+          },
+          {
+            "gospel": "john",
+            "range": "19:25-27",
+            "detail": {
+              "en": "Jesus entrusts His mother to the disciple"
+            }
+          }
+        ]
+      }
+    },
+    "e166": {
+      "mergedSequence": {
+        "draft": true,
+        "segments": [
+          {
+            "gospel": "luke",
+            "range": "23:44-45"
+          },
+          {
+            "gospel": "matt",
+            "range": "27:46-47"
+          },
+          {
+            "gospel": "john",
+            "range": "19:28-29"
+          },
+          {
+            "gospel": "matt",
+            "range": "27:48-49"
+          },
+          {
+            "gospel": "luke",
+            "range": "23:46"
+          },
+          {
+            "gospel": "john",
+            "range": "19:30"
+          }
+        ]
+      },
+      "uniqueDetails": {
+        "draft": true,
+        "items": [
+          {
+            "gospel": "luke",
+            "range": "23:45",
+            "detail": {
+              "en": "notes the darkening of the sun"
+            }
+          },
+          {
+            "gospel": "luke",
+            "range": "23:46",
+            "detail": {
+              "en": "records Jesus' prayer committing His spirit"
+            }
+          },
+          {
+            "gospel": "john",
+            "range": "19:28",
+            "detail": {
+              "en": "records Jesus' statement of thirst"
+            }
+          },
+          {
+            "gospel": "john",
+            "range": "19:29",
+            "detail": {
+              "en": "sour wine lifted on a hyssop stalk"
+            }
+          },
+          {
+            "gospel": "john",
+            "range": "19:30",
+            "detail": {
+              "en": "records the words 'It is finished'"
+            }
+          }
+        ]
+      }
+    },
+    "e167": {
+      "mergedSequence": {
+        "draft": true,
+        "segments": [
+          {
+            "gospel": "matt",
+            "range": "27:51-54"
+          },
+          {
+            "gospel": "mark",
+            "range": "15:39"
+          },
+          {
+            "gospel": "luke",
+            "range": "23:47-48"
+          },
+          {
+            "gospel": "matt",
+            "range": "27:55-56"
+          },
+          {
+            "gospel": "mark",
+            "range": "15:40-41"
+          },
+          {
+            "gospel": "luke",
+            "range": "23:49"
+          }
+        ]
+      },
+      "uniqueDetails": {
+        "draft": true,
+        "items": [
+          {
+            "gospel": "matt",
+            "range": "27:51",
+            "detail": {
+              "en": "records an earthquake and split rocks"
+            }
+          },
+          {
+            "gospel": "matt",
+            "range": "27:52-53",
+            "detail": {
+              "en": "saints raised and seen in the holy city"
+            }
+          },
+          {
+            "gospel": "mark",
+            "range": "15:39",
+            "detail": {
+              "en": "centurion responds to how He died"
+            }
+          },
+          {
+            "gospel": "luke",
+            "range": "23:47",
+            "detail": {
+              "en": "centurion glorifies God and calls Him righteous"
+            }
+          },
+          {
+            "gospel": "luke",
+            "range": "23:48",
+            "detail": {
+              "en": "crowds go home striking their chests"
+            }
+          },
+          {
+            "gospel": "luke",
+            "range": "23:49",
+            "detail": {
+              "en": "acquaintances also watch from a distance"
+            }
+          },
+          {
+            "gospel": "matt",
+            "range": "27:56",
+            "detail": {
+              "en": "lists the mother of Zebedee's sons"
+            }
+          },
+          {
+            "gospel": "mark",
+            "range": "15:40",
+            "detail": {
+              "en": "names Salome among the women"
+            }
+          },
+          {
+            "gospel": "mark",
+            "range": "15:41",
+            "detail": {
+              "en": "notes many other women came along"
+            }
+          }
+        ]
+      }
+    },
+    "e168": {
+      "mergedSequence": {
+        "draft": true,
+        "segments": [
+          {
+            "gospel": "john",
+            "range": "19:31-37"
+          },
+          {
+            "gospel": "mark",
+            "range": "15:42-43"
+          },
+          {
+            "gospel": "matt",
+            "range": "27:57"
+          },
+          {
+            "gospel": "luke",
+            "range": "23:50-51"
+          },
+          {
+            "gospel": "john",
+            "range": "19:38"
+          },
+          {
+            "gospel": "mark",
+            "range": "15:44-45"
+          },
+          {
+            "gospel": "john",
+            "range": "19:39-40"
+          },
+          {
+            "gospel": "mark",
+            "range": "15:46"
+          },
+          {
+            "gospel": "matt",
+            "range": "27:59-60"
+          },
+          {
+            "gospel": "john",
+            "range": "19:41-42"
+          }
+        ]
+      },
+      "uniqueDetails": {
+        "draft": true,
+        "items": [
+          {
+            "gospel": "john",
+            "range": "19:31-34",
+            "detail": {
+              "en": "soldiers break legs; a spear pierces His side"
+            }
+          },
+          {
+            "gospel": "john",
+            "range": "19:35-37",
+            "detail": {
+              "en": "witness testimony and Scriptures cited"
+            }
+          },
+          {
+            "gospel": "matt",
+            "range": "27:57",
+            "detail": {
+              "en": "describes Joseph as rich"
+            }
+          },
+          {
+            "gospel": "luke",
+            "range": "23:50",
+            "detail": {
+              "en": "calls Joseph good and righteous"
+            }
+          },
+          {
+            "gospel": "luke",
+            "range": "23:51",
+            "detail": {
+              "en": "says Joseph had dissented from the council's action"
+            }
+          },
+          {
+            "gospel": "john",
+            "range": "19:38",
+            "detail": {
+              "en": "Joseph is a disciple secretly"
+            }
+          },
+          {
+            "gospel": "mark",
+            "range": "15:44-45",
+            "detail": {
+              "en": "Pilate checks the death with the centurion"
+            }
+          },
+          {
+            "gospel": "john",
+            "range": "19:39-40",
+            "detail": {
+              "en": "Nicodemus brings myrrh and aloes"
+            }
+          },
+          {
+            "gospel": "mark",
+            "range": "15:46",
+            "detail": {
+              "en": "Joseph buys the linen cloth"
+            }
+          },
+          {
+            "gospel": "john",
+            "range": "19:41",
+            "detail": {
+              "en": "tomb is in a garden"
+            }
+          }
+        ]
+      }
+    },
+    "e169": {
+      "mergedSequence": {
+        "draft": true,
+        "segments": [
+          {
+            "gospel": "matt",
+            "range": "27:61"
+          },
+          {
+            "gospel": "mark",
+            "range": "15:47"
+          },
+          {
+            "gospel": "luke",
+            "range": "23:55-56"
+          },
+          {
+            "gospel": "matt",
+            "range": "27:62-66"
+          }
+        ]
+      },
+      "uniqueDetails": {
+        "draft": true,
+        "items": [
+          {
+            "gospel": "mark",
+            "range": "15:47",
+            "detail": {
+              "en": "names Joseph's mother Mary"
+            }
+          },
+          {
+            "gospel": "luke",
+            "range": "23:55-56",
+            "detail": {
+              "en": "women prepare spices and rest on the Sabbath"
+            }
+          },
+          {
+            "gospel": "matt",
+            "range": "27:62-66",
+            "detail": {
+              "en": "priests ask Pilate for a guard and seal the tomb"
+            }
+          }
+        ]
+      }
+    },
+    "e170": {
+      "mergedSequence": {
+        "draft": true,
+        "segments": [
+          {
+            "gospel": "mark",
+            "range": "16:1"
+          },
+          {
+            "gospel": "matt",
+            "range": "28:1"
+          }
+        ]
+      },
+      "uniqueDetails": {
+        "draft": true,
+        "items": [
+          {
+            "gospel": "mark",
+            "range": "16:1",
+            "detail": {
+              "en": "names Salome; they bought spices to anoint Him"
+            }
+          },
+          {
+            "gospel": "matt",
+            "range": "28:1",
+            "detail": {
+              "en": "names the two Marys; the aim is viewing the grave"
+            }
+          }
+        ]
+      }
+    },
+    "e172": {
+      "mergedSequence": {
+        "draft": true,
+        "segments": [
+          {
+            "gospel": "john",
+            "range": "20:1"
+          },
+          {
+            "gospel": "luke",
+            "range": "24:1"
+          },
+          {
+            "gospel": "mark",
+            "range": "16:2-4"
+          },
+          {
+            "gospel": "luke",
+            "range": "24:2-3"
+          },
+          {
+            "gospel": "mark",
+            "range": "16:5"
+          },
+          {
+            "gospel": "luke",
+            "range": "24:4-5"
+          },
+          {
+            "gospel": "matt",
+            "range": "28:5"
+          },
+          {
+            "gospel": "mark",
+            "range": "16:6-7"
+          },
+          {
+            "gospel": "luke",
+            "range": "24:6-8"
+          },
+          {
+            "gospel": "matt",
+            "range": "28:8"
+          },
+          {
+            "gospel": "mark",
+            "range": "16:8"
+          }
+        ]
+      },
+      "uniqueDetails": {
+        "draft": true,
+        "items": [
+          {
+            "gospel": "john",
+            "range": "20:1",
+            "detail": {
+              "en": "Mary Magdalene comes while it is still dark"
+            }
+          },
+          {
+            "gospel": "mark",
+            "range": "16:3",
+            "detail": {
+              "en": "women wonder who will roll the stone"
+            }
+          },
+          {
+            "gospel": "mark",
+            "range": "16:5",
+            "detail": {
+              "en": "a young man in white sits on the right"
+            }
+          },
+          {
+            "gospel": "luke",
+            "range": "24:4-5",
+            "detail": {
+              "en": "two men in shining clothing appear"
+            }
+          },
+          {
+            "gospel": "luke",
+            "range": "24:6-8",
+            "detail": {
+              "en": "recalls Jesus' words spoken in Galilee"
+            }
+          },
+          {
+            "gospel": "mark",
+            "range": "16:7",
+            "detail": {
+              "en": "message names Peter among the disciples"
+            }
+          },
+          {
+            "gospel": "matt",
+            "range": "28:8",
+            "detail": {
+              "en": "women depart with fear and great gladness"
+            }
+          },
+          {
+            "gospel": "mark",
+            "range": "16:8",
+            "detail": {
+              "en": "women say nothing out of fear"
+            }
+          }
+        ]
+      }
+    },
+    "e173": {
+      "mergedSequence": {
+        "draft": true,
+        "segments": [
+          {
+            "gospel": "luke",
+            "range": "24:9-11"
+          },
+          {
+            "gospel": "john",
+            "range": "20:2-10"
+          },
+          {
+            "gospel": "luke",
+            "range": "24:12"
+          }
+        ]
+      },
+      "uniqueDetails": {
+        "draft": true,
+        "items": [
+          {
+            "gospel": "luke",
+            "range": "24:9-10",
+            "detail": {
+              "en": "women report to the Eleven; Joanna is named"
+            }
+          },
+          {
+            "gospel": "luke",
+            "range": "24:11",
+            "detail": {
+              "en": "apostles dismiss the report as nonsense"
+            }
+          },
+          {
+            "gospel": "john",
+            "range": "20:2",
+            "detail": {
+              "en": "Mary says the body has been taken"
+            }
+          },
+          {
+            "gospel": "john",
+            "range": "20:4-5",
+            "detail": {
+              "en": "other disciple outruns Peter and looks in"
+            }
+          },
+          {
+            "gospel": "john",
+            "range": "20:6-7",
+            "detail": {
+              "en": "Peter enters; the head cloth is rolled up"
+            }
+          },
+          {
+            "gospel": "john",
+            "range": "20:8-9",
+            "detail": {
+              "en": "other disciple believes; Scripture not yet understood"
+            }
+          },
+          {
+            "gospel": "luke",
+            "range": "24:12",
+            "detail": {
+              "en": "Peter leaves wondering what had happened"
+            }
+          }
+        ]
+      }
+    },
+    "e174": {
+      "mergedSequence": {
+        "draft": true,
+        "segments": [
+          {
+            "gospel": "mark",
+            "range": "16:9"
+          },
+          {
+            "gospel": "john",
+            "range": "20:11-18"
+          },
+          {
+            "gospel": "mark",
+            "range": "16:10-11"
+          }
+        ]
+      },
+      "uniqueDetails": {
+        "draft": true,
+        "items": [
+          {
+            "gospel": "mark",
+            "range": "16:9",
+            "detail": {
+              "en": "notes seven demons were driven from her"
+            }
+          },
+          {
+            "gospel": "mark",
+            "range": "16:10",
+            "detail": {
+              "en": "disciples are mourning and weeping"
+            }
+          },
+          {
+            "gospel": "mark",
+            "range": "16:11",
+            "detail": {
+              "en": "disciples do not believe her report"
+            }
+          },
+          {
+            "gospel": "john",
+            "range": "20:11-13",
+            "detail": {
+              "en": "Mary sees two angels in the tomb"
+            }
+          },
+          {
+            "gospel": "john",
+            "range": "20:14-16",
+            "detail": {
+              "en": "Jesus is mistaken for the gardener; names her"
+            }
+          },
+          {
+            "gospel": "john",
+            "range": "20:17",
+            "detail": {
+              "en": "Jesus says not to cling to Him"
+            }
+          },
+          {
+            "gospel": "john",
+            "range": "20:18",
+            "detail": {
+              "en": "Mary announces she has seen the Lord"
+            }
+          }
+        ]
+      }
+    },
+    "e177": {
+      "mergedSequence": {
+        "draft": true,
+        "segments": [
+          {
+            "gospel": "luke",
+            "range": "24:13-15"
+          },
+          {
+            "gospel": "mark",
+            "range": "16:12"
+          },
+          {
+            "gospel": "luke",
+            "range": "24:16-32"
+          },
+          {
+            "gospel": "mark",
+            "range": "16:13"
+          }
+        ]
+      },
+      "uniqueDetails": {
+        "draft": true,
+        "items": [
+          {
+            "gospel": "luke",
+            "range": "24:13",
+            "detail": {
+              "en": "names Emmaus and its distance from Jerusalem"
+            }
+          },
+          {
+            "gospel": "mark",
+            "range": "16:12",
+            "detail": {
+              "en": "says Jesus appeared in another form"
+            }
+          },
+          {
+            "gospel": "luke",
+            "range": "24:18",
+            "detail": {
+              "en": "names one of the two as Cleopas"
+            }
+          },
+          {
+            "gospel": "luke",
+            "range": "24:19-24",
+            "detail": {
+              "en": "they recount the crucifixion and the empty tomb report"
+            }
+          },
+          {
+            "gospel": "luke",
+            "range": "24:25-27",
+            "detail": {
+              "en": "Jesus explains the Scriptures beginning with Moses"
+            }
+          },
+          {
+            "gospel": "luke",
+            "range": "24:30-31",
+            "detail": {
+              "en": "recognition comes as He breaks the bread"
+            }
+          },
+          {
+            "gospel": "luke",
+            "range": "24:32",
+            "detail": {
+              "en": "they recall their hearts burning"
+            }
+          },
+          {
+            "gospel": "mark",
+            "range": "16:13",
+            "detail": {
+              "en": "reports that the others still disbelieved"
+            }
+          }
+        ]
+      }
+    },
+    "e179": {
+      "mergedSequence": {
+        "draft": true,
+        "segments": [
+          {
+            "gospel": "john",
+            "range": "20:19"
+          },
+          {
+            "gospel": "luke",
+            "range": "24:37-40"
+          },
+          {
+            "gospel": "john",
+            "range": "20:20"
+          },
+          {
+            "gospel": "luke",
+            "range": "24:41-43"
+          },
+          {
+            "gospel": "mark",
+            "range": "16:14"
+          },
+          {
+            "gospel": "john",
+            "range": "20:21-25"
+          }
+        ]
+      },
+      "uniqueDetails": {
+        "draft": true,
+        "items": [
+          {
+            "gospel": "john",
+            "range": "20:19",
+            "detail": {
+              "en": "evening scene behind locked doors"
+            }
+          },
+          {
+            "gospel": "luke",
+            "range": "24:37-39",
+            "detail": {
+              "en": "they think they see a spirit; Jesus invites touch"
+            }
+          },
+          {
+            "gospel": "luke",
+            "range": "24:41-43",
+            "detail": {
+              "en": "Jesus eats broiled fish before them"
+            }
+          },
+          {
+            "gospel": "mark",
+            "range": "16:14",
+            "detail": {
+              "en": "Jesus rebukes the Eleven for unbelief"
+            }
+          },
+          {
+            "gospel": "john",
+            "range": "20:20",
+            "detail": {
+              "en": "Jesus shows His hands and side"
+            }
+          },
+          {
+            "gospel": "john",
+            "range": "20:21-23",
+            "detail": {
+              "en": "commission, breathing, Holy Spirit, forgiveness of sins"
+            }
+          },
+          {
+            "gospel": "john",
+            "range": "20:24-25",
+            "detail": {
+              "en": "Thomas is absent and sets conditions for belief"
+            }
+          }
+        ]
+      }
+    },
+    "e182": {
+      "mergedSequence": {
+        "draft": true,
+        "segments": [
+          {
+            "gospel": "matt",
+            "range": "28:16-18"
+          },
+          {
+            "gospel": "mark",
+            "range": "16:15"
+          },
+          {
+            "gospel": "matt",
+            "range": "28:19"
+          },
+          {
+            "gospel": "mark",
+            "range": "16:16-18"
+          },
+          {
+            "gospel": "matt",
+            "range": "28:20"
+          }
+        ]
+      },
+      "uniqueDetails": {
+        "draft": true,
+        "items": [
+          {
+            "gospel": "matt",
+            "range": "28:16",
+            "detail": {
+              "en": "mountain in Galilee that Jesus designated"
+            }
+          },
+          {
+            "gospel": "matt",
+            "range": "28:17",
+            "detail": {
+              "en": "they worship; some doubted"
+            }
+          },
+          {
+            "gospel": "matt",
+            "range": "28:18",
+            "detail": {
+              "en": "claims universal authority, conferred on Him"
+            }
+          },
+          {
+            "gospel": "matt",
+            "range": "28:19",
+            "detail": {
+              "en": "command to baptize naming Father, Son and Spirit"
+            }
+          },
+          {
+            "gospel": "matt",
+            "range": "28:20",
+            "detail": {
+              "en": "promises His presence continually"
+            }
+          },
+          {
+            "gospel": "mark",
+            "range": "16:16",
+            "detail": {
+              "en": "links belief and baptism with salvation"
+            }
+          },
+          {
+            "gospel": "mark",
+            "range": "16:17-18",
+            "detail": {
+              "en": "lists signs accompanying those who believe"
+            }
+          }
+        ]
+      }
+    },
+    "e185": {
+      "mergedSequence": {
+        "draft": true,
+        "segments": [
+          {
+            "gospel": "luke",
+            "range": "24:50-51"
+          },
+          {
+            "gospel": "mark",
+            "range": "16:19"
+          },
+          {
+            "gospel": "luke",
+            "range": "24:52-53"
+          },
+          {
+            "gospel": "mark",
+            "range": "16:20"
+          }
+        ]
+      },
+      "uniqueDetails": {
+        "draft": true,
+        "items": [
+          {
+            "gospel": "luke",
+            "range": "24:50",
+            "detail": {
+              "en": "places the event at Bethany with a blessing"
+            }
+          },
+          {
+            "gospel": "luke",
+            "range": "24:52-53",
+            "detail": {
+              "en": "disciples worship, return to Jerusalem, praise in the temple"
+            }
+          },
+          {
+            "gospel": "mark",
+            "range": "16:19",
+            "detail": {
+              "en": "says He sat at God's right hand"
+            }
+          },
+          {
+            "gospel": "mark",
+            "range": "16:20",
+            "detail": {
+              "en": "disciples preach everywhere with confirming signs"
+            }
+          }
+        ]
+      }
+    }
+  },
+  "notes": [
+    {
+      "id": "note:e147",
+      "eventId": "e147",
+      "draft": true,
+      "status": "needs-review",
+      "differenceTypes": [
+        "order",
+        "detail"
+      ],
+      "summary": {
+        "en": "Calvin says Luke's placing of the saying about the betrayer's hand after the supper gives no certain order of time, since the Evangelists often disregarded it. Augustine places Luke's saying after the cup and sets John's account of the morsel after it."
+      },
+      "quotes": [
+        {
+          "source": "calvin",
+          "text": "And though Luke adds this saying of Christ after the supper was finished, we cannot obtain from it any certainty as to the order of time, which, we know, was often disregarded by the Evangelists.",
+          "locator": "on Matthew 26:21 (heading: MATTHEW 26:21-25; MARK 14:18-21; LUKE 22:15-16, 21-23), volume 3",
+          "edition": "Calvin Translation Society, Edinburgh; CCEL plain-text edition",
+          "url": "https://ccel.org/ccel/calvin/calcom33/cache/calcom33.txt",
+          "file": "data/sources/calvin/calcom33.txt"
+        },
+        {
+          "source": "augustine",
+          "text": "But after He had handed the cup to them, [we find that] He spoke again concerning His betrayer, in terms which Luke recounts, when he says, \"But, behold, the hand of him that betrayeth me is with me on the table. And truly the Son of man goeth as it was determined: but woe unto that man by whom He shall be betrayed.\"",
+          "locator": "Book III, Chapter I, §3",
+          "edition": "Nicene and Post-Nicene Fathers, First Series, vol. 6 (St. Augustin: Sermon on the Mount; Harmony of the Gospels; Homilies on the Gospels), CCEL plain-text edition",
+          "url": "https://ccel.org/ccel/schaff/npnf106/cache/npnf106.txt",
+          "file": "data/sources/augustine/harmony_of_the_gospels.txt"
+        }
+      ],
+      "links": []
+    },
+    {
+      "id": "note:e148",
+      "eventId": "e148",
+      "draft": true,
+      "status": "needs-review",
+      "differenceTypes": [
+        "detail",
+        "emphasis",
+        "wording"
+      ],
+      "summary": {
+        "en": "Calvin says Matthew and Mark extend the warning to all the disciples while Luke has it spoken to Peter alone, and suggests Christ spoke to all through one man. Augustine says only Mark gives the cock crowing twice, with no real conflict among the accounts."
+      },
+      "quotes": [
+        {
+          "source": "calvin",
+          "text": "What Matthew and Mark extend to all the disciples alike is related by Luke as having been spoken to Peter only. But though the statement was equally addressed to all, yet it is probable that Christ spoke to them in the person of one man, who was to be admonished more than all the rest, and who needed extraordinary consolation, that, after having denied Christ, he might not be altogether overwhelmed with despair.",
+          "locator": "on Matthew 26:31 (heading: MATTHEW 26:31-35; MARK 14:27-31; LUKE 22:31-34), volume 3",
+          "edition": "Calvin Translation Society, Edinburgh; CCEL plain-text edition",
+          "url": "https://ccel.org/ccel/calvin/calcom33/cache/calcom33.txt",
+          "file": "data/sources/calvin/calcom33.txt"
+        },
+        {
+          "source": "augustine",
+          "text": "Thus it appears that all of them tell us how the Lord foretold that Peter would deny Him before the cock crew, but that they do not all mention how often the cock was to crow, and that Mark is the only one who has presented a more explicit notice of this incident in the narrative.",
+          "locator": "Book III, Chapter II, §7",
+          "edition": "Nicene and Post-Nicene Fathers, First Series, vol. 6 (St. Augustin: Sermon on the Mount; Harmony of the Gospels; Homilies on the Gospels), CCEL plain-text edition",
+          "url": "https://ccel.org/ccel/schaff/npnf106/cache/npnf106.txt",
+          "file": "data/sources/augustine/harmony_of_the_gospels.txt"
+        }
+      ],
+      "links": []
+    },
+    {
+      "id": "note:e149",
+      "eventId": "e149",
+      "draft": true,
+      "status": "needs-review",
+      "differenceTypes": [
+        "order",
+        "detail",
+        "wording"
+      ],
+      "summary": {
+        "en": "Augustine says Luke mentions the cup twice, the earlier mention coming by anticipation, so the passages together match the other accounts. Calvin asks whether Luke repeats the cup or Christ tasted it first, and finds the second probable."
+      },
+      "quotes": [
+        {
+          "source": "calvin",
+          "text": "As Luke mentions that the cup was twice presented by Christ, we must inquire, in the first place, if it be a repetition, (as the Evangelists are wont frequently to say the same thing twice,) or if Christ, after having tasted the cup, repeated the same thing a second time.",
+          "locator": "on Luke 22:17 (heading: MATTHEW 26:26-30; MARK 14:22-26; LUKE 22:17-20), volume 3",
+          "edition": "Calvin Translation Society, Edinburgh; CCEL plain-text edition",
+          "url": "https://ccel.org/ccel/calvin/calcom33/cache/calcom33.txt",
+          "file": "data/sources/calvin/calcom33.txt"
+        },
+        {
+          "source": "augustine",
+          "text": "It is true that Luke has made mention of the cup twice over: first before He gave the bread; and, secondly, after the bread has been given. But the fact is, that what is stated in that earlier connection has been introduced, according to this writer's habit, by anticipation",
+          "locator": "Book III, Chapter I, §2",
+          "edition": "Nicene and Post-Nicene Fathers, First Series, vol. 6 (St. Augustin: Sermon on the Mount; Harmony of the Gospels; Homilies on the Gospels), CCEL plain-text edition",
+          "url": "https://ccel.org/ccel/schaff/npnf106/cache/npnf106.txt",
+          "file": "data/sources/augustine/harmony_of_the_gospels.txt"
+        }
+      ],
+      "links": []
+    },
+    {
+      "id": "note:e153",
+      "eventId": "e153",
+      "draft": true,
+      "status": "needs-review",
+      "differenceTypes": [
+        "detail",
+        "order"
+      ],
+      "summary": {
+        "en": "Augustine says Luke omits how many times Jesus prayed but alone records the angel and the bloody sweat, without opposing the others. Calvin says Luke does not state three prayers, since the Evangelists sometimes leave out circumstances and give only the substance."
+      },
+      "quotes": [
+        {
+          "source": "augustine",
+          "text": "Luke, on the other hand, has omitted to mention the number of times that He prayed. He has told us, however, a fact which is not recorded by the others--namely, that when He prayed He was strengthened by an angel, and that, as He prayed more earnestly, He had a bloody sweat, with drops falling down to the ground.",
+          "locator": "Book III, Chapter IV, §12",
+          "edition": "Nicene and Post-Nicene Fathers, First Series, vol. 6 (St. Augustin: Sermon on the Mount; Harmony of the Gospels; Homilies on the Gospels), CCEL plain-text edition",
+          "url": "https://ccel.org/ccel/schaff/npnf106/cache/npnf106.txt",
+          "file": "data/sources/augustine/harmony_of_the_gospels.txt"
+        },
+        {
+          "source": "calvin",
+          "text": "Luke does not expressly relate that he prayed three several times, but only says that, when he was pressed with anguish, he prayed with greater copiousness and earnestness, as if he had continued to pray without any intermission. But we know that the Evangelists sometimes leave out circumstances, and only glance rapidly at the substance of what took place.",
+          "locator": "on Matthew 26:42 (heading: MATTHEW 26:36-44; MARK 14:32-40; LUKE 22:39-46), volume 3",
+          "edition": "Calvin Translation Society, Edinburgh; CCEL plain-text edition",
+          "url": "https://ccel.org/ccel/calvin/calcom33/cache/calcom33.txt",
+          "file": "data/sources/calvin/calcom33.txt"
+        }
+      ],
+      "links": []
+    },
+    {
+      "id": "note:e154",
+      "eventId": "e154",
+      "draft": true,
+      "status": "needs-review",
+      "differenceTypes": [
+        "detail",
+        "wording",
+        "order"
+      ],
+      "summary": {
+        "en": "Augustine says Luke and John give the right ear, and John names Peter as the striker and Malchus as the servant. Calvin says the Evangelists do not name Peter but John does, and that Luke implies others joined in, since Christ speaks to all."
+      },
+      "quotes": [
+        {
+          "source": "augustine",
+          "text": "which, as we are informed by Luke and John, was his \"right ear.\" Moreover, we gather also from John that the person who smote the servant was Peter, and that the name of the man whom he thus struck was Malchus.",
+          "locator": "Book III, Chapter V, §16",
+          "edition": "Nicene and Post-Nicene Fathers, First Series, vol. 6 (St. Augustin: Sermon on the Mount; Harmony of the Gospels; Homilies on the Gospels), CCEL plain-text edition",
+          "url": "https://ccel.org/ccel/schaff/npnf106/cache/npnf106.txt",
+          "file": "data/sources/augustine/harmony_of_the_gospels.txt"
+        },
+        {
+          "source": "calvin",
+          "text": "Peter's name is not mentioned here by the Evangelists; but John (18:10) assures us--and from what occurs shortly afterwards in the narrative it is evident -- that it was Peter who is here described, though the name is suppressed. Yet Luke enables us easily to infer that there were others also who took part in the same outrage; for Christ does not speak to one person only, but says to all alike, Permit [217] it to be thus far.",
+          "locator": "on Matthew 26:51 (heading: MATTHEW 26:51-56; MARK 14:47-52; LUKE 22:49-53), volume 3",
+          "edition": "Calvin Translation Society, Edinburgh; CCEL plain-text edition",
+          "url": "https://ccel.org/ccel/calvin/calcom33/cache/calcom33.txt",
+          "file": "data/sources/calvin/calcom33.txt"
+        }
+      ],
+      "links": []
+    },
+    {
+      "id": "note:e156",
+      "eventId": "e156",
+      "draft": true,
+      "status": "needs-review",
+      "differenceTypes": [
+        "order",
+        "detail",
+        "wording"
+      ],
+      "summary": {
+        "en": "Augustine says the Evangelists do not give the same order: Matthew and Mark relate the insults then Peter's temptation, Luke the reverse, and John interleaves them. Calvin says Luke follows a different order and promises to reconcile the differences."
+      },
+      "quotes": [
+        {
+          "source": "augustine",
+          "text": "the several evangelists do not present the same order in the recital of the circumstances. For Matthew and Mark first narrate the injuries offered to the Lord, and then this temptation of Peter. Luke, again, first describes Peter's temptation, and only after that the reproaches borne by the Lord;",
+          "locator": "Book III, Chapter VI, §21",
+          "edition": "Nicene and Post-Nicene Fathers, First Series, vol. 6 (St. Augustin: Sermon on the Mount; Harmony of the Gospels; Homilies on the Gospels), CCEL plain-text edition",
+          "url": "https://ccel.org/ccel/schaff/npnf106/cache/npnf106.txt",
+          "file": "data/sources/augustine/harmony_of_the_gospels.txt"
+        },
+        {
+          "source": "calvin",
+          "text": "Luke follows a different order from Matthew and Mark in the narrative; but when we come to the proper place, we will endeavor to reconcile the points in which they differ.",
+          "locator": "on Luke 22:54 (heading: MATTHEW 26:57-61; MARK 14:53-59; LUKE 22:54), volume 3",
+          "edition": "Calvin Translation Society, Edinburgh; CCEL plain-text edition",
+          "url": "https://ccel.org/ccel/calvin/calcom33/cache/calcom33.txt",
+          "file": "data/sources/calvin/calcom33.txt"
+        }
+      ],
+      "links": []
+    },
+    {
+      "id": "note:e157",
+      "eventId": "e157",
+      "draft": true,
+      "status": "needs-review",
+      "differenceTypes": [
+        "detail",
+        "order",
+        "wording"
+      ],
+      "summary": {
+        "en": "Calvin says Mark alone has the cock crowing twice, which does not conflict with the others, since the cock-crowing includes many crowings. Augustine says Mark intimates that the first cock crew after the first denial, a fact Matthew does not specify."
+      },
+      "quotes": [
+        {
+          "source": "calvin",
+          "text": "But this difficulty is easily obviated; for Mark says nothing that is inconsistent with the narrative of the other Evangelists, but explains more fully what they pass by in silence. Indeed, I have no doubt that, when Christ said to Peter, before the cock crow, he meant the cock-crowing, [238] which includes many crowings;",
+          "locator": "on Mark 14:72 (heading: MATTHEW 26:69-75; MARK 14:66-72; LUKE 22:55-62), volume 3",
+          "edition": "Calvin Translation Society, Edinburgh; CCEL plain-text edition",
+          "url": "https://ccel.org/ccel/calvin/calcom33/cache/calcom33.txt",
+          "file": "data/sources/calvin/calcom33.txt"
+        },
+        {
+          "source": "augustine",
+          "text": "But we are also given to understand that after he had gone outside, and when he had now denied the Lord once, the first cock crew,--a fact which Matthew does not specify, but which is intimated by Mark.",
+          "locator": "Book III, Chapter VI, §22",
+          "edition": "Nicene and Post-Nicene Fathers, First Series, vol. 6 (St. Augustin: Sermon on the Mount; Harmony of the Gospels; Homilies on the Gospels), CCEL plain-text edition",
+          "url": "https://ccel.org/ccel/schaff/npnf106/cache/npnf106.txt",
+          "file": "data/sources/augustine/harmony_of_the_gospels.txt"
+        }
+      ],
+      "links": []
+    },
+    {
+      "id": "note:e158",
+      "eventId": "e158",
+      "draft": true,
+      "status": "needs-review",
+      "differenceTypes": [
+        "order",
+        "detail"
+      ],
+      "summary": {
+        "en": "Augustine says Luke, after Peter's denial, recapitulates what Jesus endured and places the council at daybreak, similar to Matthew and Mark with added material. Calvin says Luke's morning assembly refers to the last act, when they pronounced sentence at daylight."
+      },
+      "quotes": [
+        {
+          "source": "augustine",
+          "text": "And we gather that these things took place when the day was now breaking, because Luke's expression is, \"And as soon as it was day.\" Thus Luke's narrative is similar to those of the others, although he also introduces something which these others have left unnoticed.",
+          "locator": "Book III, Chapter VII, §27",
+          "edition": "Nicene and Post-Nicene Fathers, First Series, vol. 6 (St. Augustin: Sermon on the Mount; Harmony of the Gospels; Homilies on the Gospels), CCEL plain-text edition",
+          "url": "https://ccel.org/ccel/schaff/npnf106/cache/npnf106.txt",
+          "file": "data/sources/augustine/harmony_of_the_gospels.txt"
+        },
+        {
+          "source": "calvin",
+          "text": "What Luke formerly stated, (22:66,) that they assembled in the morning, ought not to be explained as referring to the very beginning, but to the last act, which is immediately added: as if he had said, that as soon as it was day, our Lord having acknowledged that he was the Son of God, they pronounced their sentence of his death.",
+          "locator": "on Matthew 27:1 (heading: MATTHEW 27:1-10; MARK 15:1; LUKE 23:1), volume 3",
+          "edition": "Calvin Translation Society, Edinburgh; CCEL plain-text edition",
+          "url": "https://ccel.org/ccel/calvin/calcom33/cache/calcom33.txt",
+          "file": "data/sources/calvin/calcom33.txt"
+        }
+      ],
+      "links": []
+    },
+    {
+      "id": "note:e160",
+      "eventId": "e160",
+      "draft": true,
+      "status": "needs-review",
+      "differenceTypes": [
+        "detail",
+        "order",
+        "emphasis"
+      ],
+      "summary": {
+        "en": "Augustine says Luke alone gives the terms of the accusation, which Matthew and Mark mention only as a fact, and that Luke's different order leaves the truth unaffected. Calvin says the three Evangelists record Christ's answer about His kingdom ambiguously, while John shows an open acknowledgment."
+      },
+      "quotes": [
+        {
+          "source": "augustine",
+          "text": "The previous two evangelists have not recorded these words, although they do mention the fact that these parties accused Him. Luke is thus the one who has specified the terms of the false accusations which were brought against Him.",
+          "locator": "Book III, Chapter VIII, §34",
+          "edition": "Nicene and Post-Nicene Fathers, First Series, vol. 6 (St. Augustin: Sermon on the Mount; Harmony of the Gospels; Homilies on the Gospels), CCEL plain-text edition",
+          "url": "https://ccel.org/ccel/schaff/npnf106/cache/npnf106.txt",
+          "file": "data/sources/augustine/harmony_of_the_gospels.txt"
+        },
+        {
+          "source": "calvin",
+          "text": "According to the three Evangelists, the answer of Christ is ambiguous; but we learn from John (18:36) that Christ made an open acknowledgment of the fact which was alleged against him; but, at the same time, that he vindicated himself from all criminality by denying that he was an earthly king.",
+          "locator": "on Matthew 27:11 (heading: MATTHEW 27:11-14; MARK 15:2-5; LUKE 23:2-12), volume 3",
+          "edition": "Calvin Translation Society, Edinburgh; CCEL plain-text edition",
+          "url": "https://ccel.org/ccel/calvin/calcom33/cache/calcom33.txt",
+          "file": "data/sources/calvin/calcom33.txt"
+        }
+      ],
+      "links": []
+    },
+    {
+      "id": "note:e162",
+      "eventId": "e162",
+      "draft": true,
+      "status": "needs-review",
+      "differenceTypes": [
+        "detail",
+        "order"
+      ],
+      "summary": {
+        "en": "Calvin says the three Evangelists do not mention what John relates, that Pilate ascended the judgment-seat, and that, as John shows, Christ was beaten with rods while Pilate was trying to save his life."
+      },
+      "quotes": [
+        {
+          "source": "calvin",
+          "text": "Our three Evangelists do not mention what is related by John, (15:13,) that Pilate ascended the judgment-seat to pronounce sentence from it; for they only state that the clamor of the people and the confused tumult prevailed on him basely to deliver up Christ to death.",
+          "locator": "on Matthew 27:26 (heading: MATTHEW 27:24-32; MARK 15:15-21; LUKE 23:24-32), volume 3",
+          "edition": "Calvin Translation Society, Edinburgh; CCEL plain-text edition",
+          "url": "https://ccel.org/ccel/calvin/calcom33/cache/calcom33.txt",
+          "file": "data/sources/calvin/calcom33.txt"
+        },
+        {
+          "source": "calvin",
+          "text": "But though our three Evangelists pass by this circumstance, yet it is evident from the Evangelist John, (14:1,) that Christ was beaten with rods, while Pilate was still laboring to save his life, in order that so appalling a spectacle might appease the rage of the people.",
+          "locator": "on Luke 23:16 (heading: MATTHEW 27:15-23; MARK 15:6-14; LUKE 23:13-23), volume 3",
+          "edition": "Calvin Translation Society, Edinburgh; CCEL plain-text edition",
+          "url": "https://ccel.org/ccel/calvin/calcom33/cache/calcom33.txt",
+          "file": "data/sources/calvin/calcom33.txt"
+        }
+      ],
+      "links": []
+    },
+    {
+      "id": "note:e163",
+      "eventId": "e163",
+      "draft": true,
+      "status": "needs-review",
+      "differenceTypes": [
+        "wording",
+        "order"
+      ],
+      "summary": {
+        "en": "Augustine says Matthew's scarlet robe and Mark's purple can be reconciled, and that Matthew and Mark relate the mockery by recapitulation, since John shows it took place while Jesus was still with Pilate. Calvin says the colours differ but need not trouble the reader."
+      },
+      "quotes": [
+        {
+          "source": "augustine",
+          "text": "The explanation may be that the said scarlet robe was employed instead of the royal purple by these scoffers. There is also a certain red-coloured purple which resembles scarlet very closely.",
+          "locator": "Book III, Chapter IX, §36",
+          "edition": "Nicene and Post-Nicene Fathers, First Series, vol. 6 (St. Augustin: Sermon on the Mount; Harmony of the Gospels; Homilies on the Gospels), CCEL plain-text edition",
+          "url": "https://ccel.org/ccel/schaff/npnf106/cache/npnf106.txt",
+          "file": "data/sources/augustine/harmony_of_the_gospels.txt"
+        },
+        {
+          "source": "calvin",
+          "text": "Mark uses the word purple instead of scarlet; but though these are different colors, we need not trouble ourselves much about that matter. That Christ was clothed with a costly garment is not probable; and hence we infer that it was not purple, but something that bore a resemblance to it, as a painter counterfeits truth by his likenesses.",
+          "locator": "on Matthew 27:28 (heading: MATTHEW 27:24-32; MARK 15:15-21; LUKE 23:24-32), volume 3",
+          "edition": "Calvin Translation Society, Edinburgh; CCEL plain-text edition",
+          "url": "https://ccel.org/ccel/calvin/calcom33/cache/calcom33.txt",
+          "file": "data/sources/calvin/calcom33.txt"
+        }
+      ],
+      "links": []
+    },
+    {
+      "id": "note:e164",
+      "eventId": "e164",
+      "draft": true,
+      "status": "needs-review",
+      "differenceTypes": [
+        "detail",
+        "wording"
+      ],
+      "summary": {
+        "en": "Augustine reconciles John's statement that Jesus bore His own cross with the others' mention of Simon: Jesus carried it first, and Simon was pressed into service on the way. He takes Matthew's gall and Mark's myrrh as the same bitterness in the wine."
+      },
+      "quotes": [
+        {
+          "source": "augustine",
+          "text": "From all this we understand that Jesus was carrying the cross Himself as He went forth into the place mentioned. But on the way the said Simon, who is named by the other three evangelists, was pressed into the service, and got the cross to carry for the rest of the course until the spot was reached.",
+          "locator": "Book III, Chapter X, §37",
+          "edition": "Nicene and Post-Nicene Fathers, First Series, vol. 6 (St. Augustin: Sermon on the Mount; Harmony of the Gospels; Homilies on the Gospels), CCEL plain-text edition",
+          "url": "https://ccel.org/ccel/schaff/npnf106/cache/npnf106.txt",
+          "file": "data/sources/augustine/harmony_of_the_gospels.txt"
+        },
+        {
+          "source": "augustine",
+          "text": "Here we may understand Matthew to have conveyed the same sense as Mark, when he speaks of the wine being \"mingled with gall.\" For the gall is mentioned with a view to express the bitterness of the potion.",
+          "locator": "Book III, Chapter XI, §38",
+          "edition": "Nicene and Post-Nicene Fathers, First Series, vol. 6 (St. Augustin: Sermon on the Mount; Harmony of the Gospels; Homilies on the Gospels), CCEL plain-text edition",
+          "url": "https://ccel.org/ccel/schaff/npnf106/cache/npnf106.txt",
+          "file": "data/sources/augustine/harmony_of_the_gospels.txt"
+        }
+      ],
+      "links": []
+    },
+    {
+      "id": "note:e165",
+      "eventId": "e165",
+      "draft": true,
+      "status": "needs-review",
+      "differenceTypes": [
+        "detail",
+        "order",
+        "wording"
+      ],
+      "summary": {
+        "en": "Calvin says Mark's third hour appears at odds with John's sixth hour, and resolves it by the ancient division of the day into four parts. He adds that Matthew and Mark, by synecdoche, ascribe to both robbers what only one did, as Luke shows."
+      },
+      "quotes": [
+        {
+          "source": "calvin",
+          "text": "Mark 15:25 And it was the third hour. This appears not to agree well with the testimony of the Evangelist John; for he relates that Christ was condemned about the sixth hour, (14:14.) But if we consider--what is evident from other passages--that the day was divided into four parts, and that each of the parts took its name from the first hour of its commencement, the solution will not be difficult.",
+          "locator": "on Mark 15:25 (heading: MATTHEW 27:33-38; MARK 15:22-28; LUKE 23:33-34, 38), volume 3",
+          "edition": "Calvin Translation Society, Edinburgh; CCEL plain-text edition",
+          "url": "https://ccel.org/ccel/calvin/calcom33/cache/calcom33.txt",
+          "file": "data/sources/calvin/calcom33.txt"
+        },
+        {
+          "source": "calvin",
+          "text": "Matthew and Mark, by synecdoche, attribute to the robbers what was done only by one of them, as is evident from Luke",
+          "locator": "on Matthew 27:44 (heading: MATTHEW 27:39-44; MARK 15:29-32; LUKE 23:35-37, 39-42), volume 3",
+          "edition": "Calvin Translation Society, Edinburgh; CCEL plain-text edition",
+          "url": "https://ccel.org/ccel/calvin/calcom33/cache/calcom33.txt",
+          "file": "data/sources/calvin/calcom33.txt"
+        }
+      ],
+      "links": []
+    },
+    {
+      "id": "note:e166",
+      "eventId": "e166",
+      "draft": true,
+      "status": "needs-review",
+      "differenceTypes": [
+        "order",
+        "detail",
+        "wording"
+      ],
+      "summary": {
+        "en": "Augustine says Luke adds that the sun was darkened and gives the veil's tearing earlier, joining miracle to miracle. Calvin says Luke inverts the order of the veil and the eclipse, and records the second cry, which Matthew and Mark leave out."
+      },
+      "quotes": [
+        {
+          "source": "augustine",
+          "text": "He does not introduce it, however, in the same order. For, with the intention of attaching miracle to miracle, he has told us first how \"the sun was darkened,\" and then has deemed it right to subjoin the said sentence in immediate succession, namely, \"And the veil of the temple was rent in the midst.\"",
+          "locator": "Book III, Chapter XIX, §56",
+          "edition": "Nicene and Post-Nicene Fathers, First Series, vol. 6 (St. Augustin: Sermon on the Mount; Harmony of the Gospels; Homilies on the Gospels), CCEL plain-text edition",
+          "url": "https://ccel.org/ccel/schaff/npnf106/cache/npnf106.txt",
+          "file": "data/sources/augustine/harmony_of_the_gospels.txt"
+        },
+        {
+          "source": "calvin",
+          "text": "When Luke blends the rending of the veil with the eclipse of the sun, he inverts the order; for the Evangelists, as we have frequently seen, are not careful to mark every hour with exactness.",
+          "locator": "on Matthew 27:51 (heading: MATTHEW 27:45-56; MARK 15:33-41; LUKE 23:44-49), volume 3",
+          "edition": "Calvin Translation Society, Edinburgh; CCEL plain-text edition",
+          "url": "https://ccel.org/ccel/calvin/calcom33/cache/calcom33.txt",
+          "file": "data/sources/calvin/calcom33.txt"
+        }
+      ],
+      "links": []
+    },
+    {
+      "id": "note:e167",
+      "eventId": "e167",
+      "draft": true,
+      "status": "needs-review",
+      "differenceTypes": [
+        "wording",
+        "detail",
+        "emphasis"
+      ],
+      "summary": {
+        "en": "Calvin says Luke's \"righteous man\" from the centurion carries the same meaning as \"Son of God\" in the other two Evangelists. Augustine finds no discrepancy in the lists of women, noting some are named in both lists and others in only one."
+      },
+      "quotes": [
+        {
+          "source": "calvin",
+          "text": "When Luke represents him as saying no more than certainly this was a righteous man, the meaning is the same as if he had plainly said that he was the Son of God, as it is expressed by the other two Evangelists.",
+          "locator": "on Matthew 27:54 (heading: MATTHEW 27:45-56; MARK 15:33-41; LUKE 23:44-49), volume 3",
+          "edition": "Calvin Translation Society, Edinburgh; CCEL plain-text edition",
+          "url": "https://ccel.org/ccel/calvin/calcom33/cache/calcom33.txt",
+          "file": "data/sources/calvin/calcom33.txt"
+        },
+        {
+          "source": "augustine",
+          "text": "I see nothing which can be supposed to constitute a discrepancy between these writers here. For in what way can the truth be affected by the fact that some of these women are named in both lists, while others are referred to only in the one?",
+          "locator": "Book III, Chapter XXI, §58",
+          "edition": "Nicene and Post-Nicene Fathers, First Series, vol. 6 (St. Augustin: Sermon on the Mount; Harmony of the Gospels; Homilies on the Gospels), CCEL plain-text edition",
+          "url": "https://ccel.org/ccel/schaff/npnf106/cache/npnf106.txt",
+          "file": "data/sources/augustine/harmony_of_the_gospels.txt"
+        }
+      ],
+      "links": []
+    },
+    {
+      "id": "note:e168",
+      "eventId": "e168",
+      "draft": true,
+      "status": "needs-review",
+      "differenceTypes": [
+        "detail",
+        "order"
+      ],
+      "summary": {
+        "en": "Calvin says the three Evangelists name Joseph alone while John adds Nicodemus, and that they pass over the spices John mentions. Augustine finds no lack of harmony among the three, and adds that John tells of Nicodemus attending the burial as well."
+      },
+      "quotes": [
+        {
+          "source": "calvin",
+          "text": "And though John does not mention Joseph only, but joins Nicodemus as his companion, (19:39;) yet as he alone undertook the business at first, and as Nicodemus did no more than follow and join him, the three: Evangelists satisfied themselves with relating in a brief narrative what was done by Joseph alone.",
+          "locator": "on Matthew 27:57 (heading: MATTHEW 27:57-61; MARK 15:42-47; LUKE 23:50-56), volume 3",
+          "edition": "Calvin Translation Society, Edinburgh; CCEL plain-text edition",
+          "url": "https://ccel.org/ccel/calvin/calcom33/cache/calcom33.txt",
+          "file": "data/sources/calvin/calcom33.txt"
+        },
+        {
+          "source": "augustine",
+          "text": "So far as these three narratives are concerned, no allegation of a want of harmony can possibly be raised. John, however, tells us that the burial of the Lord was attended to not only by Joseph, but also by Nicodemus.",
+          "locator": "Book III, Chapter XXIII, §60",
+          "edition": "Nicene and Post-Nicene Fathers, First Series, vol. 6 (St. Augustin: Sermon on the Mount; Harmony of the Gospels; Homilies on the Gospels), CCEL plain-text edition",
+          "url": "https://ccel.org/ccel/schaff/npnf106/cache/npnf106.txt",
+          "file": "data/sources/augustine/harmony_of_the_gospels.txt"
+        }
+      ],
+      "links": []
+    },
+    {
+      "id": "note:e169",
+      "eventId": "e169",
+      "draft": true,
+      "status": "needs-review",
+      "differenceTypes": [
+        "detail"
+      ],
+      "summary": {
+        "en": "Augustine says the account of the chief priests and the guard is given only by Matthew, and nothing in the others appears contrary. Calvin says Matthew and Mark relate only that the women saw where the body was laid, while Luke states their return to prepare spices."
+      },
+      "quotes": [
+        {
+          "source": "augustine",
+          "text": "This narrative is given only by Matthew. Nothing, however, is stated by any of the others which can have the appearance of contrariety.",
+          "locator": "Book III, Chapter XXIV, §62",
+          "edition": "Nicene and Post-Nicene Fathers, First Series, vol. 6 (St. Augustin: Sermon on the Mount; Harmony of the Gospels; Homilies on the Gospels), CCEL plain-text edition",
+          "url": "https://ccel.org/ccel/schaff/npnf106/cache/npnf106.txt",
+          "file": "data/sources/augustine/harmony_of_the_gospels.txt"
+        },
+        {
+          "source": "calvin",
+          "text": "Matthew and Mark relate only that the women looked at what was done, and marked the place where the body was laid. But Luke states, at the same time, their resolution, which was, that they returned to the city, and prepared spices and ointments, that two days afterwards they might render due honor to the burial.",
+          "locator": "on Matthew 27:61 (heading: MATTHEW 27:57-61; MARK 15:42-47; LUKE 23:50-56), volume 3",
+          "edition": "Calvin Translation Society, Edinburgh; CCEL plain-text edition",
+          "url": "https://ccel.org/ccel/calvin/calcom33/cache/calcom33.txt",
+          "file": "data/sources/calvin/calcom33.txt"
+        }
+      ],
+      "links": []
+    },
+    {
+      "id": "note:e170",
+      "eventId": "e170",
+      "draft": true,
+      "status": "needs-review",
+      "differenceTypes": [
+        "detail",
+        "wording"
+      ],
+      "summary": {
+        "en": "Calvin says Matthew mentions only the two Marys coming to see the tomb, Mark adds Salome and the spices, and Luke implies many women, since the sacred writers, speaking of a great number, name only a few."
+      },
+      "quotes": [
+        {
+          "source": "calvin",
+          "text": "So far as regards the narrative, Matthew says only that the two Marys came to see the sepulcher; Mark adds a third, Salome, and says that they bought spices to anoint the body; and from Luke we infer, that not two or three only, but many women came. But we know that it is customary with the sacred writers, when speaking of a great number, to name but a few of them.",
+          "locator": "on Matthew 28:1 (heading: MATTHEW 28:1-7; MARK 16:1-7; LUKE 24:1-8), volume 3",
+          "edition": "Calvin Translation Society, Edinburgh; CCEL plain-text edition",
+          "url": "https://ccel.org/ccel/calvin/calcom33/cache/calcom33.txt",
+          "file": "data/sources/calvin/calcom33.txt"
+        }
+      ],
+      "links": []
+    },
+    {
+      "id": "note:e172",
+      "eventId": "e172",
+      "draft": true,
+      "status": "needs-review",
+      "differenceTypes": [
+        "detail",
+        "order",
+        "wording"
+      ],
+      "summary": {
+        "en": "Calvin says Matthew and Mark mention one angel while John and Luke speak of two, a part being taken for the whole. Augustine proposes that Matthew speaks of the angel outside upon the stone and Mark of the one the women saw inside."
+      },
+      "quotes": [
+        {
+          "source": "calvin",
+          "text": "There is also this difference, that Matthew and Mark mention but one angel, while John and Luke speak of two. But this apparent contradiction also is easily removed; for we know how frequently in Scripture instances occur of that figure of speech by which a part is taken for the whole.",
+          "locator": "on Matthew 28:2 (heading: MATTHEW 28:1-7; MARK 16:1-7; LUKE 24:1-8), volume 3",
+          "edition": "Calvin Translation Society, Edinburgh; CCEL plain-text edition",
+          "url": "https://ccel.org/ccel/calvin/calcom33/cache/calcom33.txt",
+          "file": "data/sources/calvin/calcom33.txt"
+        },
+        {
+          "source": "augustine",
+          "text": "But the explanation may be, that Matthew has simply said nothing about the angel whom they saw when they entered into the sepulchre, and that Mark has said nothing about the one whom they saw sitting outside upon the stone.",
+          "locator": "Book III, Chapter XXIV, §63",
+          "edition": "Nicene and Post-Nicene Fathers, First Series, vol. 6 (St. Augustin: Sermon on the Mount; Harmony of the Gospels; Homilies on the Gospels), CCEL plain-text edition",
+          "url": "https://ccel.org/ccel/schaff/npnf106/cache/npnf106.txt",
+          "file": "data/sources/augustine/harmony_of_the_gospels.txt"
+        }
+      ],
+      "links": []
+    },
+    {
+      "id": "note:e173",
+      "eventId": "e173",
+      "draft": true,
+      "status": "needs-review",
+      "differenceTypes": [
+        "detail",
+        "order"
+      ],
+      "summary": {
+        "en": "Calvin says the three Evangelists pass by what John relates of Mary Magdalene's first return to the city before she had seen the angels, and mention only the second return, when she and the other women told the disciples. Augustine arranges all the accounts into one connected narrative."
+      },
+      "quotes": [
+        {
+          "source": "calvin",
+          "text": "The three Evangelists pass by what John relates about Mary Magdalene, (20:2,) that she returned into the city before she had seen the angels, and complained with tears that the body of Christ had been taken away. Here they mention only the second return to the city, when she, and other women who accompanied her, told the disciples that Christ was risen",
+          "locator": "on Matthew 28:8 (heading: MATTHEW 28:8-10; MARK 16:8-11; LUKE 24:9-12), volume 3",
+          "edition": "Calvin Translation Society, Edinburgh; CCEL plain-text edition",
+          "url": "https://ccel.org/ccel/calvin/calcom33/cache/calcom33.txt",
+          "file": "data/sources/calvin/calcom33.txt"
+        },
+        {
+          "source": "augustine",
+          "text": "This being the case, therefore, let us, so far as the Lord may help us, take all these incidents, which took place about the time of the Lord's resurrection, as they are brought before us in the statements of all the evangelists together, and let us arrange them in one connected narrative, which will exhibit them precisely as they may have actually occurred.",
+          "locator": "Book III, Chapter XXIV, §69",
+          "edition": "Nicene and Post-Nicene Fathers, First Series, vol. 6 (St. Augustin: Sermon on the Mount; Harmony of the Gospels; Homilies on the Gospels), CCEL plain-text edition",
+          "url": "https://ccel.org/ccel/schaff/npnf106/cache/npnf106.txt",
+          "file": "data/sources/augustine/harmony_of_the_gospels.txt"
+        }
+      ],
+      "links": []
+    },
+    {
+      "id": "note:e174",
+      "eventId": "e174",
+      "draft": true,
+      "status": "needs-review",
+      "differenceTypes": [
+        "detail",
+        "order"
+      ],
+      "summary": {
+        "en": "Calvin says Mark's statement that Christ appeared first to Mary Magdalene, with Luke silent on it, is not strange since the Evangelists often omit things. He also reconciles Matthew's women holding Christ's feet with John's command not to touch."
+      },
+      "quotes": [
+        {
+          "source": "calvin",
+          "text": "But in what follows there is greater appearance of contradiction; for Mark does not say that Christ met them, but only that he appeared first to Mary Magdalene, while Luke says nothing whatever of this appearance. But this omission ought not to appear strange to us, since it is far from being unusual with the Evangelists.",
+          "locator": "on Matthew 28:8 (heading: MATTHEW 28:8-10; MARK 16:8-11; LUKE 24:9-12), volume 3",
+          "edition": "Calvin Translation Society, Edinburgh; CCEL plain-text edition",
+          "url": "https://ccel.org/ccel/calvin/calcom33/cache/calcom33.txt",
+          "file": "data/sources/calvin/calcom33.txt"
+        },
+        {
+          "source": "calvin",
+          "text": "This appears not to agree with the words of John, (20:17,) where he declares that Mary was forbidden to touch Christ. But it is easy to reconcile them.",
+          "locator": "on Matthew 28:9 (heading: MATTHEW 28:8-10; MARK 16:8-11; LUKE 24:9-12), volume 3",
+          "edition": "Calvin Translation Society, Edinburgh; CCEL plain-text edition",
+          "url": "https://ccel.org/ccel/calvin/calcom33/cache/calcom33.txt",
+          "file": "data/sources/calvin/calcom33.txt"
+        }
+      ],
+      "links": []
+    },
+    {
+      "id": "note:e177",
+      "eventId": "e177",
+      "draft": true,
+      "status": "needs-review",
+      "differenceTypes": [
+        "wording",
+        "detail"
+      ],
+      "summary": {
+        "en": "Augustine says Mark's 'another form' and Luke's 'eyes were holden' refer to the same thing. Calvin says Mark's statement that the eleven did not believe the two can be reconciled with Luke, where the eleven already said the Lord had risen."
+      },
+      "quotes": [
+        {
+          "source": "augustine",
+          "text": "Again, if Mark tells us that the Lord appeared to these persons in another form, Luke refers to the same when he says that their eyes, were holden, that they should not know Him.",
+          "locator": "Book III, Chapter XXV, §72",
+          "edition": "Nicene and Post-Nicene Fathers, First Series, vol. 6 (St. Augustin: Sermon on the Mount; Harmony of the Gospels; Homilies on the Gospels), CCEL plain-text edition",
+          "url": "https://ccel.org/ccel/schaff/npnf106/cache/npnf106.txt",
+          "file": "data/sources/augustine/harmony_of_the_gospels.txt"
+        },
+        {
+          "source": "calvin",
+          "text": "But this appears to disagree with the words of Mark, who says, that the eleven did not even believe those two persons; for how could it be that those who were already certain now rejected additional witnesses, and remained in their former hesitation?",
+          "locator": "on Luke 24:34 (heading: MARK 16:13,14; LUKE 24:31-40), volume 3",
+          "edition": "Calvin Translation Society, Edinburgh; CCEL plain-text edition",
+          "url": "https://ccel.org/ccel/calvin/calcom33/cache/calcom33.txt",
+          "file": "data/sources/calvin/calcom33.txt"
+        }
+      ],
+      "links": []
+    },
+    {
+      "id": "note:e179",
+      "eventId": "e179",
+      "draft": true,
+      "status": "needs-review",
+      "differenceTypes": [
+        "detail",
+        "order",
+        "wording"
+      ],
+      "summary": {
+        "en": "Calvin says Mark and Luke have the eleven assembled while John records Thomas absent, and takes the eleven as a name for the apostles though one was away. Augustine raises the same question about Mark's eleven and suggests the same group designation."
+      },
+      "quotes": [
+        {
+          "source": "calvin",
+          "text": "Still there arises here another question, since Mark and Luke relate that the eleven were assembled, when Christ appeared to them; and John says that Thomas was then absent, (20:24.) But there is no absurdity in saying that the number -- the eleven -- is here put for the apostles themselves, though one of their company was absent.",
+          "locator": "on Luke 24:36 (heading: MARK 16:13,14; LUKE 24:31-40), volume 3",
+          "edition": "Calvin Translation Society, Edinburgh; CCEL plain-text edition",
+          "url": "https://ccel.org/ccel/calvin/calcom33/cache/calcom33.txt",
+          "file": "data/sources/calvin/calcom33.txt"
+        },
+        {
+          "source": "augustine",
+          "text": "But it may be the case, perhaps, that he chose to style them the eleven, although one of the company was absent, because the same apostolic society was designated by this number at the time previous to the election of Matthias in the place of Judas.",
+          "locator": "Book III, Chapter XXV, §76",
+          "edition": "Nicene and Post-Nicene Fathers, First Series, vol. 6 (St. Augustin: Sermon on the Mount; Harmony of the Gospels; Homilies on the Gospels), CCEL plain-text edition",
+          "url": "https://ccel.org/ccel/schaff/npnf106/cache/npnf106.txt",
+          "file": "data/sources/augustine/harmony_of_the_gospels.txt"
+        }
+      ],
+      "links": []
+    },
+    {
+      "id": "note:e182",
+      "eventId": "e182",
+      "draft": true,
+      "status": "needs-review",
+      "differenceTypes": [
+        "detail",
+        "order",
+        "emphasis"
+      ],
+      "summary": {
+        "en": "Calvin says Matthew, passing by what the other Evangelists record, mentions only the place where the eleven were appointed to the apostolic office. Augustine says Matthew's mountain appearance cannot be the day of the resurrection, since Luke and John place the disciples in Jerusalem then."
+      },
+      "quotes": [
+        {
+          "source": "calvin",
+          "text": "Matthew, passing by those occurrences which we have taken out of the other three Evangelists, mentions only in what place the eleven disciples were appointed to the apostolic office.",
+          "locator": "on Matthew 28:16 (heading: MATTHEW 28:16-20; MARK 16:15-18), volume 3",
+          "edition": "Calvin Translation Society, Edinburgh; CCEL plain-text edition",
+          "url": "https://ccel.org/ccel/calvin/calcom33/cache/calcom33.txt",
+          "file": "data/sources/calvin/calcom33.txt"
+        },
+        {
+          "source": "augustine",
+          "text": "That it was not on the day of His resurrection is manifest. For Luke and John agree in telling us most plainly that He was seen in Jerusalem that very day, when the night was coming on; while Mark is not so clear on the subject.",
+          "locator": "Book III, Chapter XXV, §81",
+          "edition": "Nicene and Post-Nicene Fathers, First Series, vol. 6 (St. Augustin: Sermon on the Mount; Harmony of the Gospels; Homilies on the Gospels), CCEL plain-text edition",
+          "url": "https://ccel.org/ccel/schaff/npnf106/cache/npnf106.txt",
+          "file": "data/sources/augustine/harmony_of_the_gospels.txt"
+        }
+      ],
+      "links": []
+    },
+    {
+      "id": "note:e185",
+      "eventId": "e185",
+      "draft": true,
+      "status": "needs-review",
+      "differenceTypes": [
+        "detail"
+      ],
+      "summary": {
+        "en": "Calvin says Matthew says nothing about the ascension, and Mark omits the place and manner, which Luke describes, naming Bethany. Augustine says Luke omits the forty days and silently joins the closing day to the first day of the resurrection."
+      },
+      "quotes": [
+        {
+          "source": "calvin",
+          "text": "The Evangelist Matthew, having extolled in magnificent language the reign of Christ over the whole world, says nothing about his ascension to heaven. Mark, too, takes no notice of the place and the manner, both of which are described by Luke;",
+          "locator": "on Mark 16:19 (heading: MARK 16:19-20; LUKE 24:50-53), volume 3",
+          "edition": "Calvin Translation Society, Edinburgh; CCEL plain-text edition",
+          "url": "https://ccel.org/ccel/calvin/calcom33/cache/calcom33.txt",
+          "file": "data/sources/calvin/calcom33.txt"
+        },
+        {
+          "source": "augustine",
+          "text": "Luke, on the other hand, omits all that may have passed between Him and His disciples during the forty days, and, after giving the history of the first day of His resurrection-life, when He showed Himself to the larger number in Jerusalem, he silently connects therewith the closing day on which He ascended up into heaven.",
+          "locator": "Book III, Chapter XXV, §83",
+          "edition": "Nicene and Post-Nicene Fathers, First Series, vol. 6 (St. Augustin: Sermon on the Mount; Harmony of the Gospels; Homilies on the Gospels), CCEL plain-text edition",
+          "url": "https://ccel.org/ccel/schaff/npnf106/cache/npnf106.txt",
+          "file": "data/sources/augustine/harmony_of_the_gospels.txt"
+        }
+      ],
+      "links": []
+    }
+  ],
+  "skipped": []
+}

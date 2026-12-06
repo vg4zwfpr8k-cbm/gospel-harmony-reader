@@ -1,0 +1,30 @@
+#!/bin/sh
+# pre-commit hook for Gospel Harmony Reader (runs under Git for Windows' sh).
+# Install with: npm run hooks   (scripts/install-hooks.ps1 copies this file to .git/hooks/pre-commit)
+#
+#  1. HANDOFF.md must be staged: "HANDOFF.md must be updated in every commit".
+#  2. Regenerate derived files (gate meta/robots, review status) and re-stage their outputs.
+#  3. Run the full verification (scripts/verify-all.js). Any failure refuses the commit.
+
+cd "$(git rev-parse --show-toplevel)" || exit 1
+
+if ! git diff --cached --name-only | grep -qx 'HANDOFF.md'; then
+  echo "pre-commit: HANDOFF.md must be updated in every commit (stage it with git add HANDOFF.md)."
+  exit 1
+fi
+
+node scripts/sync-gate.js && node scripts/review-sync.js || {
+  echo "pre-commit: sync-gate / review-sync failed."
+  exit 1
+}
+
+# Re-stage the generated outputs so the commit contains them.
+for f in index.html robots.txt data/review-status.js data/notes-review.csv translations.js resources.js notes.js CHANGELOG.md; do
+  if [ -f "$f" ]; then git add "$f"; fi
+done
+
+node scripts/verify-all.js || {
+  echo "pre-commit: verification failed; commit refused."
+  exit 1
+}
+exit 0
