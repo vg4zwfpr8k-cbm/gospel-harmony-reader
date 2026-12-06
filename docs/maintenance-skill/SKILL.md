@@ -129,3 +129,18 @@ the ids, and the decisions doc.
 Before each commit update `HANDOFF.md`: "Last updated" line, owner/accounts and gate state, version and phase, what
 works, open items, next steps, latest accuracy and audit results, decisions log, and the verification checklist. The
 pre-commit hook refuses a commit that does not stage HANDOFF.md; a stale HANDOFF.md counts as a failed commit.
+
+## 10. Publishing (GitHub Pages, personal account)
+
+- Live site: <https://vg4zwfpr8k-cbm.github.io/gospel-harmony-reader/>, repo <https://github.com/vg4zwfpr8k-cbm/gospel-harmony-reader>
+  (PUBLIC), Pages from `main`, root, with `.nojekyll`. A push to `main` republishes in about a minute.
+- The personal GitHub sign-in on this laptop lives only in `C:\GospelHarmony\gospel-harmony-private\gh`. Every `gh`
+  command for this project runs with `$env:GH_CONFIG_DIR = 'C:\GospelHarmony\gospel-harmony-private\gh'`; never the
+  default `gh` login (that one may be the work account). Check `gh api user --jq .login` returns `vg4zwfpr8k-cbm` first.
+- `git push` uses the repo-local credential helper (an empty `credential.helper` that resets the machine's helpers,
+  then `gh auth git-credential` with that config dir). Do not add other helpers or tokens to this repo.
+- Commits are authored as `Curt McNiff <365712754+vg4zwfpr8k-cbm@users.noreply.github.com>` (repo-local config).
+- If the sign-in has expired: `gh auth login --web` with the same `GH_CONFIG_DIR`; Curt enters the one-time code at
+  <https://github.com/login/device> while signed in as `vg4zwfpr8k-cbm`.
+- After a push: open the live URL, confirm the change, and confirm the gate, CSP meta, noindex meta and robots.txt.
+  Service-worker users get the new version on their next visit (the app offers a reload).

@@ -1,5 +1,11 @@
 {
   "version": 1,
   "algorithm": "sha256-hex(salt + ':' + code)",
-  "codes": []
+  "codes": [
+    {
+      "id": "c0001",
+      "salt": "affc068959e1952917d5bd3773b76e9d",
+      "hash": "187fce29fadcc2b5b818a2dfc8b6b80a6ef249d01e48b3d31d392c2d74e12850"
+    }
+  ]
 }

@@ -7,7 +7,7 @@ export const CONFIG = {
   apiBibleBase: 'https://rest.api.bible/v1',
   // "Report a problem": a mailto address OR a GitHub issues URL (https://github.com/<owner>/<repo>/issues).
   // Both empty -> the reader shows "Reporting is not set up yet".
-  reportProblem: { email: '', githubIssuesUrl: '' },
+  reportProblem: { email: '', githubIssuesUrl: 'https://github.com/vg4zwfpr8k-cbm/gospel-harmony-reader/issues' },
   chicagoStatementUrl: 'https://learn.ligonier.org/articles/chicago-statement',
   esvSignupUrl: 'https://api.esv.org/account/create-application/',
   apiBibleSignupUrl: 'https://api.bible/',

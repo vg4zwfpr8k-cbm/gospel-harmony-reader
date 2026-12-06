@@ -33,7 +33,7 @@ test('preview only on local/private hosts with ?review=1', () => {
     assert.equal(reviewPreviewEnabled(loc(h, '')), false, `${h} without flag`);
     assert.equal(reviewPreviewEnabled(loc(h, '?review=0')), false);
   }
-  for (const h of ['example.org', 'curtmcniff.github.io', '172.15.0.1', '172.32.0.1', '192.169.1.1', '11.0.0.1',
+  for (const h of ['example.org', 'example.github.io', '172.15.0.1', '172.32.0.1', '192.169.1.1', '11.0.0.1',
     '10.0.0.5.example.org', 'localhost.example.org', '8.8.8.8', '300.1.1.1', '']) {
     assert.equal(reviewPreviewEnabled(loc(h)), false, h);
   }

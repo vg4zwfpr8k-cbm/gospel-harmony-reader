@@ -1,20 +1,21 @@
 # HANDOFF — Gospel Harmony Reader
 
 Updated on every commit (the pre-commit hook refuses a commit that does not stage this file).
-Last updated: 2026-12-06, commit "Gospel Harmony Reader v1" (Phase A).
+Last updated: 2026-12-06, Phase B (publish to GitHub Pages under the personal account).
 
 ## 1. Owner, accounts, visibility
 
 | Item | State |
 |---|---|
 | Owner | Curt McNiff (personal project, non-commercial) |
-| GitHub account | **Not created yet.** Phase B uses Curt's new personal account. Never the work GitHub account, work email, work OneDrive or work routines. |
-| Repository | `gospel-harmony-reader`, local only: `C:\GospelHarmony\gospel-harmony-reader` (git, branch `main`, local commits only, no remote) |
-| Pages URL / domain | None yet (Phase B: `https://<username>.github.io/gospel-harmony-reader/`). No custom domain. |
-| Visibility | Phase B repo will be PUBLIC (GitHub Pages on a free account needs it). Content is not secret. |
+| GitHub account | Curt's personal account `vg4zwfpr8k-cbm` (created 2026-12-06). Never the work GitHub account, work email, work OneDrive or work routines. Commits are authored as `Curt McNiff <365712754+vg4zwfpr8k-cbm@users.noreply.github.com>` (repo-local git config). |
+| GitHub sign-in on this laptop | Kept apart from the work login: `gh` with `GH_CONFIG_DIR=C:\GospelHarmony\gospel-harmony-private\gh`, and the repo's own credential helper uses only that config (repo-local `credential.helper`). Work git credentials are never used for this repo. |
+| Repository | <https://github.com/vg4zwfpr8k-cbm/gospel-harmony-reader> (PUBLIC), branch `main`; local clone `C:\GospelHarmony\gospel-harmony-reader`. |
+| Pages URL / domain | <https://vg4zwfpr8k-cbm.github.io/gospel-harmony-reader/> (from `main`, root; `.nojekyll` so files are served as they are). No custom domain. |
+| Visibility | PUBLIC repo (GitHub Pages on a free account needs it). Content is not secret. |
 | Invite gate | `requireInviteCode: true` in `config.js`; `noindex` meta in `index.html` and `Disallow: /` in `robots.txt` are on (kept in step by `scripts/sync-gate.js`). **Courtesy gate, not security**: the repo is public and the content is non-secret. Cloudflare Access is the upgrade path if real access control is ever needed. |
-| Invite codes issued | 0 (`data/invite-codes.json` has an empty list). Curt's first code is issued in Phase B. |
-| Private invite list | `C:\GospelHarmony\gospel-harmony-private\invite-codes.csv` (outside the repo; created by the first `new-code.ps1` run). Plain codes and names live only there. The repo holds only salted SHA-256 hashes and code ids. |
+| Invite codes issued | 1 active (issued 2026-12-06). Who holds which code is recorded only in the private list. |
+| Private invite list | `C:\GospelHarmony\gospel-harmony-private\invite-codes.csv` (outside the repo and outside OneDrive). Plain codes and names live only there. The repo holds only salted SHA-256 hashes and code ids. |
 | API keys | **None stored anywhere in the repo or on any server.** Each reader enters their own ESV key (and optional API.Bible key); the app keeps it only in that browser's localStorage. |
 | Test keys | None supplied. Key-dependent checks are pending (section 6). |
 
@@ -28,31 +29,31 @@ Last updated: 2026-12-06, commit "Gospel Harmony Reader v1" (Phase A).
 
 ## 3. Version, phase, what works
 
-Version `1.0.0` (`config.js`), Phase A complete locally; Phase B (publish) waits for the personal GitHub username.
+Version `1.0.0` (`config.js`). Phase A complete (commit "Gospel Harmony Reader v1"); Phase B published to GitHub Pages on 2026-12-06 (section 1).
 
-Works now (local preview):
+Works now (live site and local preview):
 - 185 events, one per Robertson section (§1–184 with §128a/§128b), in Robertson's order, each showing its Robertson section; 8 periods, regions, map, Passion-week grid, timeline band, list/TOC, hash routes.
 - Exactly-once coverage of all 3,779 Gospel verses (Matt 1,071 · Mark 678 · Luke 1,151 · John 879).
 - Layouts: phone (4 modes), tablet 2×2, laptop sidebar + 4 columns, monitor/TV, group study mode; Classic print and Clean modern themes, each light and dark; muted print Gospel colours.
 - Texts: ESV via each reader's own key (default), API.Bible via each reader's own key (up to 3 Bibles), bundled RV1909 (Spanish). The bundled BSB is built and verified but **hidden until Curt approves it** in the review log (it is "Needs review"). Catalan menus with Spanish/English text.
 - Setup wizard, settings (status lights, usage counters, QR key transfer, export/import JSON), notes and highlights on the device, reading progress, translation compare (up to 3).
 - Review gate: anything not approved or approved-with-note stays hidden; `?review=1` previews drafts on local/private hosts only.
-- Invite gate, Report a problem (not configured: `reportProblem` empty), copyright and credits pages, offline service worker (https only).
+- Invite gate, Report a problem (GitHub Issues on the public repo: <https://github.com/vg4zwfpr8k-cbm/gospel-harmony-reader/issues>; readers need a GitHub account to file one), copyright and credits pages, offline service worker (https only).
 
 ## 4. Open items
 
-1. **Personal GitHub username** → Phase B.
+1. **Personal GitHub account**: done (`vg4zwfpr8k-cbm`, Phase B published).
 2. **BSB review**: the review log lists the Berean Standard Bible as "Needs review" (no published doctrinal statement found). Until it is approved the app has no offline English text. Also for that review: the official USFM (bundled exactly as downloaded, per Curt's decision) carries a space inside the `\add … \add*` markup before a punctuation mark in 11 places (e.g. Matt 14:13, Luke 2:49, John 6:61), so the reader shows a space before the comma or full stop there; the publisher's own plain-text edition (`bsb-gospels.txt`) has no such space. The accuracy report counts these among the 294 whitespace-only and 76 punctuation-only USFM/txt differences. Decide: keep as is, or render spacing as the publisher's plain text does.
 3. **Catalan text source**: no verified public-domain Prat 1832 text found; Catalan readers get Catalan menus with Spanish/English Scripture. BEC/BCI need licensing requests (BEC "Needs review", BCI "On hold").
 4. **Native-speaker review** of every Catalan and Spanish string: `i18n/ca.json`, `i18n/es.json`, and the ca/es titles, labels and notes in `harmony-data.js` (see `docs/i18n-review.md`).
 5. **Items awaiting review** (`data/notes-review.csv`): 100 harmony notes, 100 mergedSequence drafts, 100 uniqueDetails drafts, 15 disputed-placement notes, and the "View of Scripture" page text (`page:view-of-scripture`). All AI drafts; nothing reaches readers until approved. The gate controls what the app shows; the drafts themselves are in the public repo's data files.
 6. **Review log rows still open**: BSB, Riveduta 1927, BEC, Prat 1832 (needs review); BCI (on hold); A. T. Robertson's Harmony (needs review: the app uses it as the brief's basis regardless); Blomberg (needs review); Licona, McGrew (on hold); BibleProject videos (needs review; no video is shown until approved one by one); ParallelGospels.NET (needs review).
 7. **IT question on the old GitHub account** (not touched by this project).
-8. **Report a problem** address/URL: set `reportProblem` in `config.js` in Phase B (GitHub issues URL of the public repo, or a personal email).
+8. **Report a problem**: done (Curt 2026-12-06: GitHub). `reportProblem.githubIssuesUrl` points at the repo's Issues.
 9. **Key-dependent checks** pending (section 6).
 10. **Harmony choices for Curt**: Luke 3:23 kept with the genealogy (§3) although Robertson numbers it in §24 (`docs/harmony-decisions.md` §4.2, §11).
-11. **API.Bible FUMS tracker (decision for Curt)**: API.Bible's documented browser method is its tracker script `https://pkg.api.bible/fumsV3.min.js`, now loaded when API.Bible text is shown. It runs inside the app's own page, so it could read what the page can read (including the keys in localStorage). Subresource Integrity cannot be used: the server sends no CORS headers. The file served on 2026-12-06 (sha256 `38a2fb7c9755adc98510d9a74d497f024d8542ba97983b164381bb191227cb13`) matches the copy reviewed then; it carries no licence notice, so it is not copied into the repo. Options: (a) keep the tracker (current); (b) manual FUMS beacon only (`js/texts/apibible.js` already has it as the fallback; API.Bible documents the tracker for browsers); (c) self-host the file if API.Bible permits it in writing.
-12. **No invite codes yet**: the gate is on and `data/invite-codes.json` has no codes. Phase B runs `scripts\new-code.ps1` for Curt's first code before the site is shared.
+11. **API.Bible FUMS tracker**: decided by Curt 2026-12-06: keep API.Bible's official tracker script (decisions log). Re-check it if API.Bible changes the script or its terms.
+12. **Invite codes**: Curt's first code issued 2026-12-06 (Phase B); issue more with `scripts\new-code.ps1 -Name "<person>"`.
 
 ## 5. Accuracy and audit results (2026-12-06)
 
@@ -90,6 +91,8 @@ They print pass/fail only. Pending: 10 events (incl. one four-Gospel and one sin
 | 2026-12-06 | Bundled texts (Curt): BSB from the official berean.bible files; RV1909 from eBible.org as downloaded. |
 | 2026-12-06 | Licensing terms that changed the design: ESV half-book cap (≤ 500 verses or half the book per query and page); no AI processing of ESV text (key tests run by Curt); no donation links; API.Bible FUMS through API.Bible's official tracker script (the only third-party code, loaded only with API.Bible text); API.Bible copyright with link to the rights holder; API.Bible metadata refreshed at least every 14 days. |
 | 2026-12-06 | Security (code review): a key-transfer link is taken off the address bar at start, before the invite gate (`#/import-keys/pending`, then `done`); the copyright page lists only translations the review gate shows; the CSP `img-src` is `'self' data:` (no remote images); the preview server refuses dot, `~` and trailing-dot/space path segments and `node_modules`; the sanitizer allows exact Scripture class names only. |
+| 2026-12-06 | API.Bible FUMS (Curt): keep API.Bible's official tracker script `https://pkg.api.bible/fumsV3.min.js` (option a). It runs in the app's page and cannot be pinned with SRI (no CORS headers); the file was hashed on 2026-12-06 (sha256 `38a2fb7c9755adc98510d9a74d497f024d8542ba97983b164381bb191227cb13`). The manual beacon stays as the fallback when the script cannot load. |
+| 2026-12-06 | Report a problem (Curt): GitHub Issues on the public repo. |
 | 2026-12-06 | Line endings: `.gitattributes` sets `* -text`, so git stores and checks out every file byte for byte (the publisher's `bsb-gospels.txt` keeps its CRLF; source checksums hold on every clone). Only the git hook is forced to LF. |
 
 ## 8. Rebuild, preview, test, verify
