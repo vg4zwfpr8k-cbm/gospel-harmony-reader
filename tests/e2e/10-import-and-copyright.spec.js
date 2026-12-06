@@ -1,7 +1,7 @@
 // 10. Key-transfer link and copyright page (code-review audit, docs/audit-code.md rows 3, 4 and 9).
 // Keys are fake ("fake-test-key-…"); no real service is called.
 import { test, expect } from '@playwright/test';
-import { prepare, openHash } from './helpers.js';
+import { prepare, openHash, routeReview } from './helpers.js';
 
 const b64url = (s) => Buffer.from(s, 'utf8').toString('base64').replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
 const LINK = b64url(JSON.stringify({ v: 1, e: 'fake-test-key-esv-1234' }));
@@ -42,7 +42,8 @@ test('copyright page: a translation still under review is not listed', async ({ 
   await prepare(context, { review: true });          // the helper approves BSB: check the reviewed state first
   await openHash(page, 'copyright');
   await expect(page.locator('.notice-block h3', { hasText: '(BSB)' })).toHaveCount(1);
-  await context.unroute('**/data/review-status.js');  // shipped review data: BSB is needs-review
+  await context.unroute('**/data/review-status.js');  // now BSB back under review
+  await routeReview(context, (r) => { r.REVIEW_LOG['Berean Standard Bible (BSB)'].status = 'needs-review'; });
   await page.reload();
   await expect(page.locator('main[data-route="copyright"] h1')).toBeVisible();
   await expect(page.locator('.notice-block h3', { hasText: '(BSB)' })).toHaveCount(0);

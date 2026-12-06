@@ -142,5 +142,6 @@ pre-commit hook refuses a commit that does not stage HANDOFF.md; a stale HANDOFF
 - Commits are authored as `Curt McNiff <365712754+vg4zwfpr8k-cbm@users.noreply.github.com>` (repo-local config).
 - If the sign-in has expired: `gh auth login --web` with the same `GH_CONFIG_DIR`; Curt enters the one-time code at
   <https://github.com/login/device> while signed in as `vg4zwfpr8k-cbm`.
-- After a push: open the live URL, confirm the change, and confirm the gate, CSP meta, noindex meta and robots.txt.
+- After a push: run `node scripts/check-live.js` (https, CSP, gate, noindex, robots.txt, install criteria, offline reading on
+  an emulated phone; no real invite code is used), then open the live URL and confirm the change itself.
   Service-worker users get the new version on their next visit (the app offers a reload).

@@ -35,7 +35,7 @@ Works now (live site and local preview):
 - 185 events, one per Robertson section (§1–184 with §128a/§128b), in Robertson's order, each showing its Robertson section; 8 periods, regions, map, Passion-week grid, timeline band, list/TOC, hash routes.
 - Exactly-once coverage of all 3,779 Gospel verses (Matt 1,071 · Mark 678 · Luke 1,151 · John 879).
 - Layouts: phone (4 modes), tablet 2×2, laptop sidebar + 4 columns, monitor/TV, group study mode; Classic print and Clean modern themes, each light and dark; muted print Gospel colours.
-- Texts: ESV via each reader's own key (default), API.Bible via each reader's own key (up to 3 Bibles), bundled RV1909 (Spanish). The bundled BSB is built and verified but **hidden until Curt approves it** in the review log (it is "Needs review"). Catalan menus with Spanish/English text.
+- Texts: ESV via each reader's own key (default), API.Bible via each reader's own key (up to 3 Bibles), bundled RV1909 (Spanish). The bundled BSB is shown "approved with note" (Curt, 2026-12-06), with the reader note that the site owner has not reviewed this translation (it is "Needs review"). Catalan menus with Spanish/English text.
 - Setup wizard, settings (status lights, usage counters, QR key transfer, export/import JSON), notes and highlights on the device, reading progress, translation compare (up to 3).
 - Review gate: anything not approved or approved-with-note stays hidden; `?review=1` previews drafts on local/private hosts only.
 - Invite gate, Report a problem (GitHub Issues on the public repo: <https://github.com/vg4zwfpr8k-cbm/gospel-harmony-reader/issues>; readers need a GitHub account to file one), copyright and credits pages, offline service worker (https only).
@@ -43,15 +43,15 @@ Works now (live site and local preview):
 ## 4. Open items
 
 1. **Personal GitHub account**: done (`vg4zwfpr8k-cbm`, Phase B published).
-2. **BSB review**: the review log lists the Berean Standard Bible as "Needs review" (no published doctrinal statement found). Until it is approved the app has no offline English text. Also for that review: the official USFM (bundled exactly as downloaded, per Curt's decision) carries a space inside the `\add … \add*` markup before a punctuation mark in 11 places (e.g. Matt 14:13, Luke 2:49, John 6:61), so the reader shows a space before the comma or full stop there; the publisher's own plain-text edition (`bsb-gospels.txt`) has no such space. The accuracy report counts these among the 294 whitespace-only and 76 punctuation-only USFM/txt differences. Decide: keep as is, or render spacing as the publisher's plain text does.
+2. **BSB**: decided by Curt 2026-12-06: "Approved with note"; the note readers see says the site owner has not reviewed this translation, that it is available now, and points to the ESV and API.Bible keys in Settings. Spacing decided: the official files are shown as published, including the space before punctuation inside the `\add` markup in 11 verses (e.g. Matt 14:13, Luke 2:49, John 6:61).
 3. **Catalan text source**: no verified public-domain Prat 1832 text found; Catalan readers get Catalan menus with Spanish/English Scripture. BEC/BCI need licensing requests (BEC "Needs review", BCI "On hold").
 4. **Native-speaker review** of every Catalan and Spanish string: `i18n/ca.json`, `i18n/es.json`, and the ca/es titles, labels and notes in `harmony-data.js` (see `docs/i18n-review.md`).
 5. **Items awaiting review** (`data/notes-review.csv`): 100 harmony notes, 100 mergedSequence drafts, 100 uniqueDetails drafts, 15 disputed-placement notes, and the "View of Scripture" page text (`page:view-of-scripture`). All AI drafts; nothing reaches readers until approved. The gate controls what the app shows; the drafts themselves are in the public repo's data files.
-6. **Review log rows still open**: BSB, Riveduta 1927, BEC, Prat 1832 (needs review); BCI (on hold); A. T. Robertson's Harmony (needs review: the app uses it as the brief's basis regardless); Blomberg (needs review); Licona, McGrew (on hold); BibleProject videos (needs review; no video is shown until approved one by one); ParallelGospels.NET (needs review).
+6. **Review log rows still open**: Riveduta 1927, BEC, Prat 1832 (needs review); BCI (on hold); A. T. Robertson's Harmony (needs review: the app uses it as the brief's basis regardless); Blomberg (needs review); Licona, McGrew (on hold); BibleProject videos (needs review; no video is shown until approved one by one); ParallelGospels.NET (needs review).
 7. **IT question on the old GitHub account** (not touched by this project).
 8. **Report a problem**: done (Curt 2026-12-06: GitHub). `reportProblem.githubIssuesUrl` points at the repo's Issues.
 9. **Key-dependent checks** pending (section 6).
-10. **Harmony choices for Curt**: Luke 3:23 kept with the genealogy (§3) although Robertson numbers it in §24 (`docs/harmony-decisions.md` §4.2, §11).
+10. **Luke 3:23**: decided by Curt 2026-12-06: kept with the genealogy (§3), although Robertson numbers its main clause in §24 (`docs/harmony-decisions.md` §4.2, §11).
 11. **API.Bible FUMS tracker**: decided by Curt 2026-12-06: keep API.Bible's official tracker script (decisions log). Re-check it if API.Bible changes the script or its terms.
 12. **Invite codes**: Curt's first code issued 2026-12-06 (Phase B); issue more with `scripts\new-code.ps1 -Name "<person>"`.
 
@@ -61,7 +61,7 @@ Works now (live site and local preview):
 - Text accuracy (`docs/accuracy-report.md`): checksums PASS; versification PASS; two-source diff run for both bundled texts; wording differences decided by Curt on third-witness evidence (BSB: official berean.bible files; RV1909: eBible.org as downloaded); 25-passage sample checks PASS for both bundled texts.
 - Quotes: every Augustine/Calvin quote verbatim in its stored public-domain source (`scripts/verify-quotes.js`).
 - Audits (`docs/audits.md`, three separate agents, none auditing its own work):
-  (1) harmony vs Robertson: numbering, order, titles and grouping match in all 185 sections; independent recount 3,779 verses, 0 gaps, 0 overlaps; 2 errors, 4 warnings and 9 notes, all fixed or recorded (Luke 3:23 is open item 10).
+  (1) harmony vs Robertson: numbering, order, titles and grouping match in all 185 sections; independent recount 3,779 verses, 0 gaps, 0 overlaps; 2 errors, 4 warnings and 9 notes, all fixed or recorded (Luke 3:23 decided, open item 10).
   (2) licensing/terms: 2 not met and 9 partly met; all fixed except the QR transfer (kept with its own-devices warning), API.Bible's view of bring-your-own-key (open) and the BibleProject credit wording (re-read before the first video); 4 cannot be verified without keys or the publishers.
   (3) code review: 1 high, 9 medium, 15 low, 8 notes; 30 fixed, the FUMS tracker kept as open item 11, the courtesy-gate hashing and the public draft data left as they are, with reasons.
 - Tests after all fixes: `npm run verify` passes (100 unit tests); `npm run test:e2e` 110 passed, 4 skipped (phone-only modes at wide viewports); axe: no serious or critical violations.
@@ -93,6 +93,9 @@ They print pass/fail only. Pending: 10 events (incl. one four-Gospel and one sin
 | 2026-12-06 | Security (code review): a key-transfer link is taken off the address bar at start, before the invite gate (`#/import-keys/pending`, then `done`); the copyright page lists only translations the review gate shows; the CSP `img-src` is `'self' data:` (no remote images); the preview server refuses dot, `~` and trailing-dot/space path segments and `node_modules`; the sanitizer allows exact Scripture class names only. |
 | 2026-12-06 | API.Bible FUMS (Curt): keep API.Bible's official tracker script `https://pkg.api.bible/fumsV3.min.js` (option a). It runs in the app's page and cannot be pinned with SRI (no CORS headers); the file was hashed on 2026-12-06 (sha256 `38a2fb7c9755adc98510d9a74d497f024d8542ba97983b164381bb191227cb13`). The manual beacon stays as the fallback when the script cannot load. |
 | 2026-12-06 | Report a problem (Curt): GitHub Issues on the public repo. |
+| 2026-12-06 | BSB (Curt): "Approved with note". Reader note (English for all interface languages, as review-log notes are not translated): "The site owner has not reviewed this translation, but it is available now. For other translations, add your own free ESV or API.Bible key in Settings (step-by-step sign-up help is there)." Spacing: keep the official files as published. |
+| 2026-12-06 | Luke 3:23 (Curt): stays in §3 with the genealogy; the one documented exception to the main-clause rule. |
+| 2026-12-06 | Search engines (Curt): the `noindex` meta tag only. The repo's `robots.txt` sits under `/gospel-harmony-reader/`, where crawlers do not read it (only `https://vg4zwfpr8k-cbm.github.io/robots.txt` counts); no second repo for a root robots.txt. |
 | 2026-12-06 | Line endings: `.gitattributes` sets `* -text`, so git stores and checks out every file byte for byte (the publisher's `bsb-gospels.txt` keeps its CRLF; source checksums hold on every clone). Only the git hook is forced to LF. |
 
 ## 8. Rebuild, preview, test, verify
@@ -104,6 +107,7 @@ npm run hooks               # installs the pre-commit hook
 npm run verify              # coverage, references, texts, quotes, review sync, gate sync, repo scan, precache, unit tests
 npm run test:e2e            # Playwright with the installed Edge + axe-core
 npm run preview             # http://localhost:8080/ and the home-Wi-Fi address (LAN only); Ctrl+C stops
+node scripts/check-live.js  # Phase B checks against the live Pages site (https, CSP, gate, noindex, install, offline)
 ```
 
 Individual checks: `node scripts/check-coverage.js`, `node scripts/verify-references.js`, `node scripts/verify-texts.js`,
@@ -127,7 +131,14 @@ Review workflow: export the Review Log Sheet as CSV to `data/review-log.csv` (or
 - [x] Interface strings complete in en/ca/es.
 - [x] Three independent audits recorded in `docs/audits.md`.
 
-Phase B (after publish): Pages loads over https from the personal account; CSP active; invite gate, noindex, robots.txt present; home-screen install and offline reading on a phone; this file current.
+Phase B (live, 2026-12-06, `node scripts/check-live.js`, Edge with phone emulation):
+- [x] Pages loads over https from the personal account (http redirects to https).
+- [x] CSP meta identical to the repo and enforced (an inline script is refused).
+- [x] Invite gate blocks a fresh visitor; noindex meta and robots.txt present; invite list holds hashes and ids only.
+- [x] Home-screen install: manifest parses, no installability errors, service worker controls the page, precache complete.
+- [x] Offline on the phone: timeline and an event page load, and the bundled text matches the bundled file.
+- [x] HANDOFF.md current.
+- [ ] On a real phone (Curt): open the site, enter your code, Add to Home screen, then read with the network off.
 
 ## 10. Transfer steps
 

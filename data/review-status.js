@@ -29,10 +29,10 @@ export const REVIEW_LOG = {
     "date": "2026-12-06"
   },
   "Berean Standard Bible (BSB)": {
-    "status": "needs-review",
-    "note": "Public domain since April 2023; check the translators' commitments before relying on it",
+    "status": "approved-with-note",
+    "note": "The site owner has not reviewed this translation, but it is available now. For other translations, add your own free ESV or API.Bible key in Settings (step-by-step sign-up help is there).",
     "sourceChecked": "https://berean.bible/committee.htm",
-    "reviewer": "Claude (first pass)",
+    "reviewer": "Curt",
     "date": "2026-12-06"
   },
   "LBLA / NBLA (Lockman Foundation)": {
