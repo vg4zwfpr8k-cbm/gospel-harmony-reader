@@ -217,10 +217,19 @@ export function getKeys() {
   for (const s of SERVICES) if (k && typeof k[s] === 'string' && k[s]) out[s] = k[s];
   return out;
 }
-/** Store a key; all whitespace is removed (pasted keys often carry spaces or line breaks). */
+/**
+ * A pasted key, cleaned: all whitespace removed (pasted keys often carry spaces or line breaks) and, for the
+ * ESV, a leading "Authorization: Token" dropped - Crossway's application page shows the key on that line.
+ */
+export function cleanKey(service, value) {
+  let v = String(value || '').trim();
+  if (service === 'esv') v = v.replace(/^(?:authorization\s*:\s*)?token\s+/i, '');
+  return v.replace(/\s+/g, '');
+}
+/** Store a key, cleaned with cleanKey. */
 export function setKey(service, value) {
   if (!SERVICES.includes(service)) return false;
-  const v = String(value || '').replace(/\s+/g, '');
+  const v = cleanKey(service, value);
   if (!v) return false;
   const k = getKeys();
   k[service] = v;

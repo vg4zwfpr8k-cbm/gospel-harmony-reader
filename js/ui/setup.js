@@ -5,7 +5,7 @@
 import { el, clear, announce, focusNode, uid, extLink, append } from '../dom.js';
 import { t, localized, dataLang } from '../i18n.js';
 import { CONFIG } from '../../config.js';
-import { getSettings, setSetting, getKeys, setKey } from '../state.js';
+import { getSettings, setSetting, getKeys, setKey, cleanKey } from '../state.js';
 import {
   listTranslations, isVisible, isDraftOnly, readiness, readyTranslations, startNowTranslation, translationNote,
 } from '../texts/index.js';
@@ -57,7 +57,7 @@ export function keyForm(service, { onSaved } = {}) {
     btn, result);
   form.addEventListener('submit', async (e) => {
     e.preventDefault();
-    const key = input.value.replace(/\s+/g, '');
+    const key = cleanKey(service, input.value);
     input.value = key;
     if (!key) { showResult(result, false, 'error.missing-key'); focusNode(input); return; }
     btn.disabled = true;
@@ -88,7 +88,7 @@ export function showResult(node, ok, messageKey) {
 /** Numbered sign-up steps with an "Open sign-up page" button. */
 export function signupSteps(service) {
   const url = service === 'esv' ? CONFIG.esvSignupUrl : CONFIG.apiBibleSignupUrl;
-  const n = service === 'esv' ? 5 : 6;
+  const n = service === 'esv' ? 7 : 6;      // steps checked on the live sign-up pages, 2026-12-06 (ESV)
   return el('div', { class: 'signup' },
     el('ol', { class: 'steps' }, Array.from({ length: n }, (_, i) => el('li', {}, t(`setup.${service}.step${i + 1}`)))),
     el('p', {}, el('a', { class: 'btn', href: url, target: '_blank', rel: 'noopener noreferrer' }, t('setup.openSignup'),

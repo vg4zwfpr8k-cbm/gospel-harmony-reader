@@ -10,8 +10,10 @@ const keys = (o) => ({ 'ghr.keys': JSON.stringify(o) });
 
 async function mockEsv(context, { mismatch = false, status = 200, abort = false } = {}) {
   const seen = [];
+  seen.auth = [];
   await context.route('https://api.esv.org/**', async (route) => {
     seen.push(route.request().url());
+    seen.auth.push(route.request().headers().authorization);
     if (abort) return route.abort('internetdisconnected');
     if (status !== 200) return route.fulfill({ status, contentType: 'application/json', body: '{}' });
     const q = new URL(route.request().url()).searchParams.get('q');
@@ -114,6 +116,21 @@ test.describe('ESV (mocked)', () => {
     await page.reload();
     await expect(page.locator('.gcol[data-gospel="matt"] .msg-error')).toContainText('offline', { timeout: 20000 });
     expect(await page.locator('body').innerText()).not.toContain('[fake ESV');
+  });
+
+  // Crossway's application page shows the key as the line "Authorization: Token <key>" (checked 2026-12-06).
+  test('ESV key form: seven sign-up steps; the whole "Authorization: Token" line saves only the key', async ({ context, page }) => {
+    await prepare(context);
+    const seen = await mockEsv(context);
+    await openHash(page, 'settings');
+    const card = page.locator('.signup-details').filter({ has: page.locator('a[href*="api.esv.org"]') });
+    await card.locator('summary').click();
+    await expect(card.locator('ol.steps > li')).toHaveCount(7);
+    const form = page.locator('form.key-form').filter({ hasText: 'Paste your ESV API key' });
+    await form.locator('input.key-input').fill(`Authorization: Token ${FAKE_KEY}`);
+    await form.getByRole('button', { name: 'Test and save' }).click();
+    await expect.poll(async () => page.evaluate(() => JSON.parse(localStorage.getItem('ghr.keys') || '{}').esv)).toBe(FAKE_KEY);
+    expect(seen.auth).toEqual([`Token ${FAKE_KEY}`]);
   });
 });
 

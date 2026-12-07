@@ -64,7 +64,7 @@ Works now (live site and local preview):
   (1) harmony vs Robertson: numbering, order, titles and grouping match in all 185 sections; independent recount 3,779 verses, 0 gaps, 0 overlaps; 2 errors, 4 warnings and 9 notes, all fixed or recorded (Luke 3:23 decided, open item 10).
   (2) licensing/terms: 2 not met and 9 partly met; all fixed except the QR transfer (kept with its own-devices warning), API.Bible's view of bring-your-own-key (open) and the BibleProject credit wording (re-read before the first video); 4 cannot be verified without keys or the publishers.
   (3) code review: 1 high, 9 medium, 15 low, 8 notes; 30 fixed, the FUMS tracker kept as open item 11, the courtesy-gate hashing and the public draft data left as they are, with reasons.
-- Tests after all fixes: `npm run verify` passes (100 unit tests); `npm run test:e2e` 110 passed, 4 skipped (phone-only modes at wide viewports); axe: no serious or critical violations.
+- Tests after all fixes: `npm run verify` passes (103 unit tests); `npm run test:e2e` 111 passed, 4 skipped (phone-only modes at wide viewports); axe: no serious or critical violations.
 
 ## 6. Pending checks that need keys (run by Curt, not by an AI)
 
@@ -96,6 +96,7 @@ They print pass/fail only. Pending: 10 events (incl. one four-Gospel and one sin
 | 2026-12-06 | BSB (Curt): "Approved with note". Reader note (English for all interface languages, as review-log notes are not translated): "The site owner has not reviewed this translation, but it is available now. For other translations, add your own free ESV or API.Bible key in Settings (step-by-step sign-up help is there)." Spacing: keep the official files as published. |
 | 2026-12-06 | Luke 3:23 (Curt): stays in §3 with the genealogy; the one documented exception to the main-clause rule. |
 | 2026-12-06 | Search engines (Curt): the `noindex` meta tag only. The repo's `robots.txt` sits under `/gospel-harmony-reader/`, where crawlers do not read it (only `https://vg4zwfpr8k-cbm.github.io/robots.txt` counts); no second repo for a root robots.txt. |
+| 2026-12-06 | ESV sign-up help (Curt): rewritten as 7 steps from Crossway's live pages, walked signed in on Curt's own account in the browser pane (Curt typed his own password; the key was not read or copied). The account is made on www.esv.org and leaves the reader on the Bible reading site, so the steps send them back to sign in at api.esv.org; Intended Use "Personal study" was approved at once, while other uses ask many more questions and may wait 3–4 weeks for staff approval; the key appears as the line "Authorization: Token <key>", and the key form now accepts that whole line (`cleanKey`). Details in `docs/terms-research.md` §1. English wording approved by Curt; Spanish and Catalan fall under open item 4. |
 | 2026-12-06 | Line endings: `.gitattributes` sets `* -text`, so git stores and checks out every file byte for byte (the publisher's `bsb-gospels.txt` keeps its CRLF; source checksums hold on every clone). Only the git hook is forced to LF. |
 
 ## 8. Rebuild, preview, test, verify
