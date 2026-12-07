@@ -114,18 +114,30 @@ test.describe('ESV (mocked)', () => {
     await context.unroute('https://api.esv.org/**');
     await mockEsv(context, { abort: true });
     await page.reload();
-    await expect(page.locator('.gcol[data-gospel="matt"] .msg-error')).toContainText('offline', { timeout: 20000 });
+    // Online, a request that fails outright is most likely a refused key (Crossway's 401/403 carry no CORS headers).
+    const matt = page.locator('.gcol[data-gospel="matt"]');
+    await expect(matt.locator('.msg-error')).toContainText('The ESV service did not answer', { timeout: 20000 });
+    await expect(matt.locator('.msg-actions a[href="#/settings"]')).toBeVisible();
+    // Offline (the browser says so), the same failure reads "offline".
+    await context.setOffline(true);
+    await matt.getByRole('button', { name: 'Try again' }).click();
+    await expect(matt.locator('.msg-error')).toContainText('offline', { timeout: 20000 });
+    await context.setOffline(false);
     expect(await page.locator('body').innerText()).not.toContain('[fake ESV');
   });
 
   // Crossway's application page shows the key as the line "Authorization: Token <key>" (checked 2026-12-06).
-  test('ESV key form: seven sign-up steps; the whole "Authorization: Token" line saves only the key', async ({ context, page }) => {
+  test('ESV key form: five sign-up steps; the whole "Authorization: Token" line saves only the key', async ({ context, page }) => {
     await prepare(context);
     const seen = await mockEsv(context);
     await openHash(page, 'settings');
     const card = page.locator('.signup-details').filter({ has: page.locator('a[href*="api.esv.org"]') });
     await card.locator('summary').click();
-    await expect(card.locator('ol.steps > li')).toHaveCount(7);
+    await expect(card.locator('ol.steps > li')).toHaveCount(5);
+    // API.Bible: eight steps checked on its live sign-up (2026-12-06); the button opens the Starter plan sign-up.
+    const ab = page.locator('.signup-details').filter({ has: page.locator('a[href="https://api.bible/sign-up/starter"]') });
+    await ab.locator('summary').click();
+    await expect(ab.locator('ol.steps > li')).toHaveCount(8);
     const form = page.locator('form.key-form').filter({ hasText: 'Paste your ESV API key' });
     await form.locator('input.key-input').fill(`Authorization: Token ${FAKE_KEY}`);
     await form.getByRole('button', { name: 'Test and save' }).click();

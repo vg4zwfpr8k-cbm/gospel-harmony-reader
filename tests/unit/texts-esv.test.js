@@ -60,8 +60,17 @@ test('errors: missing key, 401, 403 -> bad-key, 429 -> rate, 500 -> server, offl
     assert.equal(r.code, code, `status ${status}`);
     assert.equal(r.messageKey, `error.${code}`);
   }
-  const { opts } = setup({ respond: () => { throw new TypeError('Failed to fetch'); } });
-  assert.equal((await esvPassage(KEY, 'matt', ['14:13-21'], opts)).code, 'offline');
+  // A failed request is "offline" only when the browser says it is offline. Online, it is most likely a refused
+  // key: Crossway's 401/403 carry no CORS headers, so the browser cannot read them (checked 2026-12-06).
+  const thrower = () => { throw new TypeError('Failed to fetch'); };
+  const off = setup({ respond: thrower }).opts;
+  assert.equal((await esvPassage(KEY, 'matt', ['14:13-21'], { ...off, online: false })).code, 'offline');
+  const on = setup({ respond: thrower }).opts;
+  const r = await esvPassage(KEY, 'matt', ['14:13-21'], { ...on, online: true });
+  assert.equal(r.code, 'esv-no-answer');
+  assert.equal(r.messageKey, 'error.esv-no-answer');
+  const t = await esvTestKey(KEY, { ...setup({ respond: thrower }).opts, online: true });
+  assert.deepEqual(t, { ok: false, messageKey: 'error.esv-no-answer' });
 });
 
 test('canonical mismatch returns no text', async () => {

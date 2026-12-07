@@ -72,7 +72,12 @@ async function request(key, url, opts) {
     try {
       res = await doFetch(url, { headers: { Authorization: `Token ${key}` }, credentials: 'omit', cache: 'no-store' });
     } catch {
-      return fail('offline', 'request did not complete');
+      // Crossway answers a refused key (401/403) without CORS headers, so the browser reports it as a failed
+      // request, the same as no connection (checked 2026-12-06). "Offline" only when the browser says so;
+      // otherwise the key is the likely cause.
+      const online = 'online' in opts ? opts.online : globalThis.navigator?.onLine;
+      return online === false ? fail('offline', 'request did not complete')
+        : fail('esv-no-answer', 'request failed while online (a refused key looks like this)');
     }
     const code = classifyStatus(res.status);
     if (code) return fail(code, `HTTP ${res.status}`);

@@ -34,3 +34,6 @@ Review status changes and other notable changes, newest last.
 - 2026-12-06 Phase B: published to GitHub Pages under the personal account vg4zwfpr8k-cbm; Report a problem links to the repo's GitHub Issues; first invite code issued; .nojekyll added; API.Bible FUMS tracker kept (Curt).
 - 2026-12-06 review: log:Berean Standard Bible (BSB) needs-review → approved-with-note
 - 2026-12-06 ESV sign-up help: 7 steps checked on Crossway's live pages (account on www.esv.org, then sign in at api.esv.org, Intended Use "Personal study", key on the "Authorization: Token" line); the ESV key form accepts that whole line.
+- 2026-12-06 ESV errors: a failed ESV request while the browser is online now reads "The ESV service did not answer … most likely did not accept the key" instead of "offline" (Crossway's 403 carries no CORS header), with Try again and Settings buttons.
+- 2026-12-06 API.Bible sign-up help: 8 short steps checked on API.Bible's live sign-up (Starter plan form, Bibles chosen during sign-up, emailed code, terms, organization and app details, key on the dashboard); the sign-up button opens api.bible/sign-up/starter; the NASB pattern also accepts NASB20 (2020 edition).
+- 2026-12-06 ESV sign-up help shortened to 5 steps (Curt: leave out the obvious).

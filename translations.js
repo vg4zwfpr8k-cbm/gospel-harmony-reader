@@ -77,7 +77,7 @@ export const TRANSLATIONS = [
     notice: null,
     noticeUrl: "https://api.bible/",
     noticeRetrieved: "2026-12-06",
-    apiBibleMatch: /^NASB(1995|2020)?$/i,
+    apiBibleMatch: /^NASB(95|1995|20|2020)?$/i,   // API.Bible lists the 2020 edition as "NASB20" (sign-up, 2026-12-06)
     ipHolder: { name: "The Lockman Foundation", url: "https://www.lockman.org/" },
     available: true,
   },

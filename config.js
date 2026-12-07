@@ -10,7 +10,7 @@ export const CONFIG = {
   reportProblem: { email: '', githubIssuesUrl: 'https://github.com/vg4zwfpr8k-cbm/gospel-harmony-reader/issues' },
   chicagoStatementUrl: 'https://learn.ligonier.org/articles/chicago-statement',
   esvSignupUrl: 'https://api.esv.org/account/create-application/',
-  apiBibleSignupUrl: 'https://api.bible/',
+  apiBibleSignupUrl: 'https://api.bible/sign-up/starter',
 
   // ---- Additions (used by the UI build) ----
   // UI languages that have a file in i18n/. `name` is the language's own name (shown in the picker).

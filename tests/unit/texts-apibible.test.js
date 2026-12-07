@@ -50,6 +50,15 @@ test('matchBible respects available:false', () => {
   assert.equal(matchBible({ abbreviation: 'XYZ' }, t, () => true).selectable, false);
 });
 
+// API.Bible's sign-up lists "New American Standard Bible - 2020 (NASB20)" and "- 1995 (NASB)" (2026-12-06).
+test('matchBible: both NASB editions map to the NASB entry; other abbreviations do not', () => {
+  for (const a of ['NASB', 'NASB20', 'NASB2020', 'NASB95', 'NASB1995', 'nasb20']) {
+    assert.equal(matchBible({ abbreviation: a }, undefined, () => true)?.translationId, 'nasb', a);
+  }
+  for (const a of ['NASB2', 'NASB77', 'NASBX', 'LSB']) assert.equal(matchBible({ abbreviation: a }, undefined, () => true), null, a);
+  assert.equal(matchBible({ abbreviation: 'NIV' }, undefined, () => true)?.translationId, 'niv');
+});
+
 test('abPassage success: URL, copyright, sanitised fragment, FUMS beacon', async () => {
   const { calls, opts } = setup(() => passage());
   const r = await abPassage(KEY, 'bible-1', 'matt', '14:13-21', { ...opts, verseNumbers: true, headings: false, footnotes: true });

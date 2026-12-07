@@ -88,7 +88,7 @@ export function showResult(node, ok, messageKey) {
 /** Numbered sign-up steps with an "Open sign-up page" button. */
 export function signupSteps(service) {
   const url = service === 'esv' ? CONFIG.esvSignupUrl : CONFIG.apiBibleSignupUrl;
-  const n = service === 'esv' ? 7 : 6;      // steps checked on the live sign-up pages, 2026-12-06 (ESV)
+  const n = service === 'esv' ? 5 : 8;      // steps checked on the live sign-up pages, 2026-12-06
   return el('div', { class: 'signup' },
     el('ol', { class: 'steps' }, Array.from({ length: n }, (_, i) => el('li', {}, t(`setup.${service}.step${i + 1}`)))),
     el('p', {}, el('a', { class: 'btn', href: url, target: '_blank', rel: 'noopener noreferrer' }, t('setup.openSignup'),

@@ -11,7 +11,7 @@
 // Registered only on https or localhost (js/app.js). The PRECACHE list is checked against the
 // file system by scripts/verify-all.js. Bump VERSION on every release.
 
-const VERSION = 'ghr-v1.0.0-2';
+const VERSION = 'ghr-v1.0.0-3';
 const CACHE = `ghr-cache-${VERSION}`;
 
 const PRECACHE = [

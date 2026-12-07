@@ -189,7 +189,7 @@ function noticeNode(res, tr) {
     note ? el('p', { class: 'reader-note' }, note) : null);
 }
 
-const RETRYABLE = new Set(['offline', 'network', 'server', 'rate']);
+const RETRYABLE = new Set(['offline', 'network', 'server', 'rate', 'esv-no-answer']);
 // View options stay open across re-renders (a setting change re-renders the page; focus is restored by id).
 let viewOptionsOpen = false;
 
@@ -199,7 +199,7 @@ export function passageError(res, retry) {
   const msg = t(res.messageKey && res.messageKey !== `error.${code}` ? res.messageKey : `error.${code}`);
   const actions = [];
   if (retry && RETRYABLE.has(code)) actions.push(el('button', { type: 'button', class: 'btn btn-small', on: { click: retry } }, t('action.retry')));
-  if (['missing-key', 'bad-key', 'quota'].includes(code) || res.messageKey === 'error.noBibleChosen') {
+  if (['missing-key', 'bad-key', 'quota', 'esv-no-answer'].includes(code) || res.messageKey === 'error.noBibleChosen') {
     actions.push(el('a', { class: 'btn btn-small', href: '#/settings' }, t('nav.settings')));
   }
   if (code === 'missing-key') actions.push(el('a', { class: 'btn btn-small', href: '#/setup' }, t('nav.setup')));
